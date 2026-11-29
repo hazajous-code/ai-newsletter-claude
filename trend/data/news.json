@@ -1,25 +1,111 @@
 {
-  "date": "2026-11-28",
-  "updatedAt": "2026-11-29T10:48+09:00",
-  "global": [],
+  "date": "2026-11-29",
+  "updatedAt": "2026-11-29T11:57+09:00",
+  "global": [
+    {
+      "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
+      "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+      "source": "TechCrunch",
+      "sourceId": "techcrunch",
+      "publishedAt": "2026-11-28T20:45:00+00:00",
+      "summary": "Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work.",
+      "lang": "en",
+      "titleKo": "",
+      "summaryKo": "",
+      "summaryEn": "Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work.",
+      "titleEn": "",
+      "tags": [
+        "빅테크"
+      ],
+      "score": 6.0
+    },
+    {
+      "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
+      "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
+      "source": "TechCrunch",
+      "sourceId": "techcrunch",
+      "publishedAt": "2026-11-28T17:46:47+00:00",
+      "summary": "After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own.",
+      "lang": "en",
+      "titleKo": "",
+      "summaryKo": "",
+      "summaryEn": "After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own.",
+      "titleEn": "",
+      "tags": [
+        "빅테크"
+      ],
+      "score": 6.0
+    }
+  ],
   "korea": [
     {
-      "title": "오픈AI, 애플에 맞소송…\"협력업체 압박해 AI 기기 생산 방해\"",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=217889",
+      "title": "앤트로픽, 클로드 'AI 연구 방해' 의혹 부인…연구 능력 제한은 인정",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=217905",
       "source": "AI타임스",
       "sourceId": "aitimes",
-      "publishedAt": "2026-11-28T12:02:54+00:00",
-      "summary": "오픈AI가 애플을 상대로 맞소송을 제기하며 자사의 AI 기기 개발을 방해하기 위해 제조 협력업체에 압력을 행사했다고 주장했다. 불공정한 고용 계약과 영업비밀 침해 의혹도 제기하면서 양사의 갈등이 인",
+      "publishedAt": "2026-11-29T09:54:11+00:00",
+      "summary": "앤트로픽의 '클로드'가 사용자의 AI 연구를 의도적으로 방해한다는 의혹에 휩싸였다. 앤트로픽은 업무 방해를 목적으로 모델을 훈련한 적이 없다고 반박했으나, AI 개발 속도를 통제하기 위해 최신 모델",
       "lang": "ko",
       "titleKo": "",
       "summaryKo": "",
-      "summaryEn": "OpenAI filed a countersuit against Apple in a San Jose federal court, alleging Apple pressured manufacturers to hinder its AI device development, and raised claims of unfair employment contracts and trade secret misuse.",
-      "titleEn": "OpenAI Countersues Apple, Alleging It Pressured Suppliers to Block OpenAI's AI Device Production",
+      "summaryEn": "",
+      "titleEn": "",
+      "tags": [
+        "빅테크"
+      ],
+      "score": 6.0
+    },
+    {
+      "title": "미 블랙프라이데이 매출 17.5조 역대 최대…AI 쇼핑 영향력 확대",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=217902",
+      "source": "AI타임스",
+      "sourceId": "aitimes",
+      "publishedAt": "2026-11-29T09:19:42+00:00",
+      "summary": "미국의 블랙프라이데이 온라인 매출이 전년 대비 11% 증가하며 사상 최대치를 기록했다. 최근 몇년간 AI가 구매 결정에 미치는 영향이 빠르게 커진 데 이어 올해는 상품 검색과 가격 비교를 넘어 구매",
+      "lang": "ko",
+      "titleKo": "",
+      "summaryKo": "",
+      "summaryEn": "",
+      "titleEn": "",
       "tags": [
         "빅테크",
+        "마케팅 영향"
+      ],
+      "score": 8.5
+    },
+    {
+      "title": "KT, 사장이지 AI 마케팅·매출 분석 기능 강화",
+      "url": "https://zdnet.co.kr/view/?no=20261129102434",
+      "source": "ZDNet Korea",
+      "sourceId": "zdnet-korea",
+      "publishedAt": "2026-11-29T01:33:21+00:00",
+      "summary": "[지디넷코리아]KT가 소상공인 플랫폼 사장이지에 AI 마케팅 서비스를 추가하고 매출 분석 기능을 고도화했다.KT는 사장이지에 AI 마케팅 서비스 소상공인 마케팅 AI(소마AI)를 출시했다고 29일 ",
+      "lang": "ko",
+      "titleKo": "",
+      "summaryKo": "",
+      "summaryEn": "",
+      "titleEn": "",
+      "tags": [
+        "마케팅 영향"
+      ],
+      "score": 6.5
+    },
+    {
+      "title": "\"폭탄 설치했다\" 추임새까지 똑같은 AI목소리…美 허위신고 비상",
+      "url": "https://zdnet.co.kr/view/?no=20261129091740",
+      "source": "ZDNet Korea",
+      "sourceId": "zdnet-korea",
+      "publishedAt": "2026-11-29T01:31:04+00:00",
+      "summary": "[지디넷코리아]미국 전역에서 인공지능(AI)이 생성한 가짜 목소리로 911에 허위 긴급 신고를 거는 신종 범죄, 이른바 'AI 스와팅(Swatting)'이 확산돼 공공 안전 당국이 골머리를 앓고 있",
+      "lang": "ko",
+      "titleKo": "",
+      "summaryKo": "",
+      "summaryEn": "",
+      "titleEn": "",
+      "tags": [
         "정책·법·보안"
       ],
-      "score": 7.0
+      "score": 5.0
     }
   ]
 }

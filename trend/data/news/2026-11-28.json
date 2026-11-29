@@ -1,6 +1,6 @@
 {
   "date": "2026-11-28",
-  "updatedAt": "2026-11-28T12:50+09:00",
+  "updatedAt": "2026-11-29T10:48+09:00",
   "global": [],
   "korea": [
     {
@@ -13,8 +13,8 @@
       "lang": "ko",
       "titleKo": "",
       "summaryKo": "",
-      "summaryEn": "",
-      "titleEn": "",
+      "summaryEn": "OpenAI filed a countersuit against Apple in a San Jose federal court, alleging Apple pressured manufacturers to hinder its AI device development, and raised claims of unfair employment contracts and trade secret misuse.",
+      "titleEn": "OpenAI Countersues Apple, Alleging It Pressured Suppliers to Block OpenAI's AI Device Production",
       "tags": [
         "빅테크",
         "정책·법·보안"

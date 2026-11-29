@@ -1,7 +1,25 @@
 {
   "date": "2026-11-27",
-  "updatedAt": "2026-11-28T10:48+09:00",
-  "global": [],
+  "updatedAt": "2026-11-27T09:00+09:00",
+  "global": [
+    {
+      "title": "Clay helps sales teams win with Codex and ChatGPT",
+      "url": "https://openai.com/business/customer-stories/clay-plugins-openai",
+      "source": "OpenAI Blog",
+      "sourceId": "openai-blog",
+      "publishedAt": "2026-11-24T00:00:00+00:00",
+      "summary": "ChatGPT and Codex integrations help Clay’s users research deals and turn data into go-to-market plays, with GPT-6 models handling the reasoning.",
+      "lang": "en",
+      "titleKo": "Clay, Codex·ChatGPT로 영업팀 성과 끌어올린다",
+      "summaryKo": "Clay 사용자들은 ChatGPT·Codex 연동으로 거래를 조사하고 데이터를 고투마켓 전략으로 전환하며, 추론은 GPT-6 모델이 맡는다.",
+      "summaryEn": "ChatGPT and Codex integrations help Clay's users research deals and turn data into go-to-market plays, with GPT-6 models handling the reasoning.",
+      "titleEn": "",
+      "tags": [
+        "빅테크"
+      ],
+      "score": 5.0
+    }
+  ],
   "korea": [
     {
       "title": "앤트로픽, MCP 서버에 '스킬' 도입…AI 에이전트에 업무 노하우까지 전달",

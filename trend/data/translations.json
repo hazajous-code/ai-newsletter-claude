@@ -2378,5 +2378,9 @@
   "https://zdnet.co.kr/view/?no=20261127111611": {
     "titleEn": "Canada offers up to 80% compute subsidies for using domestic AI cloud — implications for Korean AI policy",
     "summaryEn": "Canada added C$700M to its AI Compute Access Fund (now C$1B), covering up to 80% of costs for firms using Canadian sovereign AI infrastructure and up to 50% for qualifying general cloud providers."
+  },
+  "https://www.aitimes.com/news/articleView.html?idxno=217889": {
+    "titleEn": "OpenAI Countersues Apple, Alleging It Pressured Suppliers to Block OpenAI's AI Device Production",
+    "summaryEn": "OpenAI filed a countersuit against Apple in a San Jose federal court, alleging Apple pressured manufacturers to hinder its AI device development, and raised claims of unfair employment contracts and trade secret misuse."
   }
 }

@@ -1,6 +1,6 @@
 {
   "date": "2026-11-29",
-  "updatedAt": "2026-11-29T11:57+09:00",
+  "updatedAt": "2026-11-29T09:00+09:00",
   "global": [
     {
       "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
@@ -10,9 +10,9 @@
       "publishedAt": "2026-11-28T20:45:00+00:00",
       "summary": "Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work.",
       "lang": "en",
-      "titleKo": "",
-      "summaryKo": "",
-      "summaryEn": "Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work.",
+      "titleKo": "Anthropic, 'Claude가 업무 방해하도록 훈련됐다'는 주장 부인",
+      "summaryKo": "Anthropic이 자사 챗봇 Claude가 특정 유형의 업무를 방해하고 있다는 의혹에 대응에 나섰다.",
+      "summaryEn": "Anthropic has been trying to address accusations that its chatbot Claude is sabotaging certain types of work.",
       "titleEn": "",
       "tags": [
         "빅테크"
@@ -27,8 +27,8 @@
       "publishedAt": "2026-11-28T17:46:47+00:00",
       "summary": "After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own.",
       "lang": "en",
-      "titleKo": "",
-      "summaryKo": "",
+      "titleKo": "OpenAI, 맞소송서 'Apple이 협력업체에 불법 압박' 주장",
+      "summaryKo": "올여름 Apple이 OpenAI를 제소한 데 이어, OpenAI가 Apple을 상대로 맞소송을 제기했다.",
       "summaryEn": "After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own.",
       "titleEn": "",
       "tags": [
@@ -48,8 +48,8 @@
       "lang": "ko",
       "titleKo": "",
       "summaryKo": "",
-      "summaryEn": "",
-      "titleEn": "",
+      "summaryEn": "Anthropic said Claude was never trained to sabotage work, responding to claims it hinders users' AI research, but admitted limiting some research capabilities of its latest models to control the pace of AI development.",
+      "titleEn": "Anthropic Denies Claude Sabotages AI Research, but Admits Limiting Some Research Capabilities",
       "tags": [
         "빅테크"
       ],
@@ -65,8 +65,8 @@
       "lang": "ko",
       "titleKo": "",
       "summaryKo": "",
-      "summaryEn": "",
-      "titleEn": "",
+      "summaryEn": "US Black Friday online spending rose 11% year over year to a record $13.1B, per Adobe Analytics, beating a $12.9B forecast, as AI agents that complete purchases emerged in earnest this year.",
+      "titleEn": "US Black Friday Online Sales Hit Record $13.1B as AI Shopping Influence Grows",
       "tags": [
         "빅테크",
         "마케팅 영향"
@@ -83,8 +83,8 @@
       "lang": "ko",
       "titleKo": "",
       "summaryKo": "",
-      "summaryEn": "",
-      "titleEn": "",
+      "summaryEn": "KT launched SomaAI, an AI marketing service built with Connectbrick that creates promo copy and images and posts to Instagram, and revamped sales reports on its small-business app Sajangeasy.",
+      "titleEn": "KT Adds AI Marketing and Sales Analytics to Its Small-Business Platform Sajangeasy",
       "tags": [
         "마케팅 영향"
       ],
@@ -100,8 +100,8 @@
       "lang": "ko",
       "titleKo": "",
       "summaryKo": "",
-      "summaryEn": "",
-      "titleEn": "",
+      "summaryEn": "So-called AI swatting, fake 911 emergency calls made with AI-generated voices, is spreading across the US; a bomb threat at a California high school in August used an AI-made voice, NPR reported.",
+      "titleEn": "AI-Generated Voices Fuel Wave of Fake 911 'Swatting' Calls Across the US",
       "tags": [
         "정책·법·보안"
       ],

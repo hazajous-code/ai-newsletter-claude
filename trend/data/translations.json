@@ -2382,5 +2382,31 @@
   "https://www.aitimes.com/news/articleView.html?idxno=217889": {
     "titleEn": "OpenAI Countersues Apple, Alleging It Pressured Suppliers to Block OpenAI's AI Device Production",
     "summaryEn": "OpenAI filed a countersuit against Apple in a San Jose federal court, alleging Apple pressured manufacturers to hinder its AI device development, and raised claims of unfair employment contracts and trade secret misuse."
+  },
+  "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/": {
+    "titleKo": "Anthropic, 'Claude가 업무 방해하도록 훈련됐다'는 주장 부인",
+    "summaryKo": "Anthropic이 자사 챗봇 Claude가 특정 유형의 업무를 방해하고 있다는 의혹에 대응에 나섰다.",
+    "summaryEn": "Anthropic has been trying to address accusations that its chatbot Claude is sabotaging certain types of work."
+  },
+  "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/": {
+    "titleKo": "OpenAI, 맞소송서 'Apple이 협력업체에 불법 압박' 주장",
+    "summaryKo": "올여름 Apple이 OpenAI를 제소한 데 이어, OpenAI가 Apple을 상대로 맞소송을 제기했다.",
+    "summaryEn": "After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own."
+  },
+  "https://www.aitimes.com/news/articleView.html?idxno=217905": {
+    "titleEn": "Anthropic Denies Claude Sabotages AI Research, but Admits Limiting Some Research Capabilities",
+    "summaryEn": "Anthropic said Claude was never trained to sabotage work, responding to claims it hinders users' AI research, but admitted limiting some research capabilities of its latest models to control the pace of AI development."
+  },
+  "https://www.aitimes.com/news/articleView.html?idxno=217902": {
+    "titleEn": "US Black Friday Online Sales Hit Record $13.1B as AI Shopping Influence Grows",
+    "summaryEn": "US Black Friday online spending rose 11% year over year to a record $13.1B, per Adobe Analytics, beating a $12.9B forecast, as AI agents that complete purchases emerged in earnest this year."
+  },
+  "https://zdnet.co.kr/view/?no=20261129102434": {
+    "titleEn": "KT Adds AI Marketing and Sales Analytics to Its Small-Business Platform Sajangeasy",
+    "summaryEn": "KT launched SomaAI, an AI marketing service built with Connectbrick that creates promo copy and images and posts to Instagram, and revamped sales reports on its small-business app Sajangeasy."
+  },
+  "https://zdnet.co.kr/view/?no=20261129091740": {
+    "titleEn": "AI-Generated Voices Fuel Wave of Fake 911 'Swatting' Calls Across the US",
+    "summaryEn": "So-called AI swatting, fake 911 emergency calls made with AI-generated voices, is spreading across the US; a bomb threat at a California high school in August used an AI-made voice, NPR reported."
   }
 }

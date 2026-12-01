@@ -2408,5 +2408,21 @@
   "https://zdnet.co.kr/view/?no=20261129091740": {
     "titleEn": "AI-Generated Voices Fuel Wave of Fake 911 'Swatting' Calls Across the US",
     "summaryEn": "So-called AI swatting, fake 911 emergency calls made with AI-generated voices, is spreading across the US; a bomb threat at a California high school in August used an AI-made voice, NPR reported."
+  },
+  "https://www.aitimes.com/news/articleView.html?idxno=217921": {
+    "titleEn": "China Telecom Trains 285B-Parameter Model on 8,192 Huawei Chips",
+    "summaryEn": "China Telecom's Xingchen AGI lab pretrained its open-weight Xing 4.1 Preview model on a cluster of 8,192 Huawei Ascend 910C chips, claiming training efficiency up to 93% of Nvidia chips at equivalent compute."
+  },
+  "https://www.aitimes.com/news/articleView.html?idxno=217924": {
+    "titleEn": "Korean Startup Wapo Launches 'SnowPea' AI Browser for Web Task Automation and Coding",
+    "summaryEn": "Wapo launched SnowPea Browser, an AI-agent browser that handles search, shopping, bookings, writing and coding via natural-language commands. It works with ChatGPT and Claude accounts and also supports local LLMs."
+  },
+  "https://zdnet.co.kr/view/?no=20261130102953": {
+    "titleEn": "Dalpha Partners with KAIST AI Graduate School to Advance 'Social World Models'",
+    "summaryEn": "Dalpha signed a research contract with KAIST's COCO Lab to develop social world models that predict human behavior, covering LLM-agent social simulation, synthetic behavioral data and a public benchmark."
+  },
+  "https://zdnet.co.kr/view/?no=20261130102242": {
+    "titleEn": "KOSA and KHIDI Team Up to Drive AI Adoption and Talent in Korea's Bio-Health Sector",
+    "summaryEn": "Korea Software Industry Association (KOSA) signed an MOU with the Korea Health Industry Development Institute to support AI transformation, training and consulting for bio-health companies and nurture industry AI talent."
   }
 }

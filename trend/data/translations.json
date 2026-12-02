@@ -2424,5 +2424,41 @@
   "https://zdnet.co.kr/view/?no=20261130102242": {
     "titleEn": "KOSA and KHIDI Team Up to Drive AI Adoption and Talent in Korea's Bio-Health Sector",
     "summaryEn": "Korea Software Industry Association (KOSA) signed an MOU with the Korea Health Industry Development Institute to support AI transformation, training and consulting for bio-health companies and nurture industry AI talent."
+  },
+  "https://blogs.nvidia.com/blog/wireless-networks-physical-ai/": {
+    "titleKo": "NVIDIA, 무선 네트워크를 피지컬 AI 플랫폼으로…'Aerial Sense' 공개",
+    "summaryKo": "NVIDIA가 5G(향후 6G) 신호에서 정보를 뽑아 별도 레이더 없이 사물을 감지·추적·위치 파악하는 오픈소스 포트폴리오 Aerial Sense를 공개했다. 소프트웨어·개발 도구·데이터셋을 포함한다.",
+    "summaryEn": "NVIDIA announced Aerial Sense, an open-source portfolio that extracts information from 5G and future 6G signals to detect, track and locate objects without dedicated radar hardware."
+  },
+  "https://www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now/": {
+    "titleKo": "AI가 수학 최대 난제 해결을 도왔다…그다음은?",
+    "summaryKo": "MIT Technology Review는 AI가 수학의 최대 난제 해결에 기여한 뒤의 과제를 다뤘다. 필즈상 수상자인 케임브리지대 티모시 가워스는 지난주 영국 의회 콘퍼런스에서 이에 대해 발언했다.",
+    "summaryEn": "MIT Technology Review looks at what comes next after AI helped crack math's No. 1 problem, citing remarks by Fields Medalist Timothy Gowers of Cambridge at a conference in the UK Houses of Parliament."
+  },
+  "https://www.technologyreview.com/2026/11/30/1150115/explain-ai-potential-threat-encryption/": {
+    "titleKo": "AI가 암호화를 위협할 수 있다? 알아야 할 핵심 정리",
+    "summaryKo": "한 프론티어 AI 연구소가 큰 수의 소인수분해를 기존 예상보다 훨씬 쉽게 만드는 수학적 돌파구를 확보했다는 소문이 있으며, 사실이라면 암호화에 영향을 줄 수 있다고 MIT Technology Review가 설명했다.",
+    "summaryEn": "MIT Technology Review explains rumors that a frontier lab has a mathematical breakthrough making factoring large numbers far easier than thought, which, if true, could affect encryption."
+  },
+  "https://openai.com/business/customer-stories/netomi-2026": {
+    "titleKo": "Netomi, OpenAI 모델로 기업용 '에이전틱 웹' 구현",
+    "summaryKo": "Netomi의 Agentic Digital Experience Studio는 OpenAI의 프론티어 모델을 활용해 고객이 탐색하는 순간마다 브랜드의 디지털 경험을 맞춤 구성한다.",
+    "summaryEn": "Netomi's Agentic Digital Experience Studio uses OpenAI's frontier models to shape a brand's digital experience as each customer explores it."
+  },
+  "https://www.aitimes.com/news/articleView.html?idxno=218003": {
+    "titleEn": "Korean AI Inference Startup Nota Raises KRW 33.4B from SBVA, SK Networks and Others",
+    "summaryEn": "Nota, a KOSDAQ-listed AI inference optimization firm, is issuing KRW 33.4B in private convertible bonds to SBVA, SK Networks and Interlace Asset Management, with SK Networks joining as a new investor."
+  },
+  "https://www.aitimes.com/news/articleView.html?idxno=217977": {
+    "titleEn": "Google Plans Proactive, Personalized Search That Generates Missing Content with AI",
+    "summaryEn": "Business Insider reports Google search head Liz Reid shared a post-2027 roadmap merging search, chatbot and assistant into a 'personal knowledge agent' that surfaces info unprompted and generates content."
+  },
+  "https://zdnet.co.kr/view/?no=20261201173416": {
+    "titleEn": "Ericsson: Generative AI Is Reshaping Mobile Traffic, with Uplink at 70%",
+    "summaryEn": "Ericsson's Mobility Report found consumer gen-AI rose from 0.06% to 0.31% of one operator's mobile traffic in 18 months, with a roughly 7:3 uplink-to-downlink ratio versus about 1:9 for typical mobile data."
+  },
+  "https://www.etnews.com/20261201000322": {
+    "titleEn": "Korea's 2027 Software Outlook: AI Agents to Reshape Enterprise Operations and SaaS Subscription Models",
+    "summaryEn": "At Korea's 2027 SW Industry Outlook Conference, hosted by the Ministry of Science and ICT and SPRi, speakers said running AI agents safely will drive competitiveness and reshape software subscription models."
   }
 }

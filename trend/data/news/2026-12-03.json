@@ -1,0 +1,113 @@
+{
+  "date": "2026-12-03",
+  "updatedAt": "2026-12-03T02:21+09:00",
+  "global": [
+    {
+      "title": "Instagram bans ‘unlabeled realistic AI content’ from recommendations",
+      "url": "https://www.theverge.com/tech/1048699/instagram-unlabeled-ai-content-recommendations-blocked",
+      "source": "The Verge",
+      "sourceId": "the-verge",
+      "publishedAt": "2026-12-02T16:00:00+00:00",
+      "summary": "Meta is introducing new rules to help Instagram and Facebook users avoid seeing AI fakes in their feed that haven't been clearly labeled. In new changes announced today, ",
+      "lang": "en",
+      "titleKo": "",
+      "summaryKo": "",
+      "summaryEn": "Meta is introducing new rules to help Instagram and Facebook users avoid seeing AI fakes in their feed that haven't been clearly labeled. In new changes announced today, Meta says its expanding AI labeling requirements t",
+      "titleEn": "",
+      "tags": [
+        "빅테크",
+        "정책·법·보안"
+      ],
+      "score": 7.0
+    },
+    {
+      "title": "Bringing dots to more people in ChatGPT",
+      "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+      "source": "OpenAI Blog",
+      "sourceId": "openai-blog",
+      "publishedAt": "2026-12-02T00:00:00+00:00",
+      "summary": "Dots are now available with ChatGPT Plus worldwide. Get a proactive assistant that handles everyday tasks, works across your apps, and helps at home and at work.",
+      "lang": "en",
+      "titleKo": "",
+      "summaryKo": "",
+      "summaryEn": "Dots are now available with ChatGPT Plus worldwide. Get a proactive assistant that handles everyday tasks, works across your apps, and helps at home and at work.",
+      "titleEn": "",
+      "tags": [
+        "빅테크"
+      ],
+      "score": 6.0
+    },
+    {
+      "title": "Netomi unlocks the agentic web for the enterprise",
+      "url": "https://openai.com/business/customer-stories/netomi-2026",
+      "source": "OpenAI Blog",
+      "sourceId": "openai-blog",
+      "publishedAt": "2026-11-30T08:00:00+00:00",
+      "summary": "Netomi’s Agentic Digital Experience Studio uses OpenAI’s frontier intelligence to shape a brand’s digital world as each customer explores it.",
+      "lang": "en",
+      "titleKo": "Netomi, OpenAI 모델로 기업용 '에이전틱 웹' 구현",
+      "summaryKo": "Netomi의 Agentic Digital Experience Studio는 OpenAI의 프론티어 모델을 활용해 고객이 탐색하는 순간마다 브랜드의 디지털 경험을 맞춤 구성한다.",
+      "summaryEn": "Netomi's Agentic Digital Experience Studio uses OpenAI's frontier models to shape a brand's digital experience as each customer explores it.",
+      "titleEn": "",
+      "tags": [
+        "빅테크"
+      ],
+      "score": 5.0
+    }
+  ],
+  "korea": [
+    {
+      "title": "GPT-6.2 아스트라, 전문가가 5개월간 설계한 해킹 시험 5시간 만에 돌파",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218039",
+      "source": "AI타임스",
+      "sourceId": "aitimes",
+      "publishedAt": "2026-12-02T18:06:32+00:00",
+      "summary": "오픈AI의 최신 AI 모델 'GPT-6.2 아스트라'가 인간 사이버 보안 전문가들이 5개월에 걸쳐 설계한 최고 난도 해킹 시험을 최단 약 5시간 만에 통과했다. 새로운 공격 경로를 스스로 발견하는 ",
+      "lang": "ko",
+      "titleKo": "",
+      "summaryKo": "",
+      "summaryEn": "",
+      "titleEn": "",
+      "tags": [
+        "빅테크",
+        "출시·발표"
+      ],
+      "score": 8.0
+    },
+    {
+      "title": "구글, AI 검색 '블랙박스' 개방…콘텐츠 클릭 수·클릭률 공개",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218029",
+      "source": "AI타임스",
+      "sourceId": "aitimes",
+      "publishedAt": "2026-12-02T17:21:01+00:00",
+      "summary": "구글이 AI 검색 결과를 통해 웹사이트에 얼마나 많은 이용자가 유입되는지 확인할 수 있는 데이터를 공개한다. 그동안 외부 조사기관의 추정치에 의존했던 미디어와 콘텐츠 제작자들이 AI 검색이 자사 트",
+      "lang": "ko",
+      "titleKo": "",
+      "summaryKo": "",
+      "summaryEn": "",
+      "titleEn": "",
+      "tags": [
+        "빅테크",
+        "마케팅 영향"
+      ],
+      "score": 9.5
+    },
+    {
+      "title": "뉴소프트, RSNA 2026에서 풀 매트릭스 광자 계수 CT 포트폴리오와 AI 혁신 기술 공개",
+      "url": "https://zdnet.co.kr/view/?no=20261202231003",
+      "source": "ZDNet Korea",
+      "sourceId": "zdnet-korea",
+      "publishedAt": "2026-12-02T14:10:03+00:00",
+      "summary": "[지디넷코리아]시카고 2026년 12월 2일 /PRNewswire/ -- 디지털 지능 기술과 의료 영상을 결합해 의료 발전을 이끄는 글로벌 선도 기업 뉴소프트 메디컬 시스템즈(Neusoft Medi",
+      "lang": "ko",
+      "titleKo": "",
+      "summaryKo": "",
+      "summaryEn": "",
+      "titleEn": "",
+      "tags": [
+        "출시·발표"
+      ],
+      "score": 5.0
+    }
+  ]
+}

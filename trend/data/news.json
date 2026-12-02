@@ -1,18 +1,36 @@
 {
-  "date": "2026-12-01",
-  "updatedAt": "2026-12-02T10:53+09:00",
+  "date": "2026-12-03",
+  "updatedAt": "2026-12-03T02:21+09:00",
   "global": [
     {
-      "title": "NVIDIA Advances Wireless Networks as Platforms for Physical AI",
-      "url": "https://blogs.nvidia.com/blog/wireless-networks-physical-ai/",
-      "source": "NVIDIA Blog",
-      "sourceId": "nvidia-blog",
-      "publishedAt": "2026-12-01T10:00:52+00:00",
-      "summary": "Wireless networks are built to connect devices, but the same signals can also help them understand the physical world. NVIDIA Aerial Sense, a new open source portfolio an",
+      "title": "Instagram bans ‘unlabeled realistic AI content’ from recommendations",
+      "url": "https://www.theverge.com/tech/1048699/instagram-unlabeled-ai-content-recommendations-blocked",
+      "source": "The Verge",
+      "sourceId": "the-verge",
+      "publishedAt": "2026-12-02T16:00:00+00:00",
+      "summary": "Meta is introducing new rules to help Instagram and Facebook users avoid seeing AI fakes in their feed that haven't been clearly labeled. In new changes announced today, ",
       "lang": "en",
-      "titleKo": "NVIDIA, 무선 네트워크를 피지컬 AI 플랫폼으로…'Aerial Sense' 공개",
-      "summaryKo": "NVIDIA가 5G(향후 6G) 신호에서 정보를 뽑아 별도 레이더 없이 사물을 감지·추적·위치 파악하는 오픈소스 포트폴리오 Aerial Sense를 공개했다. 소프트웨어·개발 도구·데이터셋을 포함한다.",
-      "summaryEn": "NVIDIA announced Aerial Sense, an open-source portfolio that extracts information from 5G and future 6G signals to detect, track and locate objects without dedicated radar hardware.",
+      "titleKo": "",
+      "summaryKo": "",
+      "summaryEn": "Meta is introducing new rules to help Instagram and Facebook users avoid seeing AI fakes in their feed that haven't been clearly labeled. In new changes announced today, Meta says its expanding AI labeling requirements t",
+      "titleEn": "",
+      "tags": [
+        "빅테크",
+        "정책·법·보안"
+      ],
+      "score": 7.0
+    },
+    {
+      "title": "Bringing dots to more people in ChatGPT",
+      "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+      "source": "OpenAI Blog",
+      "sourceId": "openai-blog",
+      "publishedAt": "2026-12-02T00:00:00+00:00",
+      "summary": "Dots are now available with ChatGPT Plus worldwide. Get a proactive assistant that handles everyday tasks, works across your apps, and helps at home and at work.",
+      "lang": "en",
+      "titleKo": "",
+      "summaryKo": "",
+      "summaryEn": "Dots are now available with ChatGPT Plus worldwide. Get a proactive assistant that handles everyday tasks, works across your apps, and helps at home and at work.",
       "titleEn": "",
       "tags": [
         "빅테크"
@@ -39,74 +57,57 @@
   ],
   "korea": [
     {
-      "title": "노타, SBVA·SK네트웍스 등서 334억 투자 유치…\"AI 추론 최적화 글로벌 확대\"",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218003",
+      "title": "GPT-6.2 아스트라, 전문가가 5개월간 설계한 해킹 시험 5시간 만에 돌파",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218039",
       "source": "AI타임스",
       "sourceId": "aitimes",
-      "publishedAt": "2026-12-01T17:57:31+00:00",
-      "summary": "AI 추론 효율화 솔루션 전문 노타(대표 채명수)가 상장 1년여 만에 기존 투자자의 재투자와 SK네트웍스의 신규 투자를 이끌어 내며 300억원 대 전략 투자를 유치했다.노타(대표 채명수)는 SBVA",
+      "publishedAt": "2026-12-02T18:06:32+00:00",
+      "summary": "오픈AI의 최신 AI 모델 'GPT-6.2 아스트라'가 인간 사이버 보안 전문가들이 5개월에 걸쳐 설계한 최고 난도 해킹 시험을 최단 약 5시간 만에 통과했다. 새로운 공격 경로를 스스로 발견하는 ",
       "lang": "ko",
       "titleKo": "",
       "summaryKo": "",
-      "summaryEn": "Nota, a KOSDAQ-listed AI inference optimization firm, is issuing KRW 33.4B in private convertible bonds to SBVA, SK Networks and Interlace Asset Management, with SK Networks joining as a new investor.",
-      "titleEn": "Korean AI Inference Startup Nota Raises KRW 33.4B from SBVA, SK Networks and Others",
+      "summaryEn": "",
+      "titleEn": "",
       "tags": [
-        "빅테크"
+        "빅테크",
+        "출시·발표"
       ],
-      "score": 6.0
+      "score": 8.0
     },
     {
-      "title": "구글, 검색 넘어 맞춤형 정보 제공...없는 콘텐츠도 AI로 생성",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=217977",
+      "title": "구글, AI 검색 '블랙박스' 개방…콘텐츠 클릭 수·클릭률 공개",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218029",
       "source": "AI타임스",
       "sourceId": "aitimes",
-      "publishedAt": "2026-12-01T17:56:54+00:00",
-      "summary": "구글이 사용자가 검색하지 않아도 관심사에 맞는 정보를 먼저 제공하고, 웹에 없는 콘텐츠까지 AI로 생성하는 방안을 추진하고 있다. 기존 검색에 AI 에이전트 기능을 추가하는 수준을 넘어 검색 자체를",
+      "publishedAt": "2026-12-02T17:21:01+00:00",
+      "summary": "구글이 AI 검색 결과를 통해 웹사이트에 얼마나 많은 이용자가 유입되는지 확인할 수 있는 데이터를 공개한다. 그동안 외부 조사기관의 추정치에 의존했던 미디어와 콘텐츠 제작자들이 AI 검색이 자사 트",
       "lang": "ko",
       "titleKo": "",
       "summaryKo": "",
-      "summaryEn": "Business Insider reports Google search head Liz Reid shared a post-2027 roadmap merging search, chatbot and assistant into a 'personal knowledge agent' that surfaces info unprompted and generates content.",
-      "titleEn": "Google Plans Proactive, Personalized Search That Generates Missing Content with AI",
+      "summaryEn": "",
+      "titleEn": "",
       "tags": [
         "빅테크",
         "마케팅 영향"
       ],
-      "score": 8.5
+      "score": 9.5
     },
     {
-      "title": "AI가 모바일망 트래픽 구조 바꾼다...업링크 비중 70%",
-      "url": "https://zdnet.co.kr/view/?no=20261201173416",
+      "title": "뉴소프트, RSNA 2026에서 풀 매트릭스 광자 계수 CT 포트폴리오와 AI 혁신 기술 공개",
+      "url": "https://zdnet.co.kr/view/?no=20261202231003",
       "source": "ZDNet Korea",
       "sourceId": "zdnet-korea",
-      "publishedAt": "2026-12-01T09:19:48+00:00",
-      "summary": "[지디넷코리아]생성형 AI 확산이 모바일 네트워크 트래픽 구조에도 영향을 미치기 시작했다는 조사 결과가 나왔다. 일반 모바일 데이터가 다운로드 중심인 것과 달리 생성형 AI 트래픽은 업로드 비중이 ",
+      "publishedAt": "2026-12-02T14:10:03+00:00",
+      "summary": "[지디넷코리아]시카고 2026년 12월 2일 /PRNewswire/ -- 디지털 지능 기술과 의료 영상을 결합해 의료 발전을 이끄는 글로벌 선도 기업 뉴소프트 메디컬 시스템즈(Neusoft Medi",
       "lang": "ko",
       "titleKo": "",
       "summaryKo": "",
-      "summaryEn": "Ericsson's Mobility Report found consumer gen-AI rose from 0.06% to 0.31% of one operator's mobile traffic in 18 months, with a roughly 7:3 uplink-to-downlink ratio versus about 1:9 for typical mobile data.",
-      "titleEn": "Ericsson: Generative AI Is Reshaping Mobile Traffic, with Uplink at 70%",
+      "summaryEn": "",
+      "titleEn": "",
       "tags": [
-        "빅테크"
+        "출시·발표"
       ],
-      "score": 6.0
-    },
-    {
-      "title": "AI 에이전트 확산 시대, 기업 운영부터 SW 구독 모델까지 바뀐다",
-      "url": "https://www.etnews.com/20261201000322",
-      "source": "전자신문",
-      "sourceId": "etnews",
-      "publishedAt": "2026-12-01T08:30:00+00:00",
-      "summary": "인공지능(AI) 에이전트가 기업의 핵심 업무를 맡으면서 이를 안전하게 운영하는 능력이 기업 경쟁력을 좌우할 것이라는 전망이 나왔다. 에이전트 확산으로 기업용 소프트웨어(SW)의 구독형 수익 모델도 ",
-      "lang": "ko",
-      "titleKo": "",
-      "summaryKo": "",
-      "summaryEn": "At Korea's 2027 SW Industry Outlook Conference, hosted by the Ministry of Science and ICT and SPRi, speakers said running AI agents safely will drive competitiveness and reshape software subscription models.",
-      "titleEn": "Korea's 2027 Software Outlook: AI Agents to Reshape Enterprise Operations and SaaS Subscription Models",
-      "tags": [
-        "빅테크",
-        "정책·법·보안"
-      ],
-      "score": 7.0
+      "score": 5.0
     }
   ]
 }

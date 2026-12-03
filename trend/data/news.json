@@ -1,18 +1,123 @@
 {
-  "date": "2026-12-03",
-  "updatedAt": "2026-12-03T10:48+09:00",
+  "date": "2026-12-04",
+  "updatedAt": "2026-12-04T06:27+09:00",
   "global": [
     {
-      "title": "Instagram bans ‘unlabeled realistic AI content’ from recommendations",
-      "url": "https://www.theverge.com/tech/1048699/instagram-unlabeled-ai-content-recommendations-blocked",
+      "title": "OpenAI slapped with a human rights complaint over its climate pollution",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate",
       "source": "The Verge",
       "sourceId": "the-verge",
-      "publishedAt": "2026-12-02T16:00:00+00:00",
-      "summary": "Meta is introducing new rules to help Instagram and Facebook users avoid seeing AI fakes in their feed that haven't been clearly labeled. In new changes announced today, ",
+      "publishedAt": "2026-12-03T20:22:46+00:00",
+      "summary": "OpenAI is failing to prevent \"human rights harms\" brought on by the effects of energy-hungry AI data centers on climate change, a new complaint filed with the United Nati",
       "lang": "en",
-      "titleKo": "Instagram, 라벨 없는 '실사형 AI 콘텐츠' 추천 노출 금지",
-      "summaryKo": "Meta가 AI 라벨 의무를 실사형 이미지로 확대하고, 라벨이 없는 실사형 AI 콘텐츠는 Instagram·Facebook 추천에 노출되지 않도록 하는 새 규칙을 발표했다.",
-      "summaryEn": "Meta is expanding AI labeling requirements to photorealistic images and making unlabeled realistic AI content ineligible for recommendations on Instagram and Facebook.",
+      "titleKo": "",
+      "summaryKo": "",
+      "summaryEn": "OpenAI is failing to prevent \"human rights harms\" brought on by the effects of energy-hungry AI data centers on climate change, a new complaint filed with the United Nations Human Rights Council alleges. The complaint ma",
+      "titleEn": "",
+      "tags": [
+        "빅테크"
+      ],
+      "score": 6.0
+    },
+    {
+      "title": "The most important indicator in AI hasn’t turned red yet",
+      "url": "https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/",
+      "source": "TechCrunch",
+      "sourceId": "techcrunch",
+      "publishedAt": "2026-12-03T19:59:55+00:00",
+      "summary": "Closely watched GPU rental prices are holding steady as the compute market assesses the state of Nvidia.",
+      "lang": "en",
+      "titleKo": "",
+      "summaryKo": "",
+      "summaryEn": "Closely watched GPU rental prices are holding steady as the compute market assesses the state of Nvidia.",
+      "titleEn": "",
+      "tags": [
+        "빅테크"
+      ],
+      "score": 6.0
+    },
+    {
+      "title": "Introducing mid-conversation instructions in the Gemini API",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+      "source": "Google AI Blog",
+      "sourceId": "google-ai-blog",
+      "publishedAt": "2026-12-03T18:00:00+00:00",
+      "summary": "Mid-conversation instruction and tool changes preview",
+      "lang": "en",
+      "titleKo": "",
+      "summaryKo": "",
+      "summaryEn": "Mid-conversation instruction and tool changes preview",
+      "titleEn": "",
+      "tags": [
+        "빅테크",
+        "출시·발표"
+      ],
+      "score": 7.0
+    },
+    {
+      "title": "My AI shopping agent failed me on Black Friday",
+      "url": "https://www.theverge.com/report/1049633/black-friday-cyber-monday-agentic-ai-shopping-test",
+      "source": "The Verge",
+      "sourceId": "the-verge",
+      "publishedAt": "2026-12-03T17:42:52+00:00",
+      "summary": "Leading up to the holiday shopping season, tech companies have introduced consumer-facing bots that can read a person's email, browse the web, and supposedly make purchas",
+      "lang": "en",
+      "titleKo": "",
+      "summaryKo": "",
+      "summaryEn": "Leading up to the holiday shopping season, tech companies have introduced consumer-facing bots that can read a person's email, browse the web, and supposedly make purchases on their behalf. The promise is that AI could s",
+      "titleEn": "",
+      "tags": [
+        "마케팅 영향"
+      ],
+      "score": 6.5
+    },
+    {
+      "title": "NVIDIA’s Rory Kelleher: In Healthcare, AI Agents Head to the Bedside and the Bench",
+      "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-rory-kelleher-healthcare/",
+      "source": "NVIDIA Blog",
+      "sourceId": "nvidia-blog",
+      "publishedAt": "2026-12-03T16:00:33+00:00",
+      "summary": "At a time when the world is expected to face a shortage of 11 million healthcare workers by 2030, super intelligence can help deliver more care and more breakthroughs for",
+      "lang": "en",
+      "titleKo": "",
+      "summaryKo": "",
+      "summaryEn": "At a time when the world is expected to face a shortage of 11 million healthcare workers by 2030, super intelligence can help deliver more care and more breakthroughs for every patient, NVIDIA’s Rory Kelleher said in a h",
+      "titleEn": "",
+      "tags": [
+        "빅테크"
+      ],
+      "score": 6.0
+    },
+    {
+      "title": "That Dystopian AI Breakup Service Is Actually a Marketing Stunt",
+      "url": "https://www.wired.com/story/that-dystopian-ai-breakup-service-is-actually-a-marketing-stunt/",
+      "source": "WIRED",
+      "sourceId": "wired",
+      "publishedAt": "2026-12-03T14:00:00+00:00",
+      "summary": "Gentlr promises a “zero rupture” breakup with the help of an AI replica. It’s a fake startup promoting a horror film—but the future it imagines is already here.",
+      "lang": "en",
+      "titleKo": "",
+      "summaryKo": "",
+      "summaryEn": "Gentlr promises a “zero rupture” breakup with the help of an AI replica. It’s a fake startup promoting a horror film—but the future it imagines is already here.",
+      "titleEn": "",
+      "tags": [
+        "마케팅 영향"
+      ],
+      "score": 6.5
+    }
+  ],
+  "korea": [
+    {
+      "title": "오픈AI·앤트로픽 등 8개사 공동성명...\"암호화 체계 신속 전환해야\"",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218082",
+      "source": "AI타임스",
+      "sourceId": "aitimes",
+      "publishedAt": "2026-12-04T05:50:46+00:00",
+      "summary": "오픈AI와 앤트로픽, 구글 등 미국의 주요 기술 기업 8곳이 공동성명을 발표하고 전 세계 기업과 정부 기관에 양자내성암호(PQC)로의 신속한 전환을 촉구했다. 이는 AI의 발전이 기존 암호화 시스템",
+      "lang": "ko",
+      "titleKo": "",
+      "summaryKo": "",
+      "summaryEn": "",
       "titleEn": "",
       "tags": [
         "빅테크",
@@ -21,93 +126,21 @@
       "score": 7.0
     },
     {
-      "title": "Bringing dots to more people in ChatGPT",
-      "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
-      "source": "OpenAI Blog",
-      "sourceId": "openai-blog",
-      "publishedAt": "2026-12-02T00:00:00+00:00",
-      "summary": "Dots are now available with ChatGPT Plus worldwide. Get a proactive assistant that handles everyday tasks, works across your apps, and helps at home and at work.",
-      "lang": "en",
-      "titleKo": "ChatGPT 'Dots', 더 많은 사용자에게 확대",
-      "summaryKo": "일상 업무를 처리하고 여러 앱을 넘나들며 돕는 능동형 어시스턴트 Dots를 이제 전 세계 ChatGPT Plus 사용자가 이용할 수 있다.",
-      "summaryEn": "Dots, a proactive assistant that handles everyday tasks and works across apps, is now available to ChatGPT Plus users worldwide.",
+      "title": "AI, 살아 있는 쥐의 뇌 활동 관찰...3일 만에 행동 예측 모델 구축",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218075",
+      "source": "AI타임스",
+      "sourceId": "aitimes",
+      "publishedAt": "2026-12-03T17:58:01+00:00",
+      "summary": "AI 에이전트가 살아 있는 쥐의 뇌 활동을 실시간으로 관찰하고 직접 실험을 설계해 사흘 만에 뇌 활동과 행동을 예측하는 디지털 모델을 구축했다. 주어진 데이터를 분석하는 데 그치지 않고, AI가 스",
+      "lang": "ko",
+      "titleKo": "",
+      "summaryKo": "",
+      "summaryEn": "",
       "titleEn": "",
       "tags": [
         "빅테크"
       ],
-      "score": 5.0
-    },
-    {
-      "title": "Netomi unlocks the agentic web for the enterprise",
-      "url": "https://openai.com/business/customer-stories/netomi-2026",
-      "source": "OpenAI Blog",
-      "sourceId": "openai-blog",
-      "publishedAt": "2026-11-30T08:00:00+00:00",
-      "summary": "Netomi’s Agentic Digital Experience Studio uses OpenAI’s frontier intelligence to shape a brand’s digital world as each customer explores it.",
-      "lang": "en",
-      "titleKo": "Netomi, OpenAI 모델로 기업용 '에이전틱 웹' 구현",
-      "summaryKo": "Netomi의 Agentic Digital Experience Studio는 OpenAI의 프론티어 모델을 활용해 고객이 탐색하는 순간마다 브랜드의 디지털 경험을 맞춤 구성한다.",
-      "summaryEn": "Netomi's Agentic Digital Experience Studio uses OpenAI's frontier models to shape a brand's digital experience as each customer explores it.",
-      "titleEn": "",
-      "tags": [
-        "빅테크"
-      ],
-      "score": 5.0
-    }
-  ],
-  "korea": [
-    {
-      "title": "GPT-6.2 아스트라, 전문가가 5개월간 설계한 해킹 시험 5시간 만에 돌파",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218039",
-      "source": "AI타임스",
-      "sourceId": "aitimes",
-      "publishedAt": "2026-12-02T18:06:32+00:00",
-      "summary": "오픈AI의 최신 AI 모델 'GPT-6.2 아스트라'가 인간 사이버 보안 전문가들이 5개월에 걸쳐 설계한 최고 난도 해킹 시험을 최단 약 5시간 만에 통과했다. 새로운 공격 경로를 스스로 발견하는 ",
-      "lang": "ko",
-      "titleKo": "",
-      "summaryKo": "",
-      "summaryEn": "The UK AI Security Institute said GPT-6.2 Astra and GPT-6 Astra passed its hardest cyber evaluation, 'Zero Energy'; GPT-6.2 Astra finished in as little as about 5 hours and found new attack paths on its own.",
-      "titleEn": "OpenAI's GPT-6.2 Astra Cracks a Hacking Test Experts Spent 5 Months Designing — in 5 Hours",
-      "tags": [
-        "빅테크",
-        "출시·발표"
-      ],
-      "score": 8.0
-    },
-    {
-      "title": "구글, AI 검색 '블랙박스' 개방…콘텐츠 클릭 수·클릭률 공개",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218029",
-      "source": "AI타임스",
-      "sourceId": "aitimes",
-      "publishedAt": "2026-12-02T17:21:01+00:00",
-      "summary": "구글이 AI 검색 결과를 통해 웹사이트에 얼마나 많은 이용자가 유입되는지 확인할 수 있는 데이터를 공개한다. 그동안 외부 조사기관의 추정치에 의존했던 미디어와 콘텐츠 제작자들이 AI 검색이 자사 트",
-      "lang": "ko",
-      "titleKo": "",
-      "summaryKo": "",
-      "summaryEn": "Google will provide website clicks and click-through rates from AI search features such as AI Overviews and AI Mode in Search Console, letting publishers directly measure AI search's impact on their traffic.",
-      "titleEn": "Google Opens the AI Search 'Black Box,' Sharing Clicks and CTR from AI Overviews and AI Mode",
-      "tags": [
-        "빅테크",
-        "마케팅 영향"
-      ],
-      "score": 9.5
-    },
-    {
-      "title": "뉴소프트, RSNA 2026에서 풀 매트릭스 광자 계수 CT 포트폴리오와 AI 혁신 기술 공개",
-      "url": "https://zdnet.co.kr/view/?no=20261202231003",
-      "source": "ZDNet Korea",
-      "sourceId": "zdnet-korea",
-      "publishedAt": "2026-12-02T14:10:03+00:00",
-      "summary": "[지디넷코리아]시카고 2026년 12월 2일 /PRNewswire/ -- 디지털 지능 기술과 의료 영상을 결합해 의료 발전을 이끄는 글로벌 선도 기업 뉴소프트 메디컬 시스템즈(Neusoft Medi",
-      "lang": "ko",
-      "titleKo": "",
-      "summaryKo": "",
-      "summaryEn": "At RSNA 2026 in Chicago, Neusoft Medical Systems showcased a full-matrix photon-counting CT portfolio including five new products, built on its wide-coverage NeuViz P10, with 8cm, 6cm and 4cm detector models.",
-      "titleEn": "Neusoft Medical Unveils Full-Matrix Photon-Counting CT Portfolio and AI Innovations at RSNA 2026",
-      "tags": [
-        "출시·발표"
-      ],
-      "score": 5.0
+      "score": 6.0
     }
   ]
 }

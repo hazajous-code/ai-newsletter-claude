@@ -1,6 +1,6 @@
 {
   "date": "2026-12-03",
-  "updatedAt": "2026-12-03T02:21+09:00",
+  "updatedAt": "2026-12-03T10:48+09:00",
   "global": [
     {
       "title": "Instagram bans ‘unlabeled realistic AI content’ from recommendations",
@@ -10,9 +10,9 @@
       "publishedAt": "2026-12-02T16:00:00+00:00",
       "summary": "Meta is introducing new rules to help Instagram and Facebook users avoid seeing AI fakes in their feed that haven't been clearly labeled. In new changes announced today, ",
       "lang": "en",
-      "titleKo": "",
-      "summaryKo": "",
-      "summaryEn": "Meta is introducing new rules to help Instagram and Facebook users avoid seeing AI fakes in their feed that haven't been clearly labeled. In new changes announced today, Meta says its expanding AI labeling requirements t",
+      "titleKo": "Instagram, 라벨 없는 '실사형 AI 콘텐츠' 추천 노출 금지",
+      "summaryKo": "Meta가 AI 라벨 의무를 실사형 이미지로 확대하고, 라벨이 없는 실사형 AI 콘텐츠는 Instagram·Facebook 추천에 노출되지 않도록 하는 새 규칙을 발표했다.",
+      "summaryEn": "Meta is expanding AI labeling requirements to photorealistic images and making unlabeled realistic AI content ineligible for recommendations on Instagram and Facebook.",
       "titleEn": "",
       "tags": [
         "빅테크",
@@ -28,14 +28,14 @@
       "publishedAt": "2026-12-02T00:00:00+00:00",
       "summary": "Dots are now available with ChatGPT Plus worldwide. Get a proactive assistant that handles everyday tasks, works across your apps, and helps at home and at work.",
       "lang": "en",
-      "titleKo": "",
-      "summaryKo": "",
-      "summaryEn": "Dots are now available with ChatGPT Plus worldwide. Get a proactive assistant that handles everyday tasks, works across your apps, and helps at home and at work.",
+      "titleKo": "ChatGPT 'Dots', 더 많은 사용자에게 확대",
+      "summaryKo": "일상 업무를 처리하고 여러 앱을 넘나들며 돕는 능동형 어시스턴트 Dots를 이제 전 세계 ChatGPT Plus 사용자가 이용할 수 있다.",
+      "summaryEn": "Dots, a proactive assistant that handles everyday tasks and works across apps, is now available to ChatGPT Plus users worldwide.",
       "titleEn": "",
       "tags": [
         "빅테크"
       ],
-      "score": 6.0
+      "score": 5.0
     },
     {
       "title": "Netomi unlocks the agentic web for the enterprise",
@@ -66,8 +66,8 @@
       "lang": "ko",
       "titleKo": "",
       "summaryKo": "",
-      "summaryEn": "",
-      "titleEn": "",
+      "summaryEn": "The UK AI Security Institute said GPT-6.2 Astra and GPT-6 Astra passed its hardest cyber evaluation, 'Zero Energy'; GPT-6.2 Astra finished in as little as about 5 hours and found new attack paths on its own.",
+      "titleEn": "OpenAI's GPT-6.2 Astra Cracks a Hacking Test Experts Spent 5 Months Designing — in 5 Hours",
       "tags": [
         "빅테크",
         "출시·발표"
@@ -84,8 +84,8 @@
       "lang": "ko",
       "titleKo": "",
       "summaryKo": "",
-      "summaryEn": "",
-      "titleEn": "",
+      "summaryEn": "Google will provide website clicks and click-through rates from AI search features such as AI Overviews and AI Mode in Search Console, letting publishers directly measure AI search's impact on their traffic.",
+      "titleEn": "Google Opens the AI Search 'Black Box,' Sharing Clicks and CTR from AI Overviews and AI Mode",
       "tags": [
         "빅테크",
         "마케팅 영향"
@@ -102,8 +102,8 @@
       "lang": "ko",
       "titleKo": "",
       "summaryKo": "",
-      "summaryEn": "",
-      "titleEn": "",
+      "summaryEn": "At RSNA 2026 in Chicago, Neusoft Medical Systems showcased a full-matrix photon-counting CT portfolio including five new products, built on its wide-coverage NeuViz P10, with 8cm, 6cm and 4cm detector models.",
+      "titleEn": "Neusoft Medical Unveils Full-Matrix Photon-Counting CT Portfolio and AI Innovations at RSNA 2026",
       "tags": [
         "출시·발표"
       ],

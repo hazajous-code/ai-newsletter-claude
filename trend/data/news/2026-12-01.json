@@ -1,6 +1,6 @@
 {
   "date": "2026-12-01",
-  "updatedAt": "2026-12-02T10:53+09:00",
+  "updatedAt": "2026-12-01T09:00+09:00",
   "global": [
     {
       "title": "NVIDIA Advances Wireless Networks as Platforms for Physical AI",
@@ -20,6 +20,36 @@
       "score": 6.0
     },
     {
+      "title": "AI has helped crack the No. 1 problem in math. What now?",
+      "url": "https://www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now/",
+      "source": "MIT Technology Review",
+      "sourceId": "mit-tech-review",
+      "publishedAt": "2026-11-30T18:19:07+00:00",
+      "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. At a conference in the UK’s Hous",
+      "lang": "en",
+      "titleKo": "AI가 수학 최대 난제 해결을 도왔다…그다음은?",
+      "summaryKo": "MIT Technology Review는 AI가 수학의 최대 난제 해결에 기여한 뒤의 과제를 다뤘다. 필즈상 수상자인 케임브리지대 티모시 가워스는 지난주 영국 의회 콘퍼런스에서 이에 대해 발언했다.",
+      "summaryEn": "MIT Technology Review looks at what comes next after AI helped crack math's No. 1 problem, citing remarks by Fields Medalist Timothy Gowers of Cambridge at a conference in the UK Houses of Parliament.",
+      "titleEn": "",
+      "tags": [],
+      "score": 5.0
+    },
+    {
+      "title": "Here’s what you need to know about AI’s potential threat to encryption",
+      "url": "https://www.technologyreview.com/2026/11/30/1150115/explain-ai-potential-threat-encryption/",
+      "source": "MIT Technology Review",
+      "sourceId": "mit-tech-review",
+      "publishedAt": "2026-11-30T16:40:30+00:00",
+      "summary": "MIT Technology Review Explains: Let our writers untangle the complex, messy world of science and technology to help you understand what’s coming next. You can read more f",
+      "lang": "en",
+      "titleKo": "AI가 암호화를 위협할 수 있다? 알아야 할 핵심 정리",
+      "summaryKo": "한 프론티어 AI 연구소가 큰 수의 소인수분해를 기존 예상보다 훨씬 쉽게 만드는 수학적 돌파구를 확보했다는 소문이 있으며, 사실이라면 암호화에 영향을 줄 수 있다고 MIT Technology Review가 설명했다.",
+      "summaryEn": "MIT Technology Review explains rumors that a frontier lab has a mathematical breakthrough making factoring large numbers far easier than thought, which, if true, could affect encryption.",
+      "titleEn": "",
+      "tags": [],
+      "score": 5.0
+    },
+    {
       "title": "Netomi unlocks the agentic web for the enterprise",
       "url": "https://openai.com/business/customer-stories/netomi-2026",
       "source": "OpenAI Blog",
@@ -34,6 +64,21 @@
       "tags": [
         "빅테크"
       ],
+      "score": 6.0
+    },
+    {
+      "title": "How M Group built a platform-led operating model to deliver better and faster outcomes for its clients",
+      "url": "https://www.mckinsey.com/capabilities/operations/how-we-help-clients/how-m-group-built-a-platform-led-operating-model-to-deliver-better-and-faster-outcomes-for-its-clients",
+      "source": "McKinsey Insights",
+      "sourceId": "mckinsey",
+      "publishedAt": "2026-11-30T00:00:00+00:00",
+      "summary": "Working with McKinsey, UK infrastructure services company M Group redesigned its operating model to improve productivity, service quality, and scalability. By standardizi",
+      "lang": "en",
+      "titleKo": "영국 M Group, 플랫폼 중심 운영 모델로 더 빠르고 나은 고객 성과 달성",
+      "summaryKo": "영국 인프라 서비스 기업 M Group이 McKinsey와 함께 운영 모델을 재설계해, 운영 지원은 표준화하고 현장 유연성은 유지하며 자동화·AI 도입 기반을 마련했다.",
+      "summaryEn": "UK infrastructure services firm M Group worked with McKinsey to redesign its operating model, standardizing operational support while keeping local flexibility and building a foundation for automation and AI.",
+      "titleEn": "",
+      "tags": [],
       "score": 5.0
     }
   ],

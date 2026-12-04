@@ -1,40 +1,23 @@
 {
   "date": "2026-12-04",
-  "updatedAt": "2026-12-04T10:53+09:00",
+  "updatedAt": "2026-12-04T20:02+09:00",
   "global": [
     {
-      "title": "OpenAI slapped with a human rights complaint over its climate pollution",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate",
-      "source": "The Verge",
-      "sourceId": "the-verge",
-      "publishedAt": "2026-12-03T20:22:46+00:00",
-      "summary": "OpenAI is failing to prevent \"human rights harms\" brought on by the effects of energy-hungry AI data centers on climate change, a new complaint filed with the United Nati",
+      "title": "Here’s how AI is hijacking the drug industry from the inside",
+      "url": "https://www.technologyreview.com/2026/12/04/1150713/heres-how-ai-is-hijacking-the-drug-industry-from-the-inside/",
+      "source": "MIT Technology Review",
+      "sourceId": "mit-tech-review",
+      "publishedAt": "2026-12-04T10:00:00+00:00",
+      "summary": "In the film Captain Phillips with Tom Hanks, a hungry-looking pirate boards a cargo ship and delivers the memorable, and menacing, line: “I am the captain now.” Lately, A",
       "lang": "en",
-      "titleKo": "오픈AI, 데이터센터 기후 오염으로 유엔에 인권 침해 진정 제기돼",
-      "summaryKo": "유엔 인권이사회에 제출된 진정은 오픈AI가 에너지 소모가 큰 AI 데이터센터의 기후변화 영향으로 인한 인권 피해를 막거나 줄이기 위한 적절한 조치를 취하지 않고 있다고 주장한다.",
-      "summaryEn": "A complaint filed with the UN Human Rights Council alleges OpenAI is failing to prevent or mitigate human rights harms caused by the climate impact of its energy-hungry AI data centers.",
+      "titleKo": "",
+      "summaryKo": "",
+      "summaryEn": "In the film Captain Phillips with Tom Hanks, a hungry-looking pirate boards a cargo ship and delivers the memorable, and menacing, line: “I am the captain now.” Lately, Anthropic, the frontier AI lab that went public in ",
       "titleEn": "",
       "tags": [
         "빅테크"
       ],
-      "score": 6.0
-    },
-    {
-      "title": "The most important indicator in AI hasn’t turned red yet",
-      "url": "https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/",
-      "source": "TechCrunch",
-      "sourceId": "techcrunch",
-      "publishedAt": "2026-12-03T19:59:55+00:00",
-      "summary": "Closely watched GPU rental prices are holding steady as the compute market assesses the state of Nvidia.",
-      "lang": "en",
-      "titleKo": "AI 시장의 핵심 지표 'GPU 임대료', 아직 빨간불 아니다",
-      "summaryKo": "컴퓨팅 시장이 엔비디아의 상황을 가늠하는 가운데, 업계가 주목하는 GPU 임대 가격은 안정세를 유지하고 있다.",
-      "summaryEn": "Closely watched GPU rental prices are holding steady as the compute market assesses the state of Nvidia.",
-      "titleEn": "",
-      "tags": [
-        "빅테크"
-      ],
-      "score": 6.0
+      "score": 7.0
     },
     {
       "title": "Introducing mid-conversation instructions in the Gemini API",
@@ -55,23 +38,6 @@
       "score": 7.0
     },
     {
-      "title": "My AI shopping agent failed me on Black Friday",
-      "url": "https://www.theverge.com/report/1049633/black-friday-cyber-monday-agentic-ai-shopping-test",
-      "source": "The Verge",
-      "sourceId": "the-verge",
-      "publishedAt": "2026-12-03T17:42:52+00:00",
-      "summary": "Leading up to the holiday shopping season, tech companies have introduced consumer-facing bots that can read a person's email, browse the web, and supposedly make purchas",
-      "lang": "en",
-      "titleKo": "블랙프라이데이에 AI 쇼핑 에이전트를 써봤더니 실패했다",
-      "summaryKo": "테크 기업들이 이메일을 읽고 웹을 탐색해 사용자 승인 후 구매까지 대신하는 소비자용 AI 봇을 내놓은 가운데, 더버지가 연말 쇼핑 시즌에 이를 직접 시험한 결과 기대에 미치지 못했다.",
-      "summaryEn": "Tech companies have launched consumer bots that read email, browse the web and buy items after user approval; a Verge reporter tested one for Black Friday shopping and it fell short.",
-      "titleEn": "",
-      "tags": [
-        "마케팅 영향"
-      ],
-      "score": 6.5
-    },
-    {
       "title": "NVIDIA’s Rory Kelleher: In Healthcare, AI Agents Head to the Bedside and the Bench",
       "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-rory-kelleher-healthcare/",
       "source": "NVIDIA Blog",
@@ -89,36 +55,51 @@
       "score": 6.0
     },
     {
-      "title": "That Dystopian AI Breakup Service Is Actually a Marketing Stunt",
-      "url": "https://www.wired.com/story/that-dystopian-ai-breakup-service-is-actually-a-marketing-stunt/",
-      "source": "WIRED",
-      "sourceId": "wired",
+      "title": "3 Gemini holiday trends — and prompts to try",
+      "url": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/",
+      "source": "Google AI Blog",
+      "sourceId": "google-ai-blog",
       "publishedAt": "2026-12-03T14:00:00+00:00",
-      "summary": "Gentlr promises a “zero rupture” breakup with the help of an AI replica. It’s a fake startup promoting a horror film—but the future it imagines is already here.",
+      "summary": "Three angled card overlays side-by-side: wrapped holiday presents under a tree on the left, a person taking a photo of cooking ingredients with a smartphone in the center",
       "lang": "en",
-      "titleKo": "AI 복제본으로 이별을 대신해준다는 서비스, 알고 보니 공포영화 마케팅",
-      "summaryKo": "AI 복제본을 활용한 '무충격 이별'을 내세운 스타트업 젠틀러(Gentlr)는 공포영화 홍보를 위한 가짜 회사였다.",
-      "summaryEn": "Gentlr, which promised a \"zero rupture\" breakup using an AI replica, turned out to be a fake startup created to promote a horror film.",
+      "titleKo": "",
+      "summaryKo": "",
+      "summaryEn": "Three angled card overlays side-by-side: wrapped holiday presents under a tree on the left, a person taking a photo of cooking ingredients with a smartphone in the center, and a view of a city from an airplane window wit",
       "titleEn": "",
       "tags": [
-        "마케팅 영향"
+        "빅테크"
       ],
-      "score": 6.5
+      "score": 6.0
+    },
+    {
+      "title": "Rethinking governance for AI at scale",
+      "url": "https://www.technologyreview.com/2026/12/03/1148873/rethinking-governance-for-ai-at-scale/",
+      "source": "MIT Technology Review",
+      "sourceId": "mit-tech-review",
+      "publishedAt": "2026-12-03T14:00:00+00:00",
+      "summary": "The golden rule of good design is: The most sophisticated solutions are almost invisible. A well-designed transit system gets riders where they need to go without asking ",
+      "lang": "en",
+      "titleKo": "",
+      "summaryKo": "",
+      "summaryEn": "The golden rule of good design is: The most sophisticated solutions are almost invisible. A well-designed transit system gets riders where they need to go without asking them to decipher cryptic signage. A thoughtfully d",
+      "titleEn": "",
+      "tags": [],
+      "score": 5.0
     }
   ],
   "korea": [
     {
-      "title": "오픈AI·앤트로픽 등 8개사 공동성명...\"암호화 체계 신속 전환해야\"",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218082",
+      "title": "네이버·쿠팡·무신사, '피클' 등 외부 AI 에이전트 잇단 제한",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218106",
       "source": "AI타임스",
       "sourceId": "aitimes",
-      "publishedAt": "2026-12-04T05:50:46+00:00",
-      "summary": "오픈AI와 앤트로픽, 구글 등 미국의 주요 기술 기업 8곳이 공동성명을 발표하고 전 세계 기업과 정부 기관에 양자내성암호(PQC)로의 신속한 전환을 촉구했다. 이는 AI의 발전이 기존 암호화 시스템",
+      "publishedAt": "2026-12-04T17:25:37+00:00",
+      "summary": "네이버·쿠팡·무신사 등 국내 대형 플랫폼 기업들이 AI 에이전트 '피클'의 접근을 제한하는 사례가 잇따르고 있다. 오는 15일 대국민 AI 서비스 '모두의 AI' 출시를 앞둔 정부도 피클 접속 허용",
       "lang": "ko",
       "titleKo": "",
       "summaryKo": "",
-      "summaryEn": "Eight major US tech companies, including OpenAI, Anthropic and Google, issued a joint statement backing the US government's call to move to NIST post-quantum cryptography standards as soon as possible.",
-      "titleEn": "OpenAI, Anthropic and 6 other tech firms urge rapid shift to post-quantum cryptography",
+      "summaryEn": "",
+      "titleEn": "",
       "tags": [
         "빅테크",
         "정책·법·보안"
@@ -126,17 +107,53 @@
       "score": 7.0
     },
     {
-      "title": "AI, 살아 있는 쥐의 뇌 활동 관찰...3일 만에 행동 예측 모델 구축",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218075",
+      "title": "미니맥스, 중국산 AI 칩에 최적화한 'M4' 공개...2조7400억 매개변수",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218100",
       "source": "AI타임스",
       "sourceId": "aitimes",
-      "publishedAt": "2026-12-03T17:58:01+00:00",
-      "summary": "AI 에이전트가 살아 있는 쥐의 뇌 활동을 실시간으로 관찰하고 직접 실험을 설계해 사흘 만에 뇌 활동과 행동을 예측하는 디지털 모델을 구축했다. 주어진 데이터를 분석하는 데 그치지 않고, AI가 스",
+      "publishedAt": "2026-12-04T17:21:05+00:00",
+      "summary": "미니맥스가 중국산 AI 반도체에 최적화한 2조7400억개 매개변수 규모의 초대형 모델을 선보였다. 미국의 반도체 수출 규제로 첨단 AI 칩 확보가 어려운 상황에서도 모델 아키텍처와 추론 기술 개선을",
       "lang": "ko",
       "titleKo": "",
       "summaryKo": "",
-      "summaryEn": "Exin Therapeutics CEO Gabriel Ocaña Santero said an AI agent running Anthropic's Claude Opus 5 ran its own experiments on a live mouse and built a digital twin predicting its brain activity and behavior.",
-      "titleEn": "AI agent observes live mouse brain, builds behavior-prediction model in 3 days",
+      "summaryEn": "",
+      "titleEn": "",
+      "tags": [
+        "빅테크",
+        "출시·발표"
+      ],
+      "score": 8.0
+    },
+    {
+      "title": "인크로스 \"디지털 마케팅, AI가 추천하고 크리에이터가 확신 준다\"",
+      "url": "https://zdnet.co.kr/view/?no=20261204183831",
+      "source": "ZDNet Korea",
+      "sourceId": "zdnet-korea",
+      "publishedAt": "2026-12-04T09:53:47+00:00",
+      "summary": "[지디넷코리아]AI가 상품을 추천하고 크리에이터가 구매 확신을 더하는 디지털 마케팅 흐름이 확산할 것이라는 분석이 나왔다.인크로스는 디지털 마케팅 트렌드 2027 보고서를 발표했다고 4일 밝혔다.보",
+      "lang": "ko",
+      "titleKo": "",
+      "summaryKo": "",
+      "summaryEn": "",
+      "titleEn": "",
+      "tags": [
+        "빅테크",
+        "마케팅 영향"
+      ],
+      "score": 8.5
+    },
+    {
+      "title": "인텔, AI 대응 첨단 패키징 강화 “내년 EMIB-T 대량 생산 전환”",
+      "url": "https://www.etnews.com/20261204000307",
+      "source": "전자신문",
+      "sourceId": "etnews",
+      "publishedAt": "2026-12-04T08:01:00+00:00",
+      "summary": "인텔이 인공지능(AI) 반도체 시장의 핵심 경쟁력으로 떠오른 첨단 패키징 역량 강화에 속도를 내고 있다. 대형 빅테크 수주 성과를 공식화하는 한편, 초대형 패키지 로드맵과 글로벌 생산 거점 가동을 ",
+      "lang": "ko",
+      "titleKo": "",
+      "summaryKo": "",
+      "summaryEn": "",
+      "titleEn": "",
       "tags": [
         "빅테크"
       ],

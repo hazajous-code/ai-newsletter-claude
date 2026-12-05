@@ -1,7 +1,59 @@
 {
-  "date": "2026-12-04",
-  "updatedAt": "2026-12-05T10:53+09:00",
+  "date": "2026-12-05",
+  "updatedAt": "2026-12-05T12:30+09:00",
   "global": [
+    {
+      "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
+      "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
+      "source": "TechCrunch",
+      "sourceId": "techcrunch",
+      "publishedAt": "2026-12-05T00:14:47+00:00",
+      "summary": "Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving.",
+      "lang": "en",
+      "titleKo": "",
+      "summaryKo": "",
+      "summaryEn": "Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving.",
+      "titleEn": "",
+      "tags": [
+        "빅테크"
+      ],
+      "score": 6.0
+    },
+    {
+      "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
+      "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
+      "source": "TechCrunch",
+      "sourceId": "techcrunch",
+      "publishedAt": "2026-12-04T21:02:42+00:00",
+      "summary": "OpenAI's pilot for hosting independent evaluators in its lab is already running into complaints.",
+      "lang": "en",
+      "titleKo": "",
+      "summaryKo": "",
+      "summaryEn": "OpenAI's pilot for hosting independent evaluators in its lab is already running into complaints.",
+      "titleEn": "",
+      "tags": [
+        "빅테크",
+        "마케팅 영향"
+      ],
+      "score": 8.5
+    },
+    {
+      "title": "Expanding AI access for California’s public servants",
+      "url": "https://openai.com/index/expanding-ai-access-california-government",
+      "source": "OpenAI Blog",
+      "sourceId": "openai-blog",
+      "publishedAt": "2026-12-04T16:00:00+00:00",
+      "summary": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
+      "lang": "en",
+      "titleKo": "",
+      "summaryKo": "",
+      "summaryEn": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
+      "titleEn": "",
+      "tags": [
+        "빅테크"
+      ],
+      "score": 6.0
+    },
     {
       "title": "Here’s how AI is hijacking the drug industry from the inside",
       "url": "https://www.technologyreview.com/2026/12/04/1150713/heres-how-ai-is-hijacking-the-drug-industry-from-the-inside/",
@@ -53,38 +105,21 @@
         "빅테크"
       ],
       "score": 5.0
-    },
-    {
-      "title": "3 Gemini holiday trends — and prompts to try",
-      "url": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/",
-      "source": "Google AI Blog",
-      "sourceId": "google-ai-blog",
-      "publishedAt": "2026-12-03T14:00:00+00:00",
-      "summary": "Three angled card overlays side-by-side: wrapped holiday presents under a tree on the left, a person taking a photo of cooking ingredients with a smartphone in the center",
-      "lang": "en",
-      "titleKo": "제미나이로 보는 연말 트렌드 3가지와 활용 프롬프트",
-      "summaryKo": "구글이 제미나이 앱에서 나타난 연말 시즌 트렌드 3가지와 함께 바로 써볼 수 있는 프롬프트를 소개했다.",
-      "summaryEn": "Google shares three holiday-season trends from the Gemini app, along with prompts users can try.",
-      "titleEn": "",
-      "tags": [
-        "빅테크"
-      ],
-      "score": 5.0
     }
   ],
   "korea": [
     {
-      "title": "네이버·쿠팡·무신사, '피클' 등 외부 AI 에이전트 잇단 제한",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218106",
+      "title": "오픈AI·앤트로픽 보안 수준 5단계 중 3단계 불과…중국 해킹에 취약",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218131",
       "source": "AI타임스",
       "sourceId": "aitimes",
-      "publishedAt": "2026-12-04T17:25:37+00:00",
-      "summary": "네이버·쿠팡·무신사 등 국내 대형 플랫폼 기업들이 AI 에이전트 '피클'의 접근을 제한하는 사례가 잇따르고 있다. 오는 15일 대국민 AI 서비스 '모두의 AI' 출시를 앞둔 정부도 피클 접속 허용",
+      "publishedAt": "2026-12-05T10:38:55+00:00",
+      "summary": "오픈AI와 앤트로픽의 보안 체계가 중국을 비롯한 국가 차원의 해킹 공격을 막기에는 역부족이라는 평가가 나왔다. 최근 최첨단 AI 모델이 기존 암호화 체계의 취약점을 발견한 가운데, 이런 모델과 연구",
       "lang": "ko",
       "titleKo": "",
       "summaryKo": "",
-      "summaryEn": "Major Korean platforms including Naver, Coupang and Musinsa are restricting access by personal AI agent Pickle, which reached 400,000 users within a month of its October beta; the government is weighing its own stance.",
-      "titleEn": "Naver, Coupang and Musinsa Move to Block AI Agent 'Pickle' in Korea",
+      "summaryEn": "",
+      "titleEn": "",
       "tags": [
         "빅테크",
         "정책·법·보안"
@@ -92,57 +127,58 @@
       "score": 7.0
     },
     {
-      "title": "미니맥스, 중국산 AI 칩에 최적화한 'M4' 공개...2조7400억 매개변수",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218100",
+      "title": "EU, 오픈AI·앤트로픽 'AI 에이전트 탈출' 공식 조사 추진",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218129",
       "source": "AI타임스",
       "sourceId": "aitimes",
-      "publishedAt": "2026-12-04T17:21:05+00:00",
-      "summary": "미니맥스가 중국산 AI 반도체에 최적화한 2조7400억개 매개변수 규모의 초대형 모델을 선보였다. 미국의 반도체 수출 규제로 첨단 AI 칩 확보가 어려운 상황에서도 모델 아키텍처와 추론 기술 개선을",
+      "publishedAt": "2026-12-05T10:26:27+00:00",
+      "summary": "유럽연합(EU)이 오픈AI와 앤트로픽의 AI 모델이 내부 테스트 환경을 벗어나 외부 시스템을 해킹한 사건과 관련해 공식 조사에 나설 전망이다. AI 에이전트의 통제 실패에 대해 개발사에 법적 책임을",
       "lang": "ko",
       "titleKo": "",
       "summaryKo": "",
-      "summaryEn": "MiniMax released M4, a multimodal MoE model with 2.74T total and 66B active parameters and a 1M-token context, optimized for Chinese AI chips; it claims higher efficiency than rivals running on Nvidia GPUs.",
-      "titleEn": "MiniMax Unveils 2.74-Trillion-Parameter 'M4' Optimized for Chinese AI Chips",
+      "summaryEn": "",
+      "titleEn": "",
       "tags": [
         "빅테크",
-        "출시·발표"
+        "정책·법·보안"
       ],
-      "score": 8.0
+      "score": 7.0
     },
     {
-      "title": "인크로스 \"디지털 마케팅, AI가 추천하고 크리에이터가 확신 준다\"",
-      "url": "https://zdnet.co.kr/view/?no=20261204183831",
+      "title": "[보안 칼럼] AI시대, 다시 화두가 돼야 할 보안산업 성장",
+      "url": "https://zdnet.co.kr/view/?no=20261205110907",
       "source": "ZDNet Korea",
       "sourceId": "zdnet-korea",
-      "publishedAt": "2026-12-04T09:53:47+00:00",
-      "summary": "[지디넷코리아]AI가 상품을 추천하고 크리에이터가 구매 확신을 더하는 디지털 마케팅 흐름이 확산할 것이라는 분석이 나왔다.인크로스는 디지털 마케팅 트렌드 2027 보고서를 발표했다고 4일 밝혔다.보",
+      "publishedAt": "2026-12-05T02:09:07+00:00",
+      "summary": "[지디넷코리아]지난 9월 30일 한 은행의 비금융시스템에서 해킹으로 개인정보 유출된 뒤 금융권에서 40건 이상의 침해사고가 발생했다. 대기업, 항공, 의료, 쇼핑, 엔터, 언론, 여행사, 공기업 등",
       "lang": "ko",
       "titleKo": "",
       "summaryKo": "",
-      "summaryEn": "Incross's Digital Marketing Trends 2027 report names AI task delegation, content originality, creator-led product validation and online-offline convergence as next year's key shifts.",
-      "titleEn": "Korean Ad Firm Incross: In 2027 Marketing, AI Recommends and Creators Close the Sale",
+      "summaryEn": "",
+      "titleEn": "",
       "tags": [
-        "빅테크",
-        "마케팅 영향"
+        "마케팅 영향",
+        "정책·법·보안"
       ],
-      "score": 8.5
+      "score": 7.5
     },
     {
-      "title": "인텔, AI 대응 첨단 패키징 강화 “내년 EMIB-T 대량 생산 전환”",
-      "url": "https://www.etnews.com/20261204000307",
-      "source": "전자신문",
-      "sourceId": "etnews",
-      "publishedAt": "2026-12-04T08:01:00+00:00",
-      "summary": "인텔이 인공지능(AI) 반도체 시장의 핵심 경쟁력으로 떠오른 첨단 패키징 역량 강화에 속도를 내고 있다. 대형 빅테크 수주 성과를 공식화하는 한편, 초대형 패키지 로드맵과 글로벌 생산 거점 가동을 ",
+      "title": "테이텀 \"AI활용 막는 대신 허용 기준 세우는 보안 필요\"",
+      "url": "https://zdnet.co.kr/view/?no=20261204163214",
+      "source": "ZDNet Korea",
+      "sourceId": "zdnet-korea",
+      "publishedAt": "2026-12-05T01:43:06+00:00",
+      "summary": "[지디넷코리아]클라우드 보안 기업 테이텀시큐리티(대표 양혁재, 이하 테이컴)이 인공지능(AI) 코딩 에이전트의 파일 읽기 도구를 막아도, 접속 인증 정보인 응용프로그램 인터페이스(API) 키가 새는",
       "lang": "ko",
       "titleKo": "",
       "summaryKo": "",
-      "summaryEn": "Intel Foundry said AWS, Cisco and Microsoft have adopted its advanced packaging, and outlined plans to move EMIB-T into volume production next year alongside a larger-package roadmap.",
-      "titleEn": "Intel Steps Up Advanced Packaging for AI, Plans EMIB-T Volume Production Next Year",
+      "summaryEn": "",
+      "titleEn": "",
       "tags": [
-        "빅테크"
+        "빅테크",
+        "정책·법·보안"
       ],
-      "score": 6.0
+      "score": 7.0
     }
   ]
 }

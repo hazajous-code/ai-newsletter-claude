@@ -1,6 +1,6 @@
 {
   "date": "2026-12-04",
-  "updatedAt": "2026-12-04T20:02+09:00",
+  "updatedAt": "2026-12-05T10:53+09:00",
   "global": [
     {
       "title": "Here’s how AI is hijacking the drug industry from the inside",
@@ -10,9 +10,9 @@
       "publishedAt": "2026-12-04T10:00:00+00:00",
       "summary": "In the film Captain Phillips with Tom Hanks, a hungry-looking pirate boards a cargo ship and delivers the memorable, and menacing, line: “I am the captain now.” Lately, A",
       "lang": "en",
-      "titleKo": "",
-      "summaryKo": "",
-      "summaryEn": "In the film Captain Phillips with Tom Hanks, a hungry-looking pirate boards a cargo ship and delivers the memorable, and menacing, line: “I am the captain now.” Lately, Anthropic, the frontier AI lab that went public in ",
+      "titleKo": "AI는 어떻게 제약 산업을 안에서부터 장악하고 있나",
+      "summaryKo": "MIT 테크놀로지 리뷰는 사상 최대 규모로 상장한 앤트로픽이 제약 산업에서 주도권을 쥐려는 듯한 행보를 보이고 있다고 짚었다.",
+      "summaryEn": "MIT Technology Review says Anthropic, which went public in history's largest stock offering, appears to be moving to take the helm of the drug industry.",
       "titleEn": "",
       "tags": [
         "빅테크"
@@ -35,7 +35,7 @@
         "빅테크",
         "출시·발표"
       ],
-      "score": 7.0
+      "score": 6.0
     },
     {
       "title": "NVIDIA’s Rory Kelleher: In Healthcare, AI Agents Head to the Bedside and the Bench",
@@ -52,7 +52,7 @@
       "tags": [
         "빅테크"
       ],
-      "score": 6.0
+      "score": 5.0
     },
     {
       "title": "3 Gemini holiday trends — and prompts to try",
@@ -62,28 +62,13 @@
       "publishedAt": "2026-12-03T14:00:00+00:00",
       "summary": "Three angled card overlays side-by-side: wrapped holiday presents under a tree on the left, a person taking a photo of cooking ingredients with a smartphone in the center",
       "lang": "en",
-      "titleKo": "",
-      "summaryKo": "",
-      "summaryEn": "Three angled card overlays side-by-side: wrapped holiday presents under a tree on the left, a person taking a photo of cooking ingredients with a smartphone in the center, and a view of a city from an airplane window wit",
+      "titleKo": "제미나이로 보는 연말 트렌드 3가지와 활용 프롬프트",
+      "summaryKo": "구글이 제미나이 앱에서 나타난 연말 시즌 트렌드 3가지와 함께 바로 써볼 수 있는 프롬프트를 소개했다.",
+      "summaryEn": "Google shares three holiday-season trends from the Gemini app, along with prompts users can try.",
       "titleEn": "",
       "tags": [
         "빅테크"
       ],
-      "score": 6.0
-    },
-    {
-      "title": "Rethinking governance for AI at scale",
-      "url": "https://www.technologyreview.com/2026/12/03/1148873/rethinking-governance-for-ai-at-scale/",
-      "source": "MIT Technology Review",
-      "sourceId": "mit-tech-review",
-      "publishedAt": "2026-12-03T14:00:00+00:00",
-      "summary": "The golden rule of good design is: The most sophisticated solutions are almost invisible. A well-designed transit system gets riders where they need to go without asking ",
-      "lang": "en",
-      "titleKo": "",
-      "summaryKo": "",
-      "summaryEn": "The golden rule of good design is: The most sophisticated solutions are almost invisible. A well-designed transit system gets riders where they need to go without asking them to decipher cryptic signage. A thoughtfully d",
-      "titleEn": "",
-      "tags": [],
       "score": 5.0
     }
   ],
@@ -98,8 +83,8 @@
       "lang": "ko",
       "titleKo": "",
       "summaryKo": "",
-      "summaryEn": "",
-      "titleEn": "",
+      "summaryEn": "Major Korean platforms including Naver, Coupang and Musinsa are restricting access by personal AI agent Pickle, which reached 400,000 users within a month of its October beta; the government is weighing its own stance.",
+      "titleEn": "Naver, Coupang and Musinsa Move to Block AI Agent 'Pickle' in Korea",
       "tags": [
         "빅테크",
         "정책·법·보안"
@@ -116,8 +101,8 @@
       "lang": "ko",
       "titleKo": "",
       "summaryKo": "",
-      "summaryEn": "",
-      "titleEn": "",
+      "summaryEn": "MiniMax released M4, a multimodal MoE model with 2.74T total and 66B active parameters and a 1M-token context, optimized for Chinese AI chips; it claims higher efficiency than rivals running on Nvidia GPUs.",
+      "titleEn": "MiniMax Unveils 2.74-Trillion-Parameter 'M4' Optimized for Chinese AI Chips",
       "tags": [
         "빅테크",
         "출시·발표"
@@ -134,8 +119,8 @@
       "lang": "ko",
       "titleKo": "",
       "summaryKo": "",
-      "summaryEn": "",
-      "titleEn": "",
+      "summaryEn": "Incross's Digital Marketing Trends 2027 report names AI task delegation, content originality, creator-led product validation and online-offline convergence as next year's key shifts.",
+      "titleEn": "Korean Ad Firm Incross: In 2027 Marketing, AI Recommends and Creators Close the Sale",
       "tags": [
         "빅테크",
         "마케팅 영향"
@@ -152,8 +137,8 @@
       "lang": "ko",
       "titleKo": "",
       "summaryKo": "",
-      "summaryEn": "",
-      "titleEn": "",
+      "summaryEn": "Intel Foundry said AWS, Cisco and Microsoft have adopted its advanced packaging, and outlined plans to move EMIB-T into volume production next year alongside a larger-package roadmap.",
+      "titleEn": "Intel Steps Up Advanced Packaging for AI, Plans EMIB-T Volume Production Next Year",
       "tags": [
         "빅테크"
       ],

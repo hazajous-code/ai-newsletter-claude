@@ -2525,5 +2525,36 @@
   "https://www.aitimes.com/news/articleView.html?idxno=218075": {
     "titleEn": "AI agent observes live mouse brain, builds behavior-prediction model in 3 days",
     "summaryEn": "Exin Therapeutics CEO Gabriel Ocaña Santero said an AI agent running Anthropic's Claude Opus 5 ran its own experiments on a live mouse and built a digital twin predicting its brain activity and behavior."
+  },
+  "https://www.technologyreview.com/2026/12/04/1150713/heres-how-ai-is-hijacking-the-drug-industry-from-the-inside/": {
+    "titleKo": "AI는 어떻게 제약 산업을 안에서부터 장악하고 있나",
+    "summaryKo": "MIT 테크놀로지 리뷰는 사상 최대 규모로 상장한 앤트로픽이 제약 산업에서 주도권을 쥐려는 듯한 행보를 보이고 있다고 짚었다.",
+    "summaryEn": "MIT Technology Review says Anthropic, which went public in history's largest stock offering, appears to be moving to take the helm of the drug industry."
+  },
+  "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/": {
+    "titleKo": "제미나이로 보는 연말 트렌드 3가지와 활용 프롬프트",
+    "summaryKo": "구글이 제미나이 앱에서 나타난 연말 시즌 트렌드 3가지와 함께 바로 써볼 수 있는 프롬프트를 소개했다.",
+    "summaryEn": "Google shares three holiday-season trends from the Gemini app, along with prompts users can try."
+  },
+  "https://www.technologyreview.com/2026/12/03/1148873/rethinking-governance-for-ai-at-scale/": {
+    "titleKo": "대규모 AI 시대, 거버넌스를 다시 설계하다",
+    "summaryKo": "좋은 디자인처럼 대규모 AI 거버넌스도 사용자가 거의 의식하지 못할 만큼 매끄러워야 하며, 이는 설계 단계에서부터 시작된다는 글이다.",
+    "summaryEn": "The piece argues that, like good design, AI governance at scale should be nearly invisible to users, with that frictionless experience built in from the blueprint stage."
+  },
+  "https://www.aitimes.com/news/articleView.html?idxno=218106": {
+    "titleEn": "Naver, Coupang and Musinsa Move to Block AI Agent 'Pickle' in Korea",
+    "summaryEn": "Major Korean platforms including Naver, Coupang and Musinsa are restricting access by personal AI agent Pickle, which reached 400,000 users within a month of its October beta; the government is weighing its own stance."
+  },
+  "https://www.aitimes.com/news/articleView.html?idxno=218100": {
+    "titleEn": "MiniMax Unveils 2.74-Trillion-Parameter 'M4' Optimized for Chinese AI Chips",
+    "summaryEn": "MiniMax released M4, a multimodal MoE model with 2.74T total and 66B active parameters and a 1M-token context, optimized for Chinese AI chips; it claims higher efficiency than rivals running on Nvidia GPUs."
+  },
+  "https://zdnet.co.kr/view/?no=20261204183831": {
+    "titleEn": "Korean Ad Firm Incross: In 2027 Marketing, AI Recommends and Creators Close the Sale",
+    "summaryEn": "Incross's Digital Marketing Trends 2027 report names AI task delegation, content originality, creator-led product validation and online-offline convergence as next year's key shifts."
+  },
+  "https://www.etnews.com/20261204000307": {
+    "titleEn": "Intel Steps Up Advanced Packaging for AI, Plans EMIB-T Volume Production Next Year",
+    "summaryEn": "Intel Foundry said AWS, Cisco and Microsoft have adopted its advanced packaging, and outlined plans to move EMIB-T into volume production next year alongside a larger-package roadmap."
   }
 }

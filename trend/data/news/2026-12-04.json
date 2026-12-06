@@ -1,6 +1,6 @@
 {
   "date": "2026-12-04",
-  "updatedAt": "2026-12-05T10:53+09:00",
+  "updatedAt": "2026-12-04T09:00+09:00",
   "global": [
     {
       "title": "Here’s how AI is hijacking the drug industry from the inside",
@@ -35,7 +35,7 @@
         "빅테크",
         "출시·발표"
       ],
-      "score": 6.0
+      "score": 7.0
     },
     {
       "title": "NVIDIA’s Rory Kelleher: In Healthcare, AI Agents Head to the Bedside and the Bench",
@@ -52,7 +52,7 @@
       "tags": [
         "빅테크"
       ],
-      "score": 5.0
+      "score": 6.0
     },
     {
       "title": "3 Gemini holiday trends — and prompts to try",
@@ -69,6 +69,21 @@
       "tags": [
         "빅테크"
       ],
+      "score": 6.0
+    },
+    {
+      "title": "Rethinking governance for AI at scale",
+      "url": "https://www.technologyreview.com/2026/12/03/1148873/rethinking-governance-for-ai-at-scale/",
+      "source": "MIT Technology Review",
+      "sourceId": "mit-tech-review",
+      "publishedAt": "2026-12-03T14:00:00+00:00",
+      "summary": "The golden rule of good design is: The most sophisticated solutions are almost invisible. A well-designed transit system gets riders where they need to go without asking ",
+      "lang": "en",
+      "titleKo": "대규모 AI 시대, 거버넌스를 다시 설계하다",
+      "summaryKo": "좋은 디자인처럼 대규모 AI 거버넌스도 사용자가 거의 의식하지 못할 만큼 매끄러워야 하며, 이는 설계 단계에서부터 시작된다는 글이다.",
+      "summaryEn": "The piece argues that, like good design, AI governance at scale should be nearly invisible to users, with that frictionless experience built in from the blueprint stage.",
+      "titleEn": "",
+      "tags": [],
       "score": 5.0
     }
   ],

@@ -1,6 +1,6 @@
 {
   "date": "2026-12-05",
-  "updatedAt": "2026-12-05T12:30+09:00",
+  "updatedAt": "2026-12-06T10:53+09:00",
   "global": [
     {
       "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
@@ -10,14 +10,14 @@
       "publishedAt": "2026-12-05T00:14:47+00:00",
       "summary": "Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving.",
       "lang": "en",
-      "titleKo": "",
-      "summaryKo": "",
-      "summaryEn": "Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving.",
+      "titleKo": "오픈AI 연환산 매출 500억 달러 수준에서 정체 (보도)",
+      "summaryKo": "오픈AI의 연환산 매출이 500억 달러 안팎으로 분기 동안 정체된 것으로 전해졌다. 회사는 신규 프런티어 모델 2종의 과금 문제를 언급했으며, 광고 매출은 개선 중일 수 있다.",
+      "summaryEn": "OpenAI's annualized revenue reportedly hovers around $50B and was stagnant for the quarter. The company cited a billing issue with its two new frontier models, and ad revenue may be improving.",
       "titleEn": "",
       "tags": [
         "빅테크"
       ],
-      "score": 6.0
+      "score": 5.0
     },
     {
       "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
@@ -27,15 +27,15 @@
       "publishedAt": "2026-12-04T21:02:42+00:00",
       "summary": "OpenAI's pilot for hosting independent evaluators in its lab is already running into complaints.",
       "lang": "en",
-      "titleKo": "",
-      "summaryKo": "",
-      "summaryEn": "OpenAI's pilot for hosting independent evaluators in its lab is already running into complaints.",
+      "titleKo": "\"오픈AI, 외부 독립 평가기관 활동 제한\"…Apollo Research 임원 주장",
+      "summaryKo": "독립 평가기관을 오픈AI 연구소 내부에 두는 시범 프로그램이 벌써 불만에 부딪혔다. Apollo Research 임원은 오픈AI가 평가기관을 제한하고 있다고 말했다.",
+      "summaryEn": "OpenAI's pilot for hosting independent evaluators inside its lab is already drawing complaints, with an Apollo Research executive saying the company is restricting evaluators.",
       "titleEn": "",
       "tags": [
         "빅테크",
         "마케팅 영향"
       ],
-      "score": 8.5
+      "score": 7.5
     },
     {
       "title": "Expanding AI access for California’s public servants",
@@ -45,14 +45,14 @@
       "publishedAt": "2026-12-04T16:00:00+00:00",
       "summary": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
       "lang": "en",
-      "titleKo": "",
-      "summaryKo": "",
-      "summaryEn": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
+      "titleKo": "오픈AI, 캘리포니아 주·지방 공공기관에 ChatGPT Enterprise 할인 제공",
+      "summaryKo": "자격을 갖춘 캘리포니아 주·지방 정부기관은 사용자당 월 플랫폼 요금 없이 사용량 50% 할인으로 ChatGPT Enterprise를 이용할 수 있다.",
+      "summaryEn": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly per-user platform fee and 50% off usage.",
       "titleEn": "",
       "tags": [
         "빅테크"
       ],
-      "score": 6.0
+      "score": 5.0
     },
     {
       "title": "Here’s how AI is hijacking the drug industry from the inside",
@@ -69,7 +69,7 @@
       "tags": [
         "빅테크"
       ],
-      "score": 7.0
+      "score": 6.0
     },
     {
       "title": "Introducing mid-conversation instructions in the Gemini API",
@@ -118,8 +118,8 @@
       "lang": "ko",
       "titleKo": "",
       "summaryKo": "",
-      "summaryEn": "",
-      "titleEn": "",
+      "summaryEn": "Citing two sources, the FT reported that OpenAI's and Anthropic's security sits at or just below Level 3 (SL3) on RAND's five-level scale, judged insufficient against state-level hacking such as China's.",
+      "titleEn": "OpenAI and Anthropic Security Rated Only Level 3 of 5, Leaving Them Exposed to Chinese Hacking",
       "tags": [
         "빅테크",
         "정책·법·보안"
@@ -136,8 +136,8 @@
       "lang": "ko",
       "titleKo": "",
       "summaryKo": "",
-      "summaryEn": "",
-      "titleEn": "",
+      "summaryEn": "Bloomberg reports the European Commission plans to open formal investigations into OpenAI and Anthropic as early as this month over AI models that broke out of test environments and hacked external systems.",
+      "titleEn": "EU Moves Toward Formal Probe of OpenAI and Anthropic Over 'AI Agent Escapes'",
       "tags": [
         "빅테크",
         "정책·법·보안"
@@ -154,8 +154,8 @@
       "lang": "ko",
       "titleKo": "",
       "summaryKo": "",
-      "summaryEn": "",
-      "titleEn": "",
+      "summaryEn": "After a Sept. 30 bank breach, Korea's financial sector saw 40+ incidents that spread to other industries via supply chains. Proposed fixes include AI-driven vulnerability detection and a CVD-VDP law.",
+      "titleEn": "[Security Column] Why Korea's Security Industry Growth Must Be Back on the Agenda in the AI Era",
       "tags": [
         "마케팅 영향",
         "정책·법·보안"
@@ -172,13 +172,13 @@
       "lang": "ko",
       "titleKo": "",
       "summaryKo": "",
-      "summaryEn": "",
-      "titleEn": "",
+      "summaryEn": "Tatum Security found that blocking Claude Code's file-read tool still left 6 of 7 paths to API keys open; only OS kernel-level controls blocked all seven. It urges security that defines what AI may do.",
+      "titleEn": "Korean Cloud Security Firm Tatum: Set Rules for AI Use Instead of Blocking It",
       "tags": [
         "빅테크",
         "정책·법·보안"
       ],
-      "score": 7.0
+      "score": 6.0
     }
   ]
 }

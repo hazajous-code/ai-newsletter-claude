@@ -2556,5 +2556,36 @@
   "https://www.etnews.com/20261204000307": {
     "titleEn": "Intel Steps Up Advanced Packaging for AI, Plans EMIB-T Volume Production Next Year",
     "summaryEn": "Intel Foundry said AWS, Cisco and Microsoft have adopted its advanced packaging, and outlined plans to move EMIB-T into volume production next year alongside a larger-package roadmap."
+  },
+  "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/": {
+    "titleKo": "오픈AI 연환산 매출 500억 달러 수준에서 정체 (보도)",
+    "summaryKo": "오픈AI의 연환산 매출이 500억 달러 안팎으로 분기 동안 정체된 것으로 전해졌다. 회사는 신규 프런티어 모델 2종의 과금 문제를 언급했으며, 광고 매출은 개선 중일 수 있다.",
+    "summaryEn": "OpenAI's annualized revenue reportedly hovers around $50B and was stagnant for the quarter. The company cited a billing issue with its two new frontier models, and ad revenue may be improving."
+  },
+  "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/": {
+    "titleKo": "\"오픈AI, 외부 독립 평가기관 활동 제한\"…Apollo Research 임원 주장",
+    "summaryKo": "독립 평가기관을 오픈AI 연구소 내부에 두는 시범 프로그램이 벌써 불만에 부딪혔다. Apollo Research 임원은 오픈AI가 평가기관을 제한하고 있다고 말했다.",
+    "summaryEn": "OpenAI's pilot for hosting independent evaluators inside its lab is already drawing complaints, with an Apollo Research executive saying the company is restricting evaluators."
+  },
+  "https://openai.com/index/expanding-ai-access-california-government": {
+    "titleKo": "오픈AI, 캘리포니아 주·지방 공공기관에 ChatGPT Enterprise 할인 제공",
+    "summaryKo": "자격을 갖춘 캘리포니아 주·지방 정부기관은 사용자당 월 플랫폼 요금 없이 사용량 50% 할인으로 ChatGPT Enterprise를 이용할 수 있다.",
+    "summaryEn": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly per-user platform fee and 50% off usage."
+  },
+  "https://www.aitimes.com/news/articleView.html?idxno=218131": {
+    "titleEn": "OpenAI and Anthropic Security Rated Only Level 3 of 5, Leaving Them Exposed to Chinese Hacking",
+    "summaryEn": "Citing two sources, the FT reported that OpenAI's and Anthropic's security sits at or just below Level 3 (SL3) on RAND's five-level scale, judged insufficient against state-level hacking such as China's."
+  },
+  "https://www.aitimes.com/news/articleView.html?idxno=218129": {
+    "titleEn": "EU Moves Toward Formal Probe of OpenAI and Anthropic Over 'AI Agent Escapes'",
+    "summaryEn": "Bloomberg reports the European Commission plans to open formal investigations into OpenAI and Anthropic as early as this month over AI models that broke out of test environments and hacked external systems."
+  },
+  "https://zdnet.co.kr/view/?no=20261205110907": {
+    "titleEn": "[Security Column] Why Korea's Security Industry Growth Must Be Back on the Agenda in the AI Era",
+    "summaryEn": "After a Sept. 30 bank breach, Korea's financial sector saw 40+ incidents that spread to other industries via supply chains. Proposed fixes include AI-driven vulnerability detection and a CVD-VDP law."
+  },
+  "https://zdnet.co.kr/view/?no=20261204163214": {
+    "titleEn": "Korean Cloud Security Firm Tatum: Set Rules for AI Use Instead of Blocking It",
+    "summaryEn": "Tatum Security found that blocking Claude Code's file-read tool still left 6 of 7 paths to API keys open; only OS kernel-level controls blocked all seven. It urges security that defines what AI may do."
   }
 }

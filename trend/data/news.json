@@ -1,24 +1,41 @@
 {
-  "date": "2026-12-06",
-  "updatedAt": "2026-12-07T10:48+09:00",
+  "date": "2026-12-07",
+  "updatedAt": "2026-12-07T12:09+09:00",
   "global": [
     {
-      "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
-      "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
-      "source": "TechCrunch",
-      "sourceId": "techcrunch",
-      "publishedAt": "2026-12-05T20:22:40+00:00",
-      "summary": "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies.",
+      "title": "Apple could build an App Store for AI agents",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
+      "source": "The Verge",
+      "sourceId": "the-verge",
+      "publishedAt": "2026-12-06T19:11:59+00:00",
+      "summary": "We know Apple is racing to turn Siri into a fully agentic AI chatbot and is working to integrate it with third-party services. There had been speculation that those third",
       "lang": "en",
-      "titleKo": "OpenAI·Anthropic \"새로 발견된 암호 취약점, 당장 위협은 아냐\"",
-      "summaryKo": "OpenAI와 Anthropic이 미 연방 보안기관에 경각심을 일으킨 것으로 알려진 최근 암호 연구에 대해 공동성명을 내고, 새로 발견된 취약점이 즉각적 위협은 아니라고 밝혔다.",
-      "summaryEn": "OpenAI and Anthropic released a joint statement on recent cryptography research that reportedly alarmed federal security agencies, saying the newfound vulnerabilities aren't an immediate threat.",
+      "titleKo": "",
+      "summaryKo": "",
+      "summaryEn": "We know Apple is racing to turn Siri into a fully agentic AI chatbot and is working to integrate it with third-party services. There had been speculation that those third-party extensions could get their own section of t",
       "titleEn": "",
       "tags": [
-        "빅테크",
-        "정책·법·보안"
+        "빅테크"
       ],
       "score": 6.0
+    },
+    {
+      "title": "Tidal Is Building a Safe Haven From AI Music Slop",
+      "url": "https://www.wired.com/story/tidal-is-building-a-safe-haven-from-ai-music-slop/",
+      "source": "WIRED",
+      "sourceId": "wired",
+      "publishedAt": "2026-12-06T12:00:00+00:00",
+      "summary": "Tidal is about to scrub 29 million AI-generated songs from its platform and will ban any future uploads. It’s part of an effort to appease artists and listeners.",
+      "lang": "en",
+      "titleKo": "",
+      "summaryKo": "",
+      "summaryEn": "Tidal is about to scrub 29 million AI-generated songs from its platform and will ban any future uploads. It’s part of an effort to appease artists and listeners.",
+      "titleEn": "",
+      "tags": [
+        "마케팅 영향",
+        "정책·법·보안"
+      ],
+      "score": 7.5
     },
     {
       "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
@@ -72,60 +89,5 @@
       "score": 6.0
     }
   ],
-  "korea": [
-    {
-      "title": "앤트로픽, '페이블 5.2' 능가하는 미공개 모델 2개 공식 확인",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218152",
-      "source": "AI타임스",
-      "sourceId": "aitimes",
-      "publishedAt": "2026-12-06T09:37:25+00:00",
-      "summary": "앤트로픽이 미공개 AI 모델 3개의 성능을 공식 공개했다. 현재 내부에서 사용하는 최신 모델 중 2개는 공개 모델 중 최고 성능인 '페이블 5.2'는 물론, 지난달 외부 평가기관이 공개한 내부 모델",
-      "lang": "ko",
-      "titleKo": "",
-      "summaryKo": "",
-      "summaryEn": "Anthropic disclosed performance data for three unreleased internal models, two of which surpass Fable 5.2, the top public model, CSO Jared Kaplan said in a company blog post.",
-      "titleEn": "Anthropic confirms two unreleased models that outperform Fable 5.2",
-      "tags": [
-        "빅테크",
-        "출시·발표"
-      ],
-      "score": 7.0
-    },
-    {
-      "title": "오픈AI·앤트로픽, 암호화 취약점 인정...\"즉각적 위협 없다\" 불안 진화",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218146",
-      "source": "AI타임스",
-      "sourceId": "aitimes",
-      "publishedAt": "2026-12-06T08:06:58+00:00",
-      "summary": "오픈AI와 앤트로픽이 미공개 AI 모델을 테스트하는 과정에서 인터넷 암호화 체계의 취약점을 각각 발견했으며, 이것이 미국 정부의 암호화 보안 경고로 이어졌다고 공식 인정했다. 특히 기존 암호화 체계",
-      "lang": "ko",
-      "titleKo": "",
-      "summaryKo": "",
-      "summaryEn": "OpenAI and Anthropic said they independently found weaknesses in internet encryption while testing unreleased models, prompting a U.S. government warning, and said there is no immediate threat to the public.",
-      "titleEn": "OpenAI and Anthropic acknowledge encryption flaws, say there's 'no immediate threat'",
-      "tags": [
-        "빅테크",
-        "정책·법·보안"
-      ],
-      "score": 7.0
-    },
-    {
-      "title": "오픈AI·앤트로픽 “인터넷암호 취약점 발견…내년 상반기 체계 전환”",
-      "url": "https://www.etnews.com/20261206000042",
-      "source": "전자신문",
-      "sourceId": "etnews",
-      "publishedAt": "2026-12-06T02:00:37+00:00",
-      "summary": "오픈AI와 앤트로픽이 인공지능(AI) 모델을 시험하는 과정에서 기존 인터넷 암호체계의 취약점을 발견했다. 양사는 내년 상반기까지 양자내성암호(PQC) 기반으로 시스템을 전환한다. 5일(현지시간) 오",
-      "lang": "ko",
-      "titleKo": "",
-      "summaryKo": "",
-      "summaryEn": "OpenAI and Anthropic found vulnerabilities in existing internet encryption while testing AI models and will move their systems to post-quantum cryptography (PQC) by the first half of next year.",
-      "titleEn": "OpenAI and Anthropic find internet encryption flaws, plan shift to post-quantum cryptography by mid-2027",
-      "tags": [
-        "빅테크",
-        "정책·법·보안"
-      ],
-      "score": 7.0
-    }
-  ]
+  "korea": []
 }

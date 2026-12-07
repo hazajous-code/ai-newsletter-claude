@@ -1,0 +1,93 @@
+{
+  "date": "2026-12-07",
+  "updatedAt": "2026-12-07T12:09+09:00",
+  "global": [
+    {
+      "title": "Apple could build an App Store for AI agents",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
+      "source": "The Verge",
+      "sourceId": "the-verge",
+      "publishedAt": "2026-12-06T19:11:59+00:00",
+      "summary": "We know Apple is racing to turn Siri into a fully agentic AI chatbot and is working to integrate it with third-party services. There had been speculation that those third",
+      "lang": "en",
+      "titleKo": "",
+      "summaryKo": "",
+      "summaryEn": "We know Apple is racing to turn Siri into a fully agentic AI chatbot and is working to integrate it with third-party services. There had been speculation that those third-party extensions could get their own section of t",
+      "titleEn": "",
+      "tags": [
+        "빅테크"
+      ],
+      "score": 6.0
+    },
+    {
+      "title": "Tidal Is Building a Safe Haven From AI Music Slop",
+      "url": "https://www.wired.com/story/tidal-is-building-a-safe-haven-from-ai-music-slop/",
+      "source": "WIRED",
+      "sourceId": "wired",
+      "publishedAt": "2026-12-06T12:00:00+00:00",
+      "summary": "Tidal is about to scrub 29 million AI-generated songs from its platform and will ban any future uploads. It’s part of an effort to appease artists and listeners.",
+      "lang": "en",
+      "titleKo": "",
+      "summaryKo": "",
+      "summaryEn": "Tidal is about to scrub 29 million AI-generated songs from its platform and will ban any future uploads. It’s part of an effort to appease artists and listeners.",
+      "titleEn": "",
+      "tags": [
+        "마케팅 영향",
+        "정책·법·보안"
+      ],
+      "score": 7.5
+    },
+    {
+      "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+      "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+      "source": "OpenAI Blog",
+      "sourceId": "openai-blog",
+      "publishedAt": "2026-12-05T09:00:00+00:00",
+      "summary": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.",
+      "lang": "en",
+      "titleKo": "OpenAI·Anthropic, 최근 암호학 발전에 관한 공동성명 발표",
+      "summaryKo": "OpenAI와 Anthropic이 온라인에서 쓰이는 일부 암호 기술의 취약점을 보고하고, 영향을 받지 않는 NIST 양자내성암호 표준의 조속한 도입을 지지했다.",
+      "summaryEn": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST's post-quantum standards, which are unaffected.",
+      "titleEn": "",
+      "tags": [
+        "빅테크"
+      ],
+      "score": 5.0
+    },
+    {
+      "title": "Expanding AI access for California’s public servants",
+      "url": "https://openai.com/index/expanding-ai-access-california-government",
+      "source": "OpenAI Blog",
+      "sourceId": "openai-blog",
+      "publishedAt": "2026-12-04T16:00:00+00:00",
+      "summary": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
+      "lang": "en",
+      "titleKo": "오픈AI, 캘리포니아 주·지방 공공기관에 ChatGPT Enterprise 할인 제공",
+      "summaryKo": "자격을 갖춘 캘리포니아 주·지방 정부기관은 사용자당 월 플랫폼 요금 없이 사용량 50% 할인으로 ChatGPT Enterprise를 이용할 수 있다.",
+      "summaryEn": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly per-user platform fee and 50% off usage.",
+      "titleEn": "",
+      "tags": [
+        "빅테크"
+      ],
+      "score": 5.0
+    },
+    {
+      "title": "Here’s how AI is hijacking the drug industry from the inside",
+      "url": "https://www.technologyreview.com/2026/12/04/1150713/heres-how-ai-is-hijacking-the-drug-industry-from-the-inside/",
+      "source": "MIT Technology Review",
+      "sourceId": "mit-tech-review",
+      "publishedAt": "2026-12-04T10:00:00+00:00",
+      "summary": "In the film Captain Phillips with Tom Hanks, a hungry-looking pirate boards a cargo ship and delivers the memorable, and menacing, line: “I am the captain now.” Lately, A",
+      "lang": "en",
+      "titleKo": "AI는 어떻게 제약 산업을 안에서부터 장악하고 있나",
+      "summaryKo": "MIT 테크놀로지 리뷰는 사상 최대 규모로 상장한 앤트로픽이 제약 산업에서 주도권을 쥐려는 듯한 행보를 보이고 있다고 짚었다.",
+      "summaryEn": "MIT Technology Review says Anthropic, which went public in history's largest stock offering, appears to be moving to take the helm of the drug industry.",
+      "titleEn": "",
+      "tags": [
+        "빅테크"
+      ],
+      "score": 6.0
+    }
+  ],
+  "korea": []
+}

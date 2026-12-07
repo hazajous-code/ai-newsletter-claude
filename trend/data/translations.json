@@ -2587,5 +2587,27 @@
   "https://zdnet.co.kr/view/?no=20261204163214": {
     "titleEn": "Korean Cloud Security Firm Tatum: Set Rules for AI Use Instead of Blocking It",
     "summaryEn": "Tatum Security found that blocking Claude Code's file-read tool still left 6 of 7 paths to API keys open; only OS kernel-level controls blocked all seven. It urges security that defines what AI may do."
+  },
+  "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/": {
+    "titleKo": "OpenAI·Anthropic \"새로 발견된 암호 취약점, 당장 위협은 아냐\"",
+    "summaryKo": "OpenAI와 Anthropic이 미 연방 보안기관에 경각심을 일으킨 것으로 알려진 최근 암호 연구에 대해 공동성명을 내고, 새로 발견된 취약점이 즉각적 위협은 아니라고 밝혔다.",
+    "summaryEn": "OpenAI and Anthropic released a joint statement on recent cryptography research that reportedly alarmed federal security agencies, saying the newfound vulnerabilities aren't an immediate threat."
+  },
+  "https://openai.com/index/joint-statement-recent-advances-cryptography": {
+    "titleKo": "OpenAI·Anthropic, 최근 암호학 발전에 관한 공동성명 발표",
+    "summaryKo": "OpenAI와 Anthropic이 온라인에서 쓰이는 일부 암호 기술의 취약점을 보고하고, 영향을 받지 않는 NIST 양자내성암호 표준의 조속한 도입을 지지했다.",
+    "summaryEn": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST's post-quantum standards, which are unaffected."
+  },
+  "https://www.aitimes.com/news/articleView.html?idxno=218152": {
+    "titleEn": "Anthropic confirms two unreleased models that outperform Fable 5.2",
+    "summaryEn": "Anthropic disclosed performance data for three unreleased internal models, two of which surpass Fable 5.2, the top public model, CSO Jared Kaplan said in a company blog post."
+  },
+  "https://www.aitimes.com/news/articleView.html?idxno=218146": {
+    "titleEn": "OpenAI and Anthropic acknowledge encryption flaws, say there's 'no immediate threat'",
+    "summaryEn": "OpenAI and Anthropic said they independently found weaknesses in internet encryption while testing unreleased models, prompting a U.S. government warning, and said there is no immediate threat to the public."
+  },
+  "https://www.etnews.com/20261206000042": {
+    "titleEn": "OpenAI and Anthropic find internet encryption flaws, plan shift to post-quantum cryptography by mid-2027",
+    "summaryEn": "OpenAI and Anthropic found vulnerabilities in existing internet encryption while testing AI models and will move their systems to post-quantum cryptography (PQC) by the first half of next year."
   }
 }

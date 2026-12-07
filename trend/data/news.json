@@ -1,6 +1,6 @@
 {
   "date": "2026-12-06",
-  "updatedAt": "2026-12-06T12:06+09:00",
+  "updatedAt": "2026-12-07T10:48+09:00",
   "global": [
     {
       "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
@@ -10,15 +10,15 @@
       "publishedAt": "2026-12-05T20:22:40+00:00",
       "summary": "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies.",
       "lang": "en",
-      "titleKo": "",
-      "summaryKo": "",
-      "summaryEn": "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies.",
+      "titleKo": "OpenAI·Anthropic \"새로 발견된 암호 취약점, 당장 위협은 아냐\"",
+      "summaryKo": "OpenAI와 Anthropic이 미 연방 보안기관에 경각심을 일으킨 것으로 알려진 최근 암호 연구에 대해 공동성명을 내고, 새로 발견된 취약점이 즉각적 위협은 아니라고 밝혔다.",
+      "summaryEn": "OpenAI and Anthropic released a joint statement on recent cryptography research that reportedly alarmed federal security agencies, saying the newfound vulnerabilities aren't an immediate threat.",
       "titleEn": "",
       "tags": [
         "빅테크",
         "정책·법·보안"
       ],
-      "score": 7.0
+      "score": 6.0
     },
     {
       "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
@@ -28,14 +28,14 @@
       "publishedAt": "2026-12-05T09:00:00+00:00",
       "summary": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.",
       "lang": "en",
-      "titleKo": "",
-      "summaryKo": "",
-      "summaryEn": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.",
+      "titleKo": "OpenAI·Anthropic, 최근 암호학 발전에 관한 공동성명 발표",
+      "summaryKo": "OpenAI와 Anthropic이 온라인에서 쓰이는 일부 암호 기술의 취약점을 보고하고, 영향을 받지 않는 NIST 양자내성암호 표준의 조속한 도입을 지지했다.",
+      "summaryEn": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST's post-quantum standards, which are unaffected.",
       "titleEn": "",
       "tags": [
         "빅테크"
       ],
-      "score": 6.0
+      "score": 5.0
     },
     {
       "title": "Expanding AI access for California’s public servants",
@@ -70,41 +70,6 @@
         "빅테크"
       ],
       "score": 6.0
-    },
-    {
-      "title": "Introducing mid-conversation instructions in the Gemini API",
-      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
-      "source": "Google AI Blog",
-      "sourceId": "google-ai-blog",
-      "publishedAt": "2026-12-03T18:00:00+00:00",
-      "summary": "Mid-conversation instruction and tool changes preview",
-      "lang": "en",
-      "titleKo": "Gemini API, 대화 도중 지시·도구 변경 기능 도입",
-      "summaryKo": "구글이 Gemini API에서 대화 중간에 지시문과 도구를 바꿀 수 있는 기능을 프리뷰로 선보였다.",
-      "summaryEn": "Google introduced a preview in the Gemini API that lets developers change instructions and tools mid-conversation.",
-      "titleEn": "",
-      "tags": [
-        "빅테크",
-        "출시·발표"
-      ],
-      "score": 6.0
-    },
-    {
-      "title": "NVIDIA’s Rory Kelleher: In Healthcare, AI Agents Head to the Bedside and the Bench",
-      "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-rory-kelleher-healthcare/",
-      "source": "NVIDIA Blog",
-      "sourceId": "nvidia-blog",
-      "publishedAt": "2026-12-03T16:00:33+00:00",
-      "summary": "At a time when the world is expected to face a shortage of 11 million healthcare workers by 2030, super intelligence can help deliver more care and more breakthroughs for",
-      "lang": "en",
-      "titleKo": "엔비디아 로리 켈러허 \"헬스케어 AI 에이전트, 병상과 실험대로 향한다\"",
-      "summaryKo": "엔비디아 헬스케어 총괄 로리 켈러허는 GTC 워싱턴 D.C. 세션에서 2030년까지 의료 인력이 1,100만 명 부족할 것으로 예상되는 가운데 초지능이 환자 진료와 연구 성과 확대에 기여할 수 있다고 말했다.",
-      "summaryEn": "At NVIDIA GTC Washington, D.C., NVIDIA's Rory Kelleher said superintelligence can help deliver more care and breakthroughs as the world faces a projected shortage of 11 million healthcare workers by 2030.",
-      "titleEn": "",
-      "tags": [
-        "빅테크"
-      ],
-      "score": 5.0
     }
   ],
   "korea": [
@@ -118,8 +83,8 @@
       "lang": "ko",
       "titleKo": "",
       "summaryKo": "",
-      "summaryEn": "",
-      "titleEn": "",
+      "summaryEn": "Anthropic disclosed performance data for three unreleased internal models, two of which surpass Fable 5.2, the top public model, CSO Jared Kaplan said in a company blog post.",
+      "titleEn": "Anthropic confirms two unreleased models that outperform Fable 5.2",
       "tags": [
         "빅테크",
         "출시·발표"
@@ -136,8 +101,8 @@
       "lang": "ko",
       "titleKo": "",
       "summaryKo": "",
-      "summaryEn": "",
-      "titleEn": "",
+      "summaryEn": "OpenAI and Anthropic said they independently found weaknesses in internet encryption while testing unreleased models, prompting a U.S. government warning, and said there is no immediate threat to the public.",
+      "titleEn": "OpenAI and Anthropic acknowledge encryption flaws, say there's 'no immediate threat'",
       "tags": [
         "빅테크",
         "정책·법·보안"
@@ -154,8 +119,8 @@
       "lang": "ko",
       "titleKo": "",
       "summaryKo": "",
-      "summaryEn": "",
-      "titleEn": "",
+      "summaryEn": "OpenAI and Anthropic found vulnerabilities in existing internet encryption while testing AI models and will move their systems to post-quantum cryptography (PQC) by the first half of next year.",
+      "titleEn": "OpenAI and Anthropic find internet encryption flaws, plan shift to post-quantum cryptography by mid-2027",
       "tags": [
         "빅테크",
         "정책·법·보안"

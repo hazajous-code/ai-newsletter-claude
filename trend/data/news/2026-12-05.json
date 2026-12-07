@@ -1,6 +1,6 @@
 {
   "date": "2026-12-05",
-  "updatedAt": "2026-12-06T10:53+09:00",
+  "updatedAt": "2026-12-05T09:00+09:00",
   "global": [
     {
       "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
@@ -17,7 +17,7 @@
       "tags": [
         "빅테크"
       ],
-      "score": 5.0
+      "score": 6.0
     },
     {
       "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
@@ -35,7 +35,7 @@
         "빅테크",
         "마케팅 영향"
       ],
-      "score": 7.5
+      "score": 8.5
     },
     {
       "title": "Expanding AI access for California’s public servants",
@@ -52,7 +52,7 @@
       "tags": [
         "빅테크"
       ],
-      "score": 5.0
+      "score": 6.0
     },
     {
       "title": "Here’s how AI is hijacking the drug industry from the inside",
@@ -69,7 +69,7 @@
       "tags": [
         "빅테크"
       ],
-      "score": 6.0
+      "score": 7.0
     },
     {
       "title": "Introducing mid-conversation instructions in the Gemini API",
@@ -178,7 +178,7 @@
         "빅테크",
         "정책·법·보안"
       ],
-      "score": 6.0
+      "score": 7.0
     }
   ]
 }

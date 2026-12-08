@@ -2609,5 +2609,15 @@
   "https://www.etnews.com/20261206000042": {
     "titleEn": "OpenAI and Anthropic find internet encryption flaws, plan shift to post-quantum cryptography by mid-2027",
     "summaryEn": "OpenAI and Anthropic found vulnerabilities in existing internet encryption while testing AI models and will move their systems to post-quantum cryptography (PQC) by the first half of next year."
+  },
+  "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store": {
+    "titleKo": "Apple, AI 에이전트 전용 App Store 만들 수도",
+    "summaryKo": "Siri를 에이전트형 AI 챗봇으로 전환 중인 Apple이 서드파티 서비스 연동을 추진하는 가운데, Bloomberg의 Mark Gurman은 Apple이 별도 App Store 섹션보다 더 나아갈 수 있다고 전했다.",
+    "summaryEn": "Apple is racing to turn Siri into an agentic AI chatbot integrated with third-party services, and Bloomberg's Mark Gurman reports it may go beyond a dedicated App Store section for those extensions."
+  },
+  "https://www.wired.com/story/tidal-is-building-a-safe-haven-from-ai-music-slop/": {
+    "titleKo": "Tidal, 'AI 음악 공해' 없는 청정 플랫폼 만든다",
+    "summaryKo": "Tidal이 플랫폼에서 AI 생성 곡 2,900만 곡을 삭제하고 향후 업로드도 금지한다. 아티스트와 청취자의 불만을 달래기 위한 조치다.",
+    "summaryEn": "Tidal is about to remove 29 million AI-generated songs from its platform and ban future uploads, part of an effort to appease artists and listeners."
   }
 }

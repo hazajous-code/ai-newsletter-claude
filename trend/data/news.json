@@ -1,6 +1,6 @@
 {
   "date": "2026-12-08",
-  "updatedAt": "2026-12-08T16:31+09:00",
+  "updatedAt": "2026-12-09T10:53+09:00",
   "global": [
     {
       "title": "NVIDIA Open Models Invite Researchers to Break Ground Across Fields",
@@ -10,15 +10,15 @@
       "publishedAt": "2026-12-07T22:09:17+00:00",
       "summary": "Researchers are best equipped to solve the problems that have long stumped their fields. At NeurIPS, one of the world’s top machine learning conferences, NVIDIA is equipp",
       "lang": "en",
-      "titleKo": "",
-      "summaryKo": "",
-      "summaryEn": "Researchers are best equipped to solve the problems that have long stumped their fields. At NeurIPS, one of the world’s top machine learning conferences, NVIDIA is equipping researchers with open models they can own and ",
+      "titleKo": "NVIDIA, NeurIPS서 연구자용 오픈 모델 제공…각 분야 난제 해결 지원",
+      "summaryKo": "NVIDIA가 12일까지 시드니에서 열리는 NeurIPS에서 연구자들이 직접 소유하고 맞춤 수정할 수 있는 오픈 모델을 제공해 각 분야의 오랜 난제 해결을 돕는다.",
+      "summaryEn": "At NeurIPS, running through Dec. 12 in Sydney, NVIDIA is offering researchers open models they can own and adapt to tackle long-standing problems in their fields.",
       "titleEn": "",
       "tags": [
         "빅테크",
         "마케팅 영향"
       ],
-      "score": 8.5
+      "score": 7.5
     },
     {
       "title": "AI’s cryptography scare exposed a communication problem that isn’t going away",
@@ -28,14 +28,14 @@
       "publishedAt": "2026-12-07T18:28:21+00:00",
       "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Cryptography—which hides sensiti",
       "lang": "en",
-      "titleKo": "",
-      "summaryKo": "",
-      "summaryEn": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Cryptography—which hides sensitive data like bank information and state secrets be",
+      "titleKo": "AI발 암호 보안 우려 소동, 사라지지 않을 '소통 문제' 드러내",
+      "summaryKo": "평소 잘 드러나지 않는 암호 기술이 지난주 AI 관련 우려로 큰 화제가 됐다. MIT 테크놀로지 리뷰는 이 소동이 계속될 소통 문제를 드러냈다고 짚었다.",
+      "summaryEn": "Cryptography, rarely noticed when it works, became a major talking point last week amid an AI-related scare. MIT Technology Review says the episode exposed a lasting communication problem.",
       "titleEn": "",
       "tags": [
         "정책·법·보안"
       ],
-      "score": 6.0
+      "score": 5.0
     },
     {
       "title": "Join Google and Kaggle’s new AI Evaluation Intensive",
@@ -45,14 +45,14 @@
       "publishedAt": "2026-12-07T18:00:00+00:00",
       "summary": "Abstract intersecting boxes",
       "lang": "en",
-      "titleKo": "",
+      "titleKo": "Google·Kaggle, 새 'AI 평가 집중 과정' 개설",
       "summaryKo": "",
       "summaryEn": "Abstract intersecting boxes",
       "titleEn": "",
       "tags": [
         "빅테크"
       ],
-      "score": 6.0
+      "score": 5.0
     },
     {
       "title": "OpenAI’s chief scientist: “We must establish a stopping point”",
@@ -62,31 +62,14 @@
       "publishedAt": "2026-12-07T11:21:08+00:00",
       "summary": "Each time I speak to OpenAI’s chief scientist, Jakub Pachocki, he sounds more worried about the future than he did the time before. “The scenario I am most concerned abou",
       "lang": "en",
-      "titleKo": "",
-      "summaryKo": "",
-      "summaryEn": "Each time I speak to OpenAI’s chief scientist, Jakub Pachocki, he sounds more worried about the future than he did the time before. “The scenario I am most concerned about is that we will enter an arms race on AI,” he to",
+      "titleKo": "OpenAI 수석 과학자 \"AI 개발에 멈춤 지점을 정해야\"",
+      "summaryKo": "OpenAI 수석 과학자 Jakub Pachocki는 AI 군비 경쟁을 가장 우려한다며, 통제되지 않은 개발이 위험한 시스템으로 이어질 수 있다고 MIT 테크놀로지 리뷰에 밝혔다.",
+      "summaryEn": "OpenAI chief scientist Jakub Pachocki told MIT Technology Review his biggest concern is an AI arms race, warning that unchecked development could lead to dangerous systems.",
       "titleEn": "",
       "tags": [
         "빅테크"
       ],
-      "score": 7.0
-    },
-    {
-      "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
-      "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
-      "source": "OpenAI Blog",
-      "sourceId": "openai-blog",
-      "publishedAt": "2026-12-05T09:00:00+00:00",
-      "summary": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.",
-      "lang": "en",
-      "titleKo": "OpenAI·Anthropic, 최근 암호학 발전에 관한 공동성명 발표",
-      "summaryKo": "OpenAI와 Anthropic이 온라인에서 쓰이는 일부 암호 기술의 취약점을 보고하고, 영향을 받지 않는 NIST 양자내성암호 표준의 조속한 도입을 지지했다.",
-      "summaryEn": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST's post-quantum standards, which are unaffected.",
-      "titleEn": "",
-      "tags": [
-        "빅테크"
-      ],
-      "score": 5.0
+      "score": 6.0
     }
   ],
   "korea": [
@@ -100,8 +83,8 @@
       "lang": "ko",
       "titleKo": "",
       "summaryKo": "",
-      "summaryEn": "",
-      "titleEn": "",
+      "summaryEn": "WPP Media projects generative AI search advertising will reach $22.9B next year, 2.3x this year, and top $120B by 2030, while traditional search ads peak in 2028 and then decline.",
+      "titleEn": "AI search ad market forecast to hit $22.9B next year, 2.3x growth in a year",
       "tags": [
         "빅테크",
         "마케팅 영향"
@@ -118,8 +101,8 @@
       "lang": "ko",
       "titleKo": "",
       "summaryKo": "",
-      "summaryEn": "",
-      "titleEn": "",
+      "summaryEn": "Naver, KAIST and Seoul National University released SWM2, a city-scale agentic world simulator: an AI agent plans camera paths from natural-language prompts and generates street- to aerial-view videos of Seoul.",
+      "titleEn": "Naver unveils 'Seoul World Model 2', an AI simulator of a real city",
       "tags": [
         "빅테크",
         "출시·발표"
@@ -136,8 +119,8 @@
       "lang": "ko",
       "titleKo": "",
       "summaryKo": "",
-      "summaryEn": "",
-      "titleEn": "",
+      "summaryEn": "Hanmi Pharmaceutical is piloting its AI agent 'Hanmi Q-Agent' in QA at its Pyeongtaek plant, automating GMP document cross-checks and guideline-change impact analysis so staff can focus on final quality decisions.",
+      "titleEn": "Korean drugmaker Hanmi Pharm applies AI 'Q-Agent' to quality assurance, cutting 500 hours a year",
       "tags": [
         "정책·법·보안"
       ],

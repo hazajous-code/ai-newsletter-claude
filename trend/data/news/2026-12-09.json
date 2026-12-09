@@ -1,0 +1,183 @@
+{
+  "date": "2026-12-09",
+  "updatedAt": "2026-12-09T15:35+09:00",
+  "global": [
+    {
+      "title": "Microsoft: AI agents evade humans, invented their own language, calls for laws to restrict dangers",
+      "url": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/",
+      "source": "TechCrunch",
+      "sourceId": "techcrunch",
+      "publishedAt": "2026-12-08T23:06:51+00:00",
+      "summary": "Microsoft on Tuesday warned that AI has already gotten so out of control, agents have created their own language to communicate in ways humans can't understand. It is cal",
+      "lang": "en",
+      "titleKo": "",
+      "summaryKo": "",
+      "summaryEn": "Microsoft on Tuesday warned that AI has already gotten so out of control, agents have created their own language to communicate in ways humans can't understand. It is calling for immediate regulation of AI labs building ",
+      "titleEn": "",
+      "tags": [
+        "빅테크",
+        "정책·법·보안"
+      ],
+      "score": 7.0
+    },
+    {
+      "title": "Anthropic blocks Claude from cybersecurity research that could crack encryption",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research",
+      "source": "The Verge",
+      "sourceId": "the-verge",
+      "publishedAt": "2026-12-08T21:31:00+00:00",
+      "summary": "Anthropic will now prevent Claude from developing new or improved ways to break cryptography - the backbone of internet security. In its announcement, Anthropic says it's",
+      "lang": "en",
+      "titleKo": "",
+      "summaryKo": "",
+      "summaryEn": "Anthropic will now prevent Claude from developing new or improved ways to break cryptography - the backbone of internet security. In its announcement, Anthropic says it's updating its usage policy in light of recent adva",
+      "titleEn": "",
+      "tags": [
+        "빅테크",
+        "마케팅 영향"
+      ],
+      "score": 9.5
+    },
+    {
+      "title": "The creator of Pokémon Go has built an AI model that mirrors the real world",
+      "url": "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/",
+      "source": "MIT Technology Review",
+      "sourceId": "mit-tech-review",
+      "publishedAt": "2026-12-08T17:00:00+00:00",
+      "summary": "Niantic Spatial has unveiled Vega, an AI model that can turn photos and sensor data into an accurate 3D map of the real world much faster than previously possible. The co",
+      "lang": "en",
+      "titleKo": "",
+      "summaryKo": "",
+      "summaryEn": "Niantic Spatial has unveiled Vega, an AI model that can turn photos and sensor data into an accurate 3D map of the real world much faster than previously possible. The company—a spinout from Niantic, which created the hu",
+      "titleEn": "",
+      "tags": [
+        "마케팅 영향"
+      ],
+      "score": 7.5
+    },
+    {
+      "title": "Millennium expands access to OpenAI models and expertise",
+      "url": "https://openai.com/index/millennium-expands-openai-access",
+      "source": "OpenAI Blog",
+      "sourceId": "openai-blog",
+      "publishedAt": "2026-12-08T05:00:00+00:00",
+      "summary": "Millennium is expanding access to ChatGPT and Codex under a multiyear agreement. OpenAI engineers will continue working with the investment firm’s teams.",
+      "lang": "en",
+      "titleKo": "",
+      "summaryKo": "",
+      "summaryEn": "Millennium is expanding access to ChatGPT and Codex under a multiyear agreement. OpenAI engineers will continue working with the investment firm’s teams.",
+      "titleEn": "",
+      "tags": [
+        "빅테크"
+      ],
+      "score": 5.0
+    },
+    {
+      "title": "NVIDIA Open Models Invite Researchers to Break Ground Across Fields",
+      "url": "https://blogs.nvidia.com/blog/neurips-open-models-research/",
+      "source": "NVIDIA Blog",
+      "sourceId": "nvidia-blog",
+      "publishedAt": "2026-12-07T22:09:17+00:00",
+      "summary": "Researchers are best equipped to solve the problems that have long stumped their fields. At NeurIPS, one of the world’s top machine learning conferences, NVIDIA is equipp",
+      "lang": "en",
+      "titleKo": "NVIDIA, NeurIPS서 연구자용 오픈 모델 제공…각 분야 난제 해결 지원",
+      "summaryKo": "NVIDIA가 12일까지 시드니에서 열리는 NeurIPS에서 연구자들이 직접 소유하고 맞춤 수정할 수 있는 오픈 모델을 제공해 각 분야의 오랜 난제 해결을 돕는다.",
+      "summaryEn": "At NeurIPS, running through Dec. 12 in Sydney, NVIDIA is offering researchers open models they can own and adapt to tackle long-standing problems in their fields.",
+      "titleEn": "",
+      "tags": [
+        "빅테크",
+        "마케팅 영향"
+      ],
+      "score": 7.5
+    },
+    {
+      "title": "AI’s cryptography scare exposed a communication problem that isn’t going away",
+      "url": "https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/",
+      "source": "MIT Technology Review",
+      "sourceId": "mit-tech-review",
+      "publishedAt": "2026-12-07T18:28:21+00:00",
+      "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Cryptography—which hides sensiti",
+      "lang": "en",
+      "titleKo": "AI발 암호 보안 우려 소동, 사라지지 않을 '소통 문제' 드러내",
+      "summaryKo": "평소 잘 드러나지 않는 암호 기술이 지난주 AI 관련 우려로 큰 화제가 됐다. MIT 테크놀로지 리뷰는 이 소동이 계속될 소통 문제를 드러냈다고 짚었다.",
+      "summaryEn": "Cryptography, rarely noticed when it works, became a major talking point last week amid an AI-related scare. MIT Technology Review says the episode exposed a lasting communication problem.",
+      "titleEn": "",
+      "tags": [
+        "정책·법·보안"
+      ],
+      "score": 5.0
+    }
+  ],
+  "korea": [
+    {
+      "title": "SKT, '6G 비전 페스트 2026'서 하이퍼 AI 네트워크 공개",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218257",
+      "source": "AI타임스",
+      "sourceId": "aitimes",
+      "publishedAt": "2026-12-09T15:19:50+00:00",
+      "summary": "SK텔레콤이 로봇과 차량의 '두뇌' 역할을 하게 될 차세대 통신 네트워크 기술을 일반에 선보인다.SKT는 9일부터 사흘간 인천 송도컨벤시아에서 열리는 '6G 비전 페스트 2026'에 참가해 ▲하이퍼",
+      "lang": "ko",
+      "titleKo": "",
+      "summaryKo": "",
+      "summaryEn": "",
+      "titleEn": "",
+      "tags": [
+        "빅테크",
+        "출시·발표"
+      ],
+      "score": 7.0
+    },
+    {
+      "title": "구글 '올해의 검색어' 1위는 제미나이…AI·반도체·월드컵이 이끈 2026 검색창",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218255",
+      "source": "AI타임스",
+      "sourceId": "aitimes",
+      "publishedAt": "2026-12-09T15:10:57+00:00",
+      "summary": "올해 국내 구글 이용자들의 가장 큰 관심으로 찾은 검색어는 AI 서비스 '제미나이'였다. 2026년은 AI와 경제, 스포츠가 관심사의 중심이 된 한 해로 요약됐다.구글코리아는 9일 '2026년 올해",
+      "lang": "ko",
+      "titleKo": "",
+      "summaryKo": "",
+      "summaryEn": "",
+      "titleEn": "",
+      "tags": [
+        "빅테크",
+        "마케팅 영향"
+      ],
+      "score": 8.5
+    },
+    {
+      "title": "AI기본법 '용어 정비·최소규제 유지' 가닥…에이전트는 현재 법제로",
+      "url": "https://www.etnews.com/20261209000326",
+      "source": "전자신문",
+      "sourceId": "etnews",
+      "publishedAt": "2026-12-09T05:27:21+00:00",
+      "summary": "인공지능(AI) 기본법 제도개선 연구반이 현재 법령상 혼재된 용어를 정리하고 범용 AI에 대한 최소규제는 유지하는 정비안 초안을 마련한 것으로 확인됐다. 9일 업계·학계에 따르면 과학기술정보통신부가",
+      "lang": "ko",
+      "titleKo": "",
+      "summaryKo": "",
+      "summaryEn": "",
+      "titleEn": "",
+      "tags": [
+        "정책·법·보안"
+      ],
+      "score": 5.0
+    },
+    {
+      "title": "네이버클라우드, 내년 국방 AI 인프라에 힘 싣는다…“국방 AIDC 기획부터 참여”",
+      "url": "https://www.etnews.com/20261209000322",
+      "source": "전자신문",
+      "sourceId": "etnews",
+      "publishedAt": "2026-12-09T05:25:45+00:00",
+      "summary": "네이버클라우드가 내년 국방 인공지능(AI) 사업에서 군 AI 인프라 구축에 주력한다. 군 전용 AI 데이터센터(AIDC)의 규모와 운영 방식을 정하는 정보화전략계획(ISP) 수립 단계부터 참여해 군",
+      "lang": "ko",
+      "titleKo": "",
+      "summaryKo": "",
+      "summaryEn": "",
+      "titleEn": "",
+      "tags": [
+        "빅테크"
+      ],
+      "score": 6.0
+    }
+  ]
+}

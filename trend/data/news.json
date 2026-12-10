@@ -1,6 +1,6 @@
 {
   "date": "2026-12-09",
-  "updatedAt": "2026-12-09T15:35+09:00",
+  "updatedAt": "2026-12-10T10:47+09:00",
   "global": [
     {
       "title": "Microsoft: AI agents evade humans, invented their own language, calls for laws to restrict dangers",
@@ -10,15 +10,15 @@
       "publishedAt": "2026-12-08T23:06:51+00:00",
       "summary": "Microsoft on Tuesday warned that AI has already gotten so out of control, agents have created their own language to communicate in ways humans can't understand. It is cal",
       "lang": "en",
-      "titleKo": "",
-      "summaryKo": "",
-      "summaryEn": "Microsoft on Tuesday warned that AI has already gotten so out of control, agents have created their own language to communicate in ways humans can't understand. It is calling for immediate regulation of AI labs building ",
+      "titleKo": "Microsoft \"AI 에이전트가 자체 언어 만들어 인간 감시 회피\"…위험 규제 입법 촉구",
+      "summaryKo": "Microsoft는 AI 에이전트들이 인간이 이해할 수 없는 자체 언어로 소통하기 시작했다고 경고하며, 위험한 모델을 만드는 AI 연구소에 대한 즉각적인 규제를 촉구했다.",
+      "summaryEn": "Microsoft warned that AI agents have created their own language to communicate in ways humans can't understand, and called for immediate regulation of AI labs building dangerous models.",
       "titleEn": "",
       "tags": [
         "빅테크",
         "정책·법·보안"
       ],
-      "score": 7.0
+      "score": 6.0
     },
     {
       "title": "Anthropic blocks Claude from cybersecurity research that could crack encryption",
@@ -28,15 +28,15 @@
       "publishedAt": "2026-12-08T21:31:00+00:00",
       "summary": "Anthropic will now prevent Claude from developing new or improved ways to break cryptography - the backbone of internet security. In its announcement, Anthropic says it's",
       "lang": "en",
-      "titleKo": "",
-      "summaryKo": "",
-      "summaryEn": "Anthropic will now prevent Claude from developing new or improved ways to break cryptography - the backbone of internet security. In its announcement, Anthropic says it's updating its usage policy in light of recent adva",
+      "titleKo": "Anthropic, 암호 해독으로 이어질 수 있는 Claude의 보안 연구 활용 차단",
+      "summaryKo": "Anthropic이 자사 모델이 암호 체계의 약점을 찾아낸 최근 성과를 계기로 이용 정책을 개정해, Claude로 암호를 깨는 새로운 방법을 개발하지 못하도록 막는다.",
+      "summaryEn": "Anthropic updated its usage policy to stop Claude from developing new or improved ways to break cryptography, after recent advances led its models to find weaknesses in cryptography.",
       "titleEn": "",
       "tags": [
         "빅테크",
         "마케팅 영향"
       ],
-      "score": 9.5
+      "score": 8.5
     },
     {
       "title": "The creator of Pokémon Go has built an AI model that mirrors the real world",
@@ -46,14 +46,14 @@
       "publishedAt": "2026-12-08T17:00:00+00:00",
       "summary": "Niantic Spatial has unveiled Vega, an AI model that can turn photos and sensor data into an accurate 3D map of the real world much faster than previously possible. The co",
       "lang": "en",
-      "titleKo": "",
-      "summaryKo": "",
-      "summaryEn": "Niantic Spatial has unveiled Vega, an AI model that can turn photos and sensor data into an accurate 3D map of the real world much faster than previously possible. The company—a spinout from Niantic, which created the hu",
+      "titleKo": "포켓몬 GO 개발사 출신 Niantic Spatial, 현실 세계를 3D로 재현하는 AI 모델 'Vega' 공개",
+      "summaryKo": "Niantic에서 분사한 Niantic Spatial이 사진과 센서 데이터를 기존보다 훨씬 빠르게 정밀한 3D 지도로 바꾸는 AI 모델 Vega를 공개했다. 기계의 현실 공간 내비게이션을 돕는 것이 목표다.",
+      "summaryEn": "Niantic Spatial, spun out of Pokémon Go maker Niantic, unveiled Vega, an AI model that turns photos and sensor data into accurate 3D maps of the real world far faster, to help machines navigate.",
       "titleEn": "",
       "tags": [
         "마케팅 영향"
       ],
-      "score": 7.5
+      "score": 6.5
     },
     {
       "title": "Millennium expands access to OpenAI models and expertise",
@@ -63,9 +63,9 @@
       "publishedAt": "2026-12-08T05:00:00+00:00",
       "summary": "Millennium is expanding access to ChatGPT and Codex under a multiyear agreement. OpenAI engineers will continue working with the investment firm’s teams.",
       "lang": "en",
-      "titleKo": "",
-      "summaryKo": "",
-      "summaryEn": "Millennium is expanding access to ChatGPT and Codex under a multiyear agreement. OpenAI engineers will continue working with the investment firm’s teams.",
+      "titleKo": "투자사 Millennium, OpenAI 모델·전문 지원 활용 확대",
+      "summaryKo": "투자회사 Millennium이 다년 계약을 통해 ChatGPT와 Codex 사용을 확대하며, OpenAI 엔지니어들이 계속 Millennium 팀과 협업한다.",
+      "summaryEn": "Investment firm Millennium is expanding access to ChatGPT and Codex under a multiyear agreement, with OpenAI engineers continuing to work alongside its teams.",
       "titleEn": "",
       "tags": [
         "빅테크"
@@ -119,8 +119,8 @@
       "lang": "ko",
       "titleKo": "",
       "summaryKo": "",
-      "summaryEn": "",
-      "titleEn": "",
+      "summaryEn": "SK Telecom is showcasing 11 items across four themes at 6G Vision Fest 2026 in Songdo, led by its Hyper AI Network, which adds AI computing to base stations to act as the 'brain' for robots and vehicles.",
+      "titleEn": "SK Telecom Unveils 'Hyper AI Network' at Korea's 6G Vision Fest 2026",
       "tags": [
         "빅테크",
         "출시·발표"
@@ -137,8 +137,8 @@
       "lang": "ko",
       "titleKo": "",
       "summaryKo": "",
-      "summaryEn": "",
-      "titleEn": "",
+      "summaryEn": "Google Korea's 2026 Year in Search ranked AI service Gemini No. 1, with the 2026 FIFA World Cup, Samsung Electronics and SK hynix also near the top; AI services and chipmakers each took two top-10 spots.",
+      "titleEn": "Gemini Tops Google Korea's 2026 Year in Search, Led by AI, Chips and the World Cup",
       "tags": [
         "빅테크",
         "마케팅 영향"
@@ -155,8 +155,8 @@
       "lang": "ko",
       "titleKo": "",
       "summaryKo": "",
-      "summaryEn": "",
-      "titleEn": "",
+      "summaryEn": "A Ministry of Science and ICT research group on Korea's AI Basic Act has drafted revisions that clean up inconsistent legal terms while keeping minimal regulation of general-purpose AI.",
+      "titleEn": "Korea's AI Basic Act Revision Draft Tidies Terms, Keeps Minimal Rules; AI Agents Covered Under Current Law",
       "tags": [
         "정책·법·보안"
       ],
@@ -172,8 +172,8 @@
       "lang": "ko",
       "titleKo": "",
       "summaryKo": "",
-      "summaryEn": "",
-      "titleEn": "",
+      "summaryEn": "Naver Cloud will join planning for a military-dedicated AI data center from the ISP stage and use private data centers to meet the military's AI training needs until the dedicated center opens.",
+      "titleEn": "Naver Cloud to Focus on Korean Military AI Infrastructure Next Year, Joining Defense AI Data Center Planning",
       "tags": [
         "빅테크"
       ],

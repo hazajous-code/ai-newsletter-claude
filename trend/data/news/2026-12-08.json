@@ -1,6 +1,6 @@
 {
   "date": "2026-12-08",
-  "updatedAt": "2026-12-09T10:53+09:00",
+  "updatedAt": "2026-12-08T09:00+09:00",
   "global": [
     {
       "title": "NVIDIA Open Models Invite Researchers to Break Ground Across Fields",
@@ -18,7 +18,7 @@
         "빅테크",
         "마케팅 영향"
       ],
-      "score": 7.5
+      "score": 8.5
     },
     {
       "title": "AI’s cryptography scare exposed a communication problem that isn’t going away",
@@ -35,7 +35,7 @@
       "tags": [
         "정책·법·보안"
       ],
-      "score": 5.0
+      "score": 6.0
     },
     {
       "title": "Join Google and Kaggle’s new AI Evaluation Intensive",
@@ -52,7 +52,7 @@
       "tags": [
         "빅테크"
       ],
-      "score": 5.0
+      "score": 6.0
     },
     {
       "title": "OpenAI’s chief scientist: “We must establish a stopping point”",
@@ -69,7 +69,39 @@
       "tags": [
         "빅테크"
       ],
-      "score": 6.0
+      "score": 7.0
+    },
+    {
+      "title": "Fit for the race: The anatomy of an AI-native organization",
+      "url": "https://www.mckinsey.com/capabilities/people-and-organization/fit-for-the-race-the-anatomy-of-an-ai-native-organization",
+      "source": "McKinsey Insights",
+      "sourceId": "mckinsey",
+      "publishedAt": "2026-12-07T00:00:00+00:00",
+      "summary": "The structure of AI-native companies provides established organizations with valuable insights as they rethink their operating models for an agentic future.",
+      "lang": "en",
+      "titleKo": "McKinsey, AI 네이티브 조직의 구조 분석",
+      "summaryKo": "AI 네이티브 기업의 조직 구조는 에이전트 시대에 맞춰 운영 모델을 재설계하려는 기존 기업에 유용한 시사점을 준다.",
+      "summaryEn": "The structure of AI-native companies offers established organizations insights as they rethink their operating models for an agentic future.",
+      "titleEn": "",
+      "tags": [],
+      "score": 5.0
+    },
+    {
+      "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+      "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+      "source": "OpenAI Blog",
+      "sourceId": "openai-blog",
+      "publishedAt": "2026-12-05T09:00:00+00:00",
+      "summary": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.",
+      "lang": "en",
+      "titleKo": "OpenAI·Anthropic, 최근 암호학 발전에 관한 공동성명 발표",
+      "summaryKo": "OpenAI와 Anthropic이 온라인에서 쓰이는 일부 암호 기술의 취약점을 보고하고, 영향을 받지 않는 NIST 양자내성암호 표준의 조속한 도입을 지지했다.",
+      "summaryEn": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST's post-quantum standards, which are unaffected.",
+      "titleEn": "",
+      "tags": [
+        "빅테크"
+      ],
+      "score": 5.0
     }
   ],
   "korea": [

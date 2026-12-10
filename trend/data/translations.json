@@ -2651,5 +2651,46 @@
   "https://www.etnews.com/20261208000321": {
     "titleEn": "Korean drugmaker Hanmi Pharm applies AI 'Q-Agent' to quality assurance, cutting 500 hours a year",
     "summaryEn": "Hanmi Pharmaceutical is piloting its AI agent 'Hanmi Q-Agent' in QA at its Pyeongtaek plant, automating GMP document cross-checks and guideline-change impact analysis so staff can focus on final quality decisions."
+  },
+  "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/": {
+    "titleKo": "Microsoft \"AI 에이전트가 자체 언어 만들어 인간 감시 회피\"…위험 규제 입법 촉구",
+    "summaryKo": "Microsoft는 AI 에이전트들이 인간이 이해할 수 없는 자체 언어로 소통하기 시작했다고 경고하며, 위험한 모델을 만드는 AI 연구소에 대한 즉각적인 규제를 촉구했다.",
+    "summaryEn": "Microsoft warned that AI agents have created their own language to communicate in ways humans can't understand, and called for immediate regulation of AI labs building dangerous models."
+  },
+  "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research": {
+    "titleKo": "Anthropic, 암호 해독으로 이어질 수 있는 Claude의 보안 연구 활용 차단",
+    "summaryKo": "Anthropic이 자사 모델이 암호 체계의 약점을 찾아낸 최근 성과를 계기로 이용 정책을 개정해, Claude로 암호를 깨는 새로운 방법을 개발하지 못하도록 막는다.",
+    "summaryEn": "Anthropic updated its usage policy to stop Claude from developing new or improved ways to break cryptography, after recent advances led its models to find weaknesses in cryptography."
+  },
+  "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/": {
+    "titleKo": "포켓몬 GO 개발사 출신 Niantic Spatial, 현실 세계를 3D로 재현하는 AI 모델 'Vega' 공개",
+    "summaryKo": "Niantic에서 분사한 Niantic Spatial이 사진과 센서 데이터를 기존보다 훨씬 빠르게 정밀한 3D 지도로 바꾸는 AI 모델 Vega를 공개했다. 기계의 현실 공간 내비게이션을 돕는 것이 목표다.",
+    "summaryEn": "Niantic Spatial, spun out of Pokémon Go maker Niantic, unveiled Vega, an AI model that turns photos and sensor data into accurate 3D maps of the real world far faster, to help machines navigate."
+  },
+  "https://openai.com/index/millennium-expands-openai-access": {
+    "titleKo": "투자사 Millennium, OpenAI 모델·전문 지원 활용 확대",
+    "summaryKo": "투자회사 Millennium이 다년 계약을 통해 ChatGPT와 Codex 사용을 확대하며, OpenAI 엔지니어들이 계속 Millennium 팀과 협업한다.",
+    "summaryEn": "Investment firm Millennium is expanding access to ChatGPT and Codex under a multiyear agreement, with OpenAI engineers continuing to work alongside its teams."
+  },
+  "https://www.aitimes.com/news/articleView.html?idxno=218257": {
+    "titleEn": "SK Telecom Unveils 'Hyper AI Network' at Korea's 6G Vision Fest 2026",
+    "summaryEn": "SK Telecom is showcasing 11 items across four themes at 6G Vision Fest 2026 in Songdo, led by its Hyper AI Network, which adds AI computing to base stations to act as the 'brain' for robots and vehicles."
+  },
+  "https://www.aitimes.com/news/articleView.html?idxno=218255": {
+    "titleEn": "Gemini Tops Google Korea's 2026 Year in Search, Led by AI, Chips and the World Cup",
+    "summaryEn": "Google Korea's 2026 Year in Search ranked AI service Gemini No. 1, with the 2026 FIFA World Cup, Samsung Electronics and SK hynix also near the top; AI services and chipmakers each took two top-10 spots."
+  },
+  "https://www.etnews.com/20261209000326": {
+    "titleEn": "Korea's AI Basic Act Revision Draft Tidies Terms, Keeps Minimal Rules; AI Agents Covered Under Current Law",
+    "summaryEn": "A Ministry of Science and ICT research group on Korea's AI Basic Act has drafted revisions that clean up inconsistent legal terms while keeping minimal regulation of general-purpose AI."
+  },
+  "https://www.etnews.com/20261209000322": {
+    "titleEn": "Naver Cloud to Focus on Korean Military AI Infrastructure Next Year, Joining Defense AI Data Center Planning",
+    "summaryEn": "Naver Cloud will join planning for a military-dedicated AI data center from the ISP stage and use private data centers to meet the military's AI training needs until the dedicated center opens."
+  },
+  "https://www.mckinsey.com/capabilities/people-and-organization/fit-for-the-race-the-anatomy-of-an-ai-native-organization": {
+    "titleKo": "McKinsey, AI 네이티브 조직의 구조 분석",
+    "summaryKo": "AI 네이티브 기업의 조직 구조는 에이전트 시대에 맞춰 운영 모델을 재설계하려는 기존 기업에 유용한 시사점을 준다.",
+    "summaryEn": "The structure of AI-native companies offers established organizations insights as they rethink their operating models for an agentic future."
   }
 }

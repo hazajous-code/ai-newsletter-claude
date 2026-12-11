@@ -1,6 +1,6 @@
 {
   "date": "2026-12-09",
-  "updatedAt": "2026-12-10T10:47+09:00",
+  "updatedAt": "2026-12-09T09:00+09:00",
   "global": [
     {
       "title": "Microsoft: AI agents evade humans, invented their own language, calls for laws to restrict dangers",
@@ -18,7 +18,7 @@
         "빅테크",
         "정책·법·보안"
       ],
-      "score": 6.0
+      "score": 7.0
     },
     {
       "title": "Anthropic blocks Claude from cybersecurity research that could crack encryption",
@@ -36,7 +36,7 @@
         "빅테크",
         "마케팅 영향"
       ],
-      "score": 8.5
+      "score": 9.5
     },
     {
       "title": "The creator of Pokémon Go has built an AI model that mirrors the real world",
@@ -53,7 +53,7 @@
       "tags": [
         "마케팅 영향"
       ],
-      "score": 6.5
+      "score": 7.5
     },
     {
       "title": "Millennium expands access to OpenAI models and expertise",
@@ -70,7 +70,7 @@
       "tags": [
         "빅테크"
       ],
-      "score": 5.0
+      "score": 6.0
     },
     {
       "title": "NVIDIA Open Models Invite Researchers to Break Ground Across Fields",

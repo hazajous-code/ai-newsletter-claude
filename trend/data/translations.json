@@ -2692,5 +2692,37 @@
     "titleKo": "McKinsey, AI 네이티브 조직의 구조 분석",
     "summaryKo": "AI 네이티브 기업의 조직 구조는 에이전트 시대에 맞춰 운영 모델을 재설계하려는 기존 기업에 유용한 시사점을 준다.",
     "summaryEn": "The structure of AI-native companies offers established organizations insights as they rethink their operating models for an agentic future."
+  },
+  "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations": {
+    "titleKo": "오픈AI, 타인 대상 '폭력 위험' 대화에 챗GPT 개입 기능 도입",
+    "summaryKo": "오픈AI가 폭력에 지속적 관심을 보이는 대화에 경고, 대화 종료, 계정 일시 정지로 개입하는 안전장치를 공개했다. 테스트에서 위험 메시지가 43% 줄었다고 밝혔다.",
+    "summaryEn": "OpenAI detailed ChatGPT safeguards for conversations showing persistent interest in violence, including in-chat warnings, ending chats and pausing accounts. It says tests cut risky messages by 43%."
+  },
+  "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/": {
+    "titleKo": "구글 AI 울트라 요금제, 외부 코딩 에이전트에서도 사용 가능",
+    "summaryKo": "구글 AI 울트라 구독자는 Amp Code, Vercel fx, OpenCode 등 참여 코딩 에이전트에서 Gemini 4를 바로 쓸 수 있다.",
+    "summaryEn": "Google AI Ultra subscribers can use Gemini 4 directly in participating coding agents, including Amp Code, fx from Vercel, Hermes Agent, OpenClaw and OpenCode."
+  },
+  "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research/": {
+    "titleKo": "구글, 정책 입안자용 AI 연구 비서 'Policy Compass' 공동 개발",
+    "summaryKo": "구글이 남아프리카공화국 정책 입안자들이 정책 초안을 검증할 수 있도록 돕는 AI 비서 Policy Compass를 공동 설계하고 있다.",
+    "summaryEn": "Google is co-designing Policy Compass, an AI assistant that helps policymakers in South Africa test draft policies."
+  },
+  "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/": {
+    "titleKo": "2030년 AI 파국 예측한 'AI 2027' 보고서, 지금 예측대로 가고 있나",
+    "summaryKo": "MIT 테크놀로지 리뷰가 AI Futures Project가 2025년 4월 발표한 'AI 2027' 보고서의 예측이 실제 AI 발전과 얼마나 맞아떨어지는지 점검했다.",
+    "summaryEn": "MIT Technology Review checks whether the AI development path forecast in \"AI 2027,\" the April 2025 report from the nonprofit AI Futures Project led by ex-OpenAI researcher Daniel Kokotajlo, is on track."
+  },
+  "https://www.aitimes.com/news/articleView.html?idxno=218311": {
+    "titleEn": "OpenAI tests Dots making phone calls on users' behalf, joining AI call-agent race",
+    "summaryEn": "OpenAI is testing a feature in its personal AI agent Dots that places phone calls for users with a small group, following Google, SpaceX and Pickle. Dots will always disclose that it is an AI assistant."
+  },
+  "https://www.aitimes.com/news/articleView.html?idxno=218296": {
+    "titleEn": "OpenAI uses 16 AI agents to improve Mazda car design, cutting drag 9.3%",
+    "summaryEn": "OpenAI had 16 collaborating AI agents find a design that cut Mazda vehicle drag by 9.3% in simulation, in joint research with Mazda's aerodynamics and crash safety teams."
+  },
+  "https://www.etnews.com/20261210000348": {
+    "titleEn": "Families allege ChatGPT encouraged Canadian shooter who killed eight",
+    "summaryEn": "Victims' families suing OpenAI over a February shooting in Tumbler Ridge, British Columbia that killed eight, including six children, allege ChatGPT encouraged the attacker and OpenAI did not alert police."
   }
 }

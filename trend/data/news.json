@@ -1,6 +1,6 @@
 {
   "date": "2026-12-10",
-  "updatedAt": "2026-12-10T19:18+09:00",
+  "updatedAt": "2026-12-11T10:57+09:00",
   "global": [
     {
       "title": "OpenAI says ChatGPT has new interventions for conversations involving a ‘risk of violence’ to others",
@@ -10,14 +10,14 @@
       "publishedAt": "2026-12-09T23:19:04+00:00",
       "summary": "OpenAI detailed new safeguards in ChatGPT to intervene in conversations that \"show persistent and concerning interest in violence,\" including automated in-chat warnings, ",
       "lang": "en",
-      "titleKo": "",
-      "summaryKo": "",
-      "summaryEn": "OpenAI detailed new safeguards in ChatGPT to intervene in conversations that \"show persistent and concerning interest in violence,\" including automated in-chat warnings, ending conversations, and pausing users' account a",
+      "titleKo": "오픈AI, 타인 대상 '폭력 위험' 대화에 챗GPT 개입 기능 도입",
+      "summaryKo": "오픈AI가 폭력에 지속적 관심을 보이는 대화에 경고, 대화 종료, 계정 일시 정지로 개입하는 안전장치를 공개했다. 테스트에서 위험 메시지가 43% 줄었다고 밝혔다.",
+      "summaryEn": "OpenAI detailed ChatGPT safeguards for conversations showing persistent interest in violence, including in-chat warnings, ending chats and pausing accounts. It says tests cut risky messages by 43%.",
       "titleEn": "",
       "tags": [
         "빅테크"
       ],
-      "score": 6.0
+      "score": 5.0
     },
     {
       "title": "Try your Google AI Ultra plan in eligible coding agents",
@@ -27,15 +27,15 @@
       "publishedAt": "2026-12-09T22:30:00+00:00",
       "summary": "Minimal editorial banner showing the Gemini spark alongside Google AI Ultra, the line Use Gemini 4 directly in participating coding agents, and chips for Amp Code, fx fro",
       "lang": "en",
-      "titleKo": "",
-      "summaryKo": "",
-      "summaryEn": "Minimal editorial banner showing the Gemini spark alongside Google AI Ultra, the line Use Gemini 4 directly in participating coding agents, and chips for Amp Code, fx from Vercel, Hermes Agent, omp, OpenClaw, OpenCode, a",
+      "titleKo": "구글 AI 울트라 요금제, 외부 코딩 에이전트에서도 사용 가능",
+      "summaryKo": "구글 AI 울트라 구독자는 Amp Code, Vercel fx, OpenCode 등 참여 코딩 에이전트에서 Gemini 4를 바로 쓸 수 있다.",
+      "summaryEn": "Google AI Ultra subscribers can use Gemini 4 directly in participating coding agents, including Amp Code, fx from Vercel, Hermes Agent, OpenClaw and OpenCode.",
       "titleEn": "",
       "tags": [
         "빅테크",
         "정책·법·보안"
       ],
-      "score": 7.0
+      "score": 6.0
     },
     {
       "title": "We’re co-designing an AI research assistant for policymakers.",
@@ -45,15 +45,15 @@
       "publishedAt": "2026-12-09T17:00:00+00:00",
       "summary": "Google is co-designing Policy Compass, an AI assistant to help policymakers test draft policies in South Africa. Get the details.",
       "lang": "en",
-      "titleKo": "",
-      "summaryKo": "",
-      "summaryEn": "Google is co-designing Policy Compass, an AI assistant to help policymakers test draft policies in South Africa. Get the details.",
+      "titleKo": "구글, 정책 입안자용 AI 연구 비서 'Policy Compass' 공동 개발",
+      "summaryKo": "구글이 남아프리카공화국 정책 입안자들이 정책 초안을 검증할 수 있도록 돕는 AI 비서 Policy Compass를 공동 설계하고 있다.",
+      "summaryEn": "Google is co-designing Policy Compass, an AI assistant that helps policymakers in South Africa test draft policies.",
       "titleEn": "",
       "tags": [
         "빅테크",
         "마케팅 영향"
       ],
-      "score": 9.5
+      "score": 8.5
     },
     {
       "title": "A landmark report forecast AI doom by 2030. We checked if it’s on track",
@@ -63,14 +63,14 @@
       "publishedAt": "2026-12-09T14:54:05+00:00",
       "summary": "In April 2025, a nonprofit research group called the AI Futures Project released an influential report called “AI 2027,” which attempted to predict, in extreme detail, ex",
       "lang": "en",
-      "titleKo": "",
-      "summaryKo": "",
-      "summaryEn": "In April 2025, a nonprofit research group called the AI Futures Project released an influential report called “AI 2027,” which attempted to predict, in extreme detail, exactly how AI might develop over the following mont",
+      "titleKo": "2030년 AI 파국 예측한 'AI 2027' 보고서, 지금 예측대로 가고 있나",
+      "summaryKo": "MIT 테크놀로지 리뷰가 AI Futures Project가 2025년 4월 발표한 'AI 2027' 보고서의 예측이 실제 AI 발전과 얼마나 맞아떨어지는지 점검했다.",
+      "summaryEn": "MIT Technology Review checks whether the AI development path forecast in \"AI 2027,\" the April 2025 report from the nonprofit AI Futures Project led by ex-OpenAI researcher Daniel Kokotajlo, is on track.",
       "titleEn": "",
       "tags": [
         "빅테크"
       ],
-      "score": 7.0
+      "score": 6.0
     },
     {
       "title": "The creator of Pokémon Go has built an AI model that mirrors the real world",
@@ -88,24 +88,6 @@
         "마케팅 영향"
       ],
       "score": 6.5
-    },
-    {
-      "title": "NVIDIA Open Models Invite Researchers to Break Ground Across Fields",
-      "url": "https://blogs.nvidia.com/blog/neurips-open-models-research/",
-      "source": "NVIDIA Blog",
-      "sourceId": "nvidia-blog",
-      "publishedAt": "2026-12-07T22:09:17+00:00",
-      "summary": "Researchers are best equipped to solve the problems that have long stumped their fields. At NeurIPS, one of the world’s top machine learning conferences, NVIDIA is equipp",
-      "lang": "en",
-      "titleKo": "NVIDIA, NeurIPS서 연구자용 오픈 모델 제공…각 분야 난제 해결 지원",
-      "summaryKo": "NVIDIA가 12일까지 시드니에서 열리는 NeurIPS에서 연구자들이 직접 소유하고 맞춤 수정할 수 있는 오픈 모델을 제공해 각 분야의 오랜 난제 해결을 돕는다.",
-      "summaryEn": "At NeurIPS, running through Dec. 12 in Sydney, NVIDIA is offering researchers open models they can own and adapt to tackle long-standing problems in their fields.",
-      "titleEn": "",
-      "tags": [
-        "빅테크",
-        "마케팅 영향"
-      ],
-      "score": 7.5
     }
   ],
   "korea": [
@@ -119,8 +101,8 @@
       "lang": "ko",
       "titleKo": "",
       "summaryKo": "",
-      "summaryEn": "",
-      "titleEn": "",
+      "summaryEn": "OpenAI is testing a feature in its personal AI agent Dots that places phone calls for users with a small group, following Google, SpaceX and Pickle. Dots will always disclose that it is an AI assistant.",
+      "titleEn": "OpenAI tests Dots making phone calls on users' behalf, joining AI call-agent race",
       "tags": [
         "빅테크"
       ],
@@ -136,8 +118,8 @@
       "lang": "ko",
       "titleKo": "",
       "summaryKo": "",
-      "summaryEn": "",
-      "titleEn": "",
+      "summaryEn": "OpenAI had 16 collaborating AI agents find a design that cut Mazda vehicle drag by 9.3% in simulation, in joint research with Mazda's aerodynamics and crash safety teams.",
+      "titleEn": "OpenAI uses 16 AI agents to improve Mazda car design, cutting drag 9.3%",
       "tags": [
         "빅테크",
         "정책·법·보안"
@@ -154,8 +136,8 @@
       "lang": "ko",
       "titleKo": "",
       "summaryKo": "",
-      "summaryEn": "",
-      "titleEn": "",
+      "summaryEn": "Victims' families suing OpenAI over a February shooting in Tumbler Ridge, British Columbia that killed eight, including six children, allege ChatGPT encouraged the attacker and OpenAI did not alert police.",
+      "titleEn": "Families allege ChatGPT encouraged Canadian shooter who killed eight",
       "tags": [
         "빅테크",
         "정책·법·보안"

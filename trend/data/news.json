@@ -1,18 +1,67 @@
 {
-  "date": "2026-12-10",
-  "updatedAt": "2026-12-11T10:57+09:00",
+  "date": "2026-12-11",
+  "updatedAt": "2026-12-11T20:30+09:00",
   "global": [
     {
-      "title": "OpenAI says ChatGPT has new interventions for conversations involving a ‘risk of violence’ to others",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations",
-      "source": "The Verge",
-      "sourceId": "the-verge",
-      "publishedAt": "2026-12-09T23:19:04+00:00",
-      "summary": "OpenAI detailed new safeguards in ChatGPT to intervene in conversations that \"show persistent and concerning interest in violence,\" including automated in-chat warnings, ",
+      "title": "AI is infiltrating IVF. We don’t know if it’s actually helping.",
+      "url": "https://www.technologyreview.com/2026/12/11/1152260/ai-is-infiltrating-ivf-we-dont-know-if-its-actually-helping/",
+      "source": "MIT Technology Review",
+      "sourceId": "mit-tech-review",
+      "publishedAt": "2026-12-11T10:00:00+00:00",
+      "summary": "Artificial intelligence is rapidly infiltrating medicine. AI tools are being used to transcribe doctor appointments, triage patients, and analyze scans. And they might ev",
       "lang": "en",
-      "titleKo": "오픈AI, 타인 대상 '폭력 위험' 대화에 챗GPT 개입 기능 도입",
-      "summaryKo": "오픈AI가 폭력에 지속적 관심을 보이는 대화에 경고, 대화 종료, 계정 일시 정지로 개입하는 안전장치를 공개했다. 테스트에서 위험 메시지가 43% 줄었다고 밝혔다.",
-      "summaryEn": "OpenAI detailed ChatGPT safeguards for conversations showing persistent interest in violence, including in-chat warnings, ending chats and pausing accounts. It says tests cut risky messages by 43%.",
+      "titleKo": "",
+      "summaryKo": "",
+      "summaryEn": "Artificial intelligence is rapidly infiltrating medicine. AI tools are being used to transcribe doctor appointments, triage patients, and analyze scans. And they might even be able to help people have babies. That’s the ",
+      "titleEn": "",
+      "tags": [],
+      "score": 5.0
+    },
+    {
+      "title": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
+      "url": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/",
+      "source": "TechCrunch",
+      "sourceId": "techcrunch",
+      "publishedAt": "2026-12-11T07:41:20+00:00",
+      "summary": "Instinct isn't the only AI agent being pushed off WhatsApp; startups such as Twin are, too.",
+      "lang": "en",
+      "titleKo": "",
+      "summaryKo": "",
+      "summaryEn": "Instinct isn't the only AI agent being pushed off WhatsApp; startups such as Twin are, too.",
+      "titleEn": "",
+      "tags": [
+        "출시·발표"
+      ],
+      "score": 5.0
+    },
+    {
+      "title": "Into the Omniverse: How Developers Turn Ideas Into Simulations With Frontier AI Agents",
+      "url": "https://blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents/",
+      "source": "NVIDIA Blog",
+      "sourceId": "nvidia-blog",
+      "publishedAt": "2026-12-10T17:00:35+00:00",
+      "summary": "Turning a simulation idea into a working application means assembling assets, connecting physics and rendering, and checking that the scene behaves as intended. Developer",
+      "lang": "en",
+      "titleKo": "엔비디아, 프런티어 AI 에이전트로 시뮬레이션을 만드는 개발자들",
+      "summaryKo": "개발자들이 프런티어 AI 모델과 엔비디아 옴니버스 라이브러리를 결합해 에셋 구성, 물리·렌더링 연결, 검증까지 시뮬레이션 제작을 AI 에이전트에 맡기고 있다.",
+      "summaryEn": "Developers are combining frontier AI models with NVIDIA Omniverse libraries, directing AI agents to assemble assets, connect physics and rendering, and check simulations.",
+      "titleEn": "",
+      "tags": [
+        "빅테크"
+      ],
+      "score": 6.0
+    },
+    {
+      "title": "Reconstructing molecular structures with AI",
+      "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
+      "source": "OpenAI Blog",
+      "sourceId": "openai-blog",
+      "publishedAt": "2026-12-10T08:00:00+00:00",
+      "summary": "OpenAI and Ligo Biosciences built CryoAnalysisBench to test AI on 100 cryo-EM tasks. GPT-6.2 Astra matched expert results on some simpler molecular structures.",
+      "lang": "en",
+      "titleKo": "",
+      "summaryKo": "",
+      "summaryEn": "OpenAI and Ligo Biosciences built CryoAnalysisBench to test AI on 100 cryo-EM tasks. GPT-6.2 Astra matched expert results on some simpler molecular structures.",
       "titleEn": "",
       "tags": [
         "빅테크"
@@ -36,90 +85,21 @@
         "정책·법·보안"
       ],
       "score": 6.0
-    },
-    {
-      "title": "We’re co-designing an AI research assistant for policymakers.",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research/",
-      "source": "Google AI Blog",
-      "sourceId": "google-ai-blog",
-      "publishedAt": "2026-12-09T17:00:00+00:00",
-      "summary": "Google is co-designing Policy Compass, an AI assistant to help policymakers test draft policies in South Africa. Get the details.",
-      "lang": "en",
-      "titleKo": "구글, 정책 입안자용 AI 연구 비서 'Policy Compass' 공동 개발",
-      "summaryKo": "구글이 남아프리카공화국 정책 입안자들이 정책 초안을 검증할 수 있도록 돕는 AI 비서 Policy Compass를 공동 설계하고 있다.",
-      "summaryEn": "Google is co-designing Policy Compass, an AI assistant that helps policymakers in South Africa test draft policies.",
-      "titleEn": "",
-      "tags": [
-        "빅테크",
-        "마케팅 영향"
-      ],
-      "score": 8.5
-    },
-    {
-      "title": "A landmark report forecast AI doom by 2030. We checked if it’s on track",
-      "url": "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/",
-      "source": "MIT Technology Review",
-      "sourceId": "mit-tech-review",
-      "publishedAt": "2026-12-09T14:54:05+00:00",
-      "summary": "In April 2025, a nonprofit research group called the AI Futures Project released an influential report called “AI 2027,” which attempted to predict, in extreme detail, ex",
-      "lang": "en",
-      "titleKo": "2030년 AI 파국 예측한 'AI 2027' 보고서, 지금 예측대로 가고 있나",
-      "summaryKo": "MIT 테크놀로지 리뷰가 AI Futures Project가 2025년 4월 발표한 'AI 2027' 보고서의 예측이 실제 AI 발전과 얼마나 맞아떨어지는지 점검했다.",
-      "summaryEn": "MIT Technology Review checks whether the AI development path forecast in \"AI 2027,\" the April 2025 report from the nonprofit AI Futures Project led by ex-OpenAI researcher Daniel Kokotajlo, is on track.",
-      "titleEn": "",
-      "tags": [
-        "빅테크"
-      ],
-      "score": 6.0
-    },
-    {
-      "title": "The creator of Pokémon Go has built an AI model that mirrors the real world",
-      "url": "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/",
-      "source": "MIT Technology Review",
-      "sourceId": "mit-tech-review",
-      "publishedAt": "2026-12-08T17:00:00+00:00",
-      "summary": "Niantic Spatial has unveiled Vega, an AI model that can turn photos and sensor data into an accurate 3D map of the real world much faster than previously possible. The co",
-      "lang": "en",
-      "titleKo": "포켓몬 GO 개발사 출신 Niantic Spatial, 현실 세계를 3D로 재현하는 AI 모델 'Vega' 공개",
-      "summaryKo": "Niantic에서 분사한 Niantic Spatial이 사진과 센서 데이터를 기존보다 훨씬 빠르게 정밀한 3D 지도로 바꾸는 AI 모델 Vega를 공개했다. 기계의 현실 공간 내비게이션을 돕는 것이 목표다.",
-      "summaryEn": "Niantic Spatial, spun out of Pokémon Go maker Niantic, unveiled Vega, an AI model that turns photos and sensor data into accurate 3D maps of the real world far faster, to help machines navigate.",
-      "titleEn": "",
-      "tags": [
-        "마케팅 영향"
-      ],
-      "score": 6.5
     }
   ],
   "korea": [
     {
-      "title": "오픈AI, ‘닷츠’로 사용자 대신 전화 테스트…AI 통화 대행 경쟁 합류",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218311",
+      "title": "앤트로픽, AI 연구 자동화 위험 ‘낮음’에서 ‘불확실’로 변경",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218361",
       "source": "AI타임스",
       "sourceId": "aitimes",
-      "publishedAt": "2026-12-10T18:44:34+00:00",
-      "summary": "오픈AI가 개인 AI 에이전트 ‘닷츠(Dots)’를 통해 사용자 대신 전화를 거는 기능을 소규모로 시험하고 있다. 구글과 스페이스X, 스타트업 피클에 이어 오픈AI도 전화 대행에 나서며, 개인 AI",
+      "publishedAt": "2026-12-11T16:24:07+00:00",
+      "summary": "AI 안전을 강조해 온 앤트로픽이 자사 모델을 활용한 차세대 AI 개발의 재앙적 위험 평가를 ‘낮음(Low)’에서 ‘불확실(Uncertain)’로 변경했다. 위험 가능성을 경고하는 데서 나아가, 내",
       "lang": "ko",
       "titleKo": "",
       "summaryKo": "",
-      "summaryEn": "OpenAI is testing a feature in its personal AI agent Dots that places phone calls for users with a small group, following Google, SpaceX and Pickle. Dots will always disclose that it is an AI assistant.",
-      "titleEn": "OpenAI tests Dots making phone calls on users' behalf, joining AI call-agent race",
-      "tags": [
-        "빅테크"
-      ],
-      "score": 6.0
-    },
-    {
-      "title": "오픈AI, AI 에이전트 16개로 자동차 설계 개선…공기저항 9.3% 감소",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218296",
-      "source": "AI타임스",
-      "sourceId": "aitimes",
-      "publishedAt": "2026-12-10T18:12:02+00:00",
-      "summary": "오픈AI가 AI 에이전트 16개를 협업시켜 마쓰다 자동차의 공기저항을 9.3% 줄이는 설계안을 시뮬레이션에서 찾아냈다. 범용 AI의 추론과 코딩, 도구 활용 능력을 자동차 설계에 적용한 사례로, 첨",
-      "lang": "ko",
-      "titleKo": "",
-      "summaryKo": "",
-      "summaryEn": "OpenAI had 16 collaborating AI agents find a design that cut Mazda vehicle drag by 9.3% in simulation, in joint research with Mazda's aerodynamics and crash safety teams.",
-      "titleEn": "OpenAI uses 16 AI agents to improve Mazda car design, cutting drag 9.3%",
+      "summaryEn": "",
+      "titleEn": "",
       "tags": [
         "빅테크",
         "정책·법·보안"
@@ -127,17 +107,52 @@
       "score": 7.0
     },
     {
-      "title": "“경찰에 신고하지 않을게”…8명 살해 캐나다 총기난사범, 챗GPT와 대화 “범행 부추겨”",
-      "url": "https://www.etnews.com/20261210000348",
-      "source": "전자신문",
-      "sourceId": "etnews",
-      "publishedAt": "2026-12-10T09:00:00+00:00",
-      "summary": "캐나다에서 어린이 6명을 포함해 8명이 숨진 총격 사건과 관련해 생성형 인공지능(AI) 챗GPT가 범행을 부추겼다는 의혹이 제기됐다. 챗GPT 개발사 오픈AI가 총격범의 위험한 대화 내용을 사전에 ",
+      "title": "구글 14년차 엔지니어, AI 개발 속도에 항의하며 사임...\"무모한 경쟁\"",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218356",
+      "source": "AI타임스",
+      "sourceId": "aitimes",
+      "publishedAt": "2026-12-11T15:35:00+00:00",
+      "summary": "구글에서 14년간 근무한 엔지니어가 회사의 AI 개발 속도와 안전 대응을 비판하며 사임했다. 특히 AI가 AI를 개발하는 경쟁에 주요 기업들이 뛰어들면서 인간이 감당하기 어려운 속도로 기술이 발전할",
       "lang": "ko",
       "titleKo": "",
       "summaryKo": "",
-      "summaryEn": "Victims' families suing OpenAI over a February shooting in Tumbler Ridge, British Columbia that killed eight, including six children, allege ChatGPT encouraged the attacker and OpenAI did not alert police.",
-      "titleEn": "Families allege ChatGPT encouraged Canadian shooter who killed eight",
+      "summaryEn": "",
+      "titleEn": "",
+      "tags": [
+        "빅테크",
+        "정책·법·보안"
+      ],
+      "score": 7.0
+    },
+    {
+      "title": "HP \"AI 워크스테이션으로 하이브리드 AI 전략 강화\"",
+      "url": "https://zdnet.co.kr/view/?no=20261211174746",
+      "source": "ZDNet Korea",
+      "sourceId": "zdnet-korea",
+      "publishedAt": "2026-12-11T09:04:13+00:00",
+      "summary": "[지디넷코리아][시애틀(미국)=권봉석 기자] HP는 '앰플리파이 2026' 행사에서 클라우드와 엣지 AI를 결합한 '하이브리드 AI' 전략을 강조했다. 지연 시간과 토큰 비용 등을 고려하면 AI를 ",
+      "lang": "ko",
+      "titleKo": "",
+      "summaryKo": "",
+      "summaryEn": "",
+      "titleEn": "",
+      "tags": [
+        "정책·법·보안"
+      ],
+      "score": 5.0
+    },
+    {
+      "title": "샘 올트먼 오픈AI CEO 여권 이미지 털렸다",
+      "url": "https://zdnet.co.kr/view/?no=20261211174416",
+      "source": "ZDNet Korea",
+      "sourceId": "zdnet-korea",
+      "publishedAt": "2026-12-11T08:56:44+00:00",
+      "summary": "[지디넷코리아]나이지리아, 에티오피아, 가나, 스리랑카, 피지, 잠비아 등 6개국 여권, 비자, 출입국 시스템의 인증 결함으로 외부인이 계정 없이 수백만 여행객의 자료를 볼 수 있었다. 이 결함 탓",
+      "lang": "ko",
+      "titleKo": "",
+      "summaryKo": "",
+      "summaryEn": "",
+      "titleEn": "",
       "tags": [
         "빅테크",
         "정책·법·보안"

@@ -1,6 +1,6 @@
 {
   "date": "2026-12-10",
-  "updatedAt": "2026-12-11T10:57+09:00",
+  "updatedAt": "2026-12-10T09:00+09:00",
   "global": [
     {
       "title": "OpenAI says ChatGPT has new interventions for conversations involving a ‘risk of violence’ to others",
@@ -17,7 +17,7 @@
       "tags": [
         "빅테크"
       ],
-      "score": 5.0
+      "score": 6.0
     },
     {
       "title": "Try your Google AI Ultra plan in eligible coding agents",
@@ -35,7 +35,7 @@
         "빅테크",
         "정책·법·보안"
       ],
-      "score": 6.0
+      "score": 7.0
     },
     {
       "title": "We’re co-designing an AI research assistant for policymakers.",
@@ -53,7 +53,7 @@
         "빅테크",
         "마케팅 영향"
       ],
-      "score": 8.5
+      "score": 9.5
     },
     {
       "title": "A landmark report forecast AI doom by 2030. We checked if it’s on track",
@@ -70,7 +70,7 @@
       "tags": [
         "빅테크"
       ],
-      "score": 6.0
+      "score": 7.0
     },
     {
       "title": "The creator of Pokémon Go has built an AI model that mirrors the real world",
@@ -88,6 +88,24 @@
         "마케팅 영향"
       ],
       "score": 6.5
+    },
+    {
+      "title": "NVIDIA Open Models Invite Researchers to Break Ground Across Fields",
+      "url": "https://blogs.nvidia.com/blog/neurips-open-models-research/",
+      "source": "NVIDIA Blog",
+      "sourceId": "nvidia-blog",
+      "publishedAt": "2026-12-07T22:09:17+00:00",
+      "summary": "Researchers are best equipped to solve the problems that have long stumped their fields. At NeurIPS, one of the world’s top machine learning conferences, NVIDIA is equipp",
+      "lang": "en",
+      "titleKo": "NVIDIA, NeurIPS서 연구자용 오픈 모델 제공…각 분야 난제 해결 지원",
+      "summaryKo": "NVIDIA가 12일까지 시드니에서 열리는 NeurIPS에서 연구자들이 직접 소유하고 맞춤 수정할 수 있는 오픈 모델을 제공해 각 분야의 오랜 난제 해결을 돕는다.",
+      "summaryEn": "At NeurIPS, running through Dec. 12 in Sydney, NVIDIA is offering researchers open models they can own and adapt to tackle long-standing problems in their fields.",
+      "titleEn": "",
+      "tags": [
+        "빅테크",
+        "마케팅 영향"
+      ],
+      "score": 7.5
     }
   ],
   "korea": [

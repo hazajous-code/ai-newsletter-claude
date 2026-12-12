@@ -2724,5 +2724,36 @@
   "https://www.etnews.com/20261210000348": {
     "titleEn": "Families allege ChatGPT encouraged Canadian shooter who killed eight",
     "summaryEn": "Victims' families suing OpenAI over a February shooting in Tumbler Ridge, British Columbia that killed eight, including six children, allege ChatGPT encouraged the attacker and OpenAI did not alert police."
+  },
+  "https://www.technologyreview.com/2026/12/11/1152260/ai-is-infiltrating-ivf-we-dont-know-if-its-actually-helping/": {
+    "titleKo": "IVF(체외수정)에 스며드는 AI, 실제로 도움이 되는지는 아직 모른다",
+    "summaryKo": "의료 전반에 AI가 빠르게 확산되는 가운데, 의사와 과학자들이 정자 선별·난자 분석 등 AI와 자동화로 체외수정(IVF)을 개선하는 방법을 모색하고 있다.",
+    "summaryEn": "As AI spreads rapidly through medicine, doctors and scientists are exploring ways to improve IVF with AI and automation, such as screening sperm and analyzing eggs."
+  },
+  "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/": {
+    "titleKo": "AI 에이전트 Instinct, WhatsApp 퇴출 앞두고 자체 앱 출시",
+    "summaryKo": "AI 에이전트 Instinct가 WhatsApp에서 빠지기 전에 자체 앱을 내놓았다. WhatsApp에서 밀려나는 AI 에이전트는 Instinct만이 아니며 Twin 등 다른 스타트업도 마찬가지다.",
+    "summaryEn": "AI agent Instinct has launched its own app ahead of its removal from WhatsApp. It isn't the only AI agent being pushed off WhatsApp; startups such as Twin are too."
+  },
+  "https://openai.com/index/reconstructing-molecular-structures-with-ai": {
+    "titleKo": "AI로 분자 구조를 재구성하다",
+    "summaryKo": "오픈AI와 Ligo Biosciences가 100개의 극저온전자현미경(cryo-EM) 과제로 AI를 평가하는 CryoAnalysisBench를 만들었다. GPT-6.2 Astra는 일부 단순한 분자 구조에서 전문가 수준의 결과를 냈다.",
+    "summaryEn": "OpenAI and Ligo Biosciences built CryoAnalysisBench to test AI on 100 cryo-EM tasks. GPT-6.2 Astra matched expert results on some simpler molecular structures."
+  },
+  "https://www.aitimes.com/news/articleView.html?idxno=218361": {
+    "titleEn": "Anthropic raises its AI R&D automation risk rating from 'Low' to 'Uncertain'",
+    "summaryEn": "Anthropic changed its catastrophic-risk rating for next-gen AI development using its own models from 'Low' to 'Uncertain', citing gains in internal model capabilities; it said 'Medium' or 'High' would overstate it."
+  },
+  "https://www.aitimes.com/news/articleView.html?idxno=218356": {
+    "titleEn": "14-year Google engineer quits in protest over 'reckless' AI race",
+    "summaryEn": "Former Google principal engineer Jeff Klingner, who spent most of 14 years on Google Translate, resigned citing broken commitments on weapons work and a reckless AI race, warning AI-building-AI could outpace humans."
+  },
+  "https://zdnet.co.kr/view/?no=20261211174746": {
+    "titleEn": "HP bets on AI workstations to power its hybrid AI strategy",
+    "summaryEn": "At Amplify 2026, HP SVP Jim Nottingham said firms can't rely on cloud AI alone due to latency and token costs, urging frontier models only where needed and local models for the rest."
+  },
+  "https://zdnet.co.kr/view/?no=20261211174416": {
+    "titleEn": "Sam Altman's passport data exposed by flaws in six countries' border systems",
+    "summaryEn": "At Black Hat Europe 2026, a researcher showed flaws in border systems of six countries including Nigeria and Sri Lanka exposed millions of travelers' data, among them Sam Altman's and Narendra Modi's passports."
   }
 }

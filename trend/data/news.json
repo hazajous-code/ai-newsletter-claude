@@ -1,6 +1,6 @@
 {
   "date": "2026-12-11",
-  "updatedAt": "2026-12-11T20:30+09:00",
+  "updatedAt": "2026-12-12T10:57+09:00",
   "global": [
     {
       "title": "AI is infiltrating IVF. We don’t know if it’s actually helping.",
@@ -10,9 +10,9 @@
       "publishedAt": "2026-12-11T10:00:00+00:00",
       "summary": "Artificial intelligence is rapidly infiltrating medicine. AI tools are being used to transcribe doctor appointments, triage patients, and analyze scans. And they might ev",
       "lang": "en",
-      "titleKo": "",
-      "summaryKo": "",
-      "summaryEn": "Artificial intelligence is rapidly infiltrating medicine. AI tools are being used to transcribe doctor appointments, triage patients, and analyze scans. And they might even be able to help people have babies. That’s the ",
+      "titleKo": "IVF(체외수정)에 스며드는 AI, 실제로 도움이 되는지는 아직 모른다",
+      "summaryKo": "의료 전반에 AI가 빠르게 확산되는 가운데, 의사와 과학자들이 정자 선별·난자 분석 등 AI와 자동화로 체외수정(IVF)을 개선하는 방법을 모색하고 있다.",
+      "summaryEn": "As AI spreads rapidly through medicine, doctors and scientists are exploring ways to improve IVF with AI and automation, such as screening sperm and analyzing eggs.",
       "titleEn": "",
       "tags": [],
       "score": 5.0
@@ -25,9 +25,9 @@
       "publishedAt": "2026-12-11T07:41:20+00:00",
       "summary": "Instinct isn't the only AI agent being pushed off WhatsApp; startups such as Twin are, too.",
       "lang": "en",
-      "titleKo": "",
-      "summaryKo": "",
-      "summaryEn": "Instinct isn't the only AI agent being pushed off WhatsApp; startups such as Twin are, too.",
+      "titleKo": "AI 에이전트 Instinct, WhatsApp 퇴출 앞두고 자체 앱 출시",
+      "summaryKo": "AI 에이전트 Instinct가 WhatsApp에서 빠지기 전에 자체 앱을 내놓았다. WhatsApp에서 밀려나는 AI 에이전트는 Instinct만이 아니며 Twin 등 다른 스타트업도 마찬가지다.",
+      "summaryEn": "AI agent Instinct has launched its own app ahead of its removal from WhatsApp. It isn't the only AI agent being pushed off WhatsApp; startups such as Twin are too.",
       "titleEn": "",
       "tags": [
         "출시·발표"
@@ -49,7 +49,7 @@
       "tags": [
         "빅테크"
       ],
-      "score": 6.0
+      "score": 5.0
     },
     {
       "title": "Reconstructing molecular structures with AI",
@@ -59,8 +59,8 @@
       "publishedAt": "2026-12-10T08:00:00+00:00",
       "summary": "OpenAI and Ligo Biosciences built CryoAnalysisBench to test AI on 100 cryo-EM tasks. GPT-6.2 Astra matched expert results on some simpler molecular structures.",
       "lang": "en",
-      "titleKo": "",
-      "summaryKo": "",
+      "titleKo": "AI로 분자 구조를 재구성하다",
+      "summaryKo": "오픈AI와 Ligo Biosciences가 100개의 극저온전자현미경(cryo-EM) 과제로 AI를 평가하는 CryoAnalysisBench를 만들었다. GPT-6.2 Astra는 일부 단순한 분자 구조에서 전문가 수준의 결과를 냈다.",
       "summaryEn": "OpenAI and Ligo Biosciences built CryoAnalysisBench to test AI on 100 cryo-EM tasks. GPT-6.2 Astra matched expert results on some simpler molecular structures.",
       "titleEn": "",
       "tags": [
@@ -98,8 +98,8 @@
       "lang": "ko",
       "titleKo": "",
       "summaryKo": "",
-      "summaryEn": "",
-      "titleEn": "",
+      "summaryEn": "Anthropic changed its catastrophic-risk rating for next-gen AI development using its own models from 'Low' to 'Uncertain', citing gains in internal model capabilities; it said 'Medium' or 'High' would overstate it.",
+      "titleEn": "Anthropic raises its AI R&D automation risk rating from 'Low' to 'Uncertain'",
       "tags": [
         "빅테크",
         "정책·법·보안"
@@ -116,8 +116,8 @@
       "lang": "ko",
       "titleKo": "",
       "summaryKo": "",
-      "summaryEn": "",
-      "titleEn": "",
+      "summaryEn": "Former Google principal engineer Jeff Klingner, who spent most of 14 years on Google Translate, resigned citing broken commitments on weapons work and a reckless AI race, warning AI-building-AI could outpace humans.",
+      "titleEn": "14-year Google engineer quits in protest over 'reckless' AI race",
       "tags": [
         "빅테크",
         "정책·법·보안"
@@ -134,8 +134,8 @@
       "lang": "ko",
       "titleKo": "",
       "summaryKo": "",
-      "summaryEn": "",
-      "titleEn": "",
+      "summaryEn": "At Amplify 2026, HP SVP Jim Nottingham said firms can't rely on cloud AI alone due to latency and token costs, urging frontier models only where needed and local models for the rest.",
+      "titleEn": "HP bets on AI workstations to power its hybrid AI strategy",
       "tags": [
         "정책·법·보안"
       ],
@@ -151,8 +151,8 @@
       "lang": "ko",
       "titleKo": "",
       "summaryKo": "",
-      "summaryEn": "",
-      "titleEn": "",
+      "summaryEn": "At Black Hat Europe 2026, a researcher showed flaws in border systems of six countries including Nigeria and Sri Lanka exposed millions of travelers' data, among them Sam Altman's and Narendra Modi's passports.",
+      "titleEn": "Sam Altman's passport data exposed by flaws in six countries' border systems",
       "tags": [
         "빅테크",
         "정책·법·보안"

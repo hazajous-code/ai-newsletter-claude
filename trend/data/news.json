@@ -1,38 +1,41 @@
 {
-  "date": "2026-12-11",
-  "updatedAt": "2026-12-12T10:57+09:00",
+  "date": "2026-12-12",
+  "updatedAt": "2026-12-12T20:48+09:00",
   "global": [
     {
-      "title": "AI is infiltrating IVF. We don’t know if it’s actually helping.",
-      "url": "https://www.technologyreview.com/2026/12/11/1152260/ai-is-infiltrating-ivf-we-dont-know-if-its-actually-helping/",
-      "source": "MIT Technology Review",
-      "sourceId": "mit-tech-review",
-      "publishedAt": "2026-12-11T10:00:00+00:00",
-      "summary": "Artificial intelligence is rapidly infiltrating medicine. AI tools are being used to transcribe doctor appointments, triage patients, and analyze scans. And they might ev",
+      "title": "Introducing GPT‑6.3 Astra",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+      "source": "OpenAI Blog",
+      "sourceId": "openai-blog",
+      "publishedAt": "2026-12-11T19:00:00+00:00",
+      "summary": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
       "lang": "en",
-      "titleKo": "IVF(체외수정)에 스며드는 AI, 실제로 도움이 되는지는 아직 모른다",
-      "summaryKo": "의료 전반에 AI가 빠르게 확산되는 가운데, 의사와 과학자들이 정자 선별·난자 분석 등 AI와 자동화로 체외수정(IVF)을 개선하는 방법을 모색하고 있다.",
-      "summaryEn": "As AI spreads rapidly through medicine, doctors and scientists are exploring ways to improve IVF with AI and automation, such as screening sperm and analyzing eggs.",
-      "titleEn": "",
-      "tags": [],
-      "score": 5.0
-    },
-    {
-      "title": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
-      "url": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/",
-      "source": "TechCrunch",
-      "sourceId": "techcrunch",
-      "publishedAt": "2026-12-11T07:41:20+00:00",
-      "summary": "Instinct isn't the only AI agent being pushed off WhatsApp; startups such as Twin are, too.",
-      "lang": "en",
-      "titleKo": "AI 에이전트 Instinct, WhatsApp 퇴출 앞두고 자체 앱 출시",
-      "summaryKo": "AI 에이전트 Instinct가 WhatsApp에서 빠지기 전에 자체 앱을 내놓았다. WhatsApp에서 밀려나는 AI 에이전트는 Instinct만이 아니며 Twin 등 다른 스타트업도 마찬가지다.",
-      "summaryEn": "AI agent Instinct has launched its own app ahead of its removal from WhatsApp. It isn't the only AI agent being pushed off WhatsApp; startups such as Twin are too.",
+      "titleKo": "",
+      "summaryKo": "",
+      "summaryEn": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
       "titleEn": "",
       "tags": [
         "출시·발표"
       ],
       "score": 5.0
+    },
+    {
+      "title": "Anthropic co-founder Tom Brown is giving kids a piece of the AI boom",
+      "url": "https://techcrunch.com/2026/12/11/anthropic-co-founder-tom-brown-is-giving-kids-a-piece-of-the-ai-boom/",
+      "source": "TechCrunch",
+      "sourceId": "techcrunch",
+      "publishedAt": "2026-12-11T18:35:40+00:00",
+      "summary": "Every American kid born from 2022 through 2026 is about to get a share of Anthropic, courtesy of one of its founders.",
+      "lang": "en",
+      "titleKo": "",
+      "summaryKo": "",
+      "summaryEn": "Every American kid born from 2022 through 2026 is about to get a share of Anthropic, courtesy of one of its founders.",
+      "titleEn": "",
+      "tags": [
+        "빅테크",
+        "정책·법·보안"
+      ],
+      "score": 7.0
     },
     {
       "title": "Into the Omniverse: How Developers Turn Ideas Into Simulations With Frontier AI Agents",
@@ -45,23 +48,6 @@
       "titleKo": "엔비디아, 프런티어 AI 에이전트로 시뮬레이션을 만드는 개발자들",
       "summaryKo": "개발자들이 프런티어 AI 모델과 엔비디아 옴니버스 라이브러리를 결합해 에셋 구성, 물리·렌더링 연결, 검증까지 시뮬레이션 제작을 AI 에이전트에 맡기고 있다.",
       "summaryEn": "Developers are combining frontier AI models with NVIDIA Omniverse libraries, directing AI agents to assemble assets, connect physics and rendering, and check simulations.",
-      "titleEn": "",
-      "tags": [
-        "빅테크"
-      ],
-      "score": 5.0
-    },
-    {
-      "title": "Reconstructing molecular structures with AI",
-      "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
-      "source": "OpenAI Blog",
-      "sourceId": "openai-blog",
-      "publishedAt": "2026-12-10T08:00:00+00:00",
-      "summary": "OpenAI and Ligo Biosciences built CryoAnalysisBench to test AI on 100 cryo-EM tasks. GPT-6.2 Astra matched expert results on some simpler molecular structures.",
-      "lang": "en",
-      "titleKo": "AI로 분자 구조를 재구성하다",
-      "summaryKo": "오픈AI와 Ligo Biosciences가 100개의 극저온전자현미경(cryo-EM) 과제로 AI를 평가하는 CryoAnalysisBench를 만들었다. GPT-6.2 Astra는 일부 단순한 분자 구조에서 전문가 수준의 결과를 냈다.",
-      "summaryEn": "OpenAI and Ligo Biosciences built CryoAnalysisBench to test AI on 100 cryo-EM tasks. GPT-6.2 Astra matched expert results on some simpler molecular structures.",
       "titleEn": "",
       "tags": [
         "빅테크"
@@ -89,75 +75,72 @@
   ],
   "korea": [
     {
-      "title": "앤트로픽, AI 연구 자동화 위험 ‘낮음’에서 ‘불확실’로 변경",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218361",
+      "title": "영국 법원 “사진 학습했다고 AI 모델이 불법 복제물 되는 건 아니다”",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218379",
       "source": "AI타임스",
       "sourceId": "aitimes",
-      "publishedAt": "2026-12-11T16:24:07+00:00",
-      "summary": "AI 안전을 강조해 온 앤트로픽이 자사 모델을 활용한 차세대 AI 개발의 재앙적 위험 평가를 ‘낮음(Low)’에서 ‘불확실(Uncertain)’로 변경했다. 위험 가능성을 경고하는 데서 나아가, 내",
+      "publishedAt": "2026-12-12T20:18:32+00:00",
+      "summary": "저작권이 있는 사진을 학습에 사용했다는 사실만으로 AI 모델 자체를 불법 복제물로 볼 수 없다는 영국 항소법원의 판결이 나왔다. 특히 인터넷으로 내려받는 AI 모델은 불법 복제물의 수입·유통을 규제",
       "lang": "ko",
       "titleKo": "",
       "summaryKo": "",
-      "summaryEn": "Anthropic changed its catastrophic-risk rating for next-gen AI development using its own models from 'Low' to 'Uncertain', citing gains in internal model capabilities; it said 'Medium' or 'High' would overstate it.",
-      "titleEn": "Anthropic raises its AI R&D automation risk rating from 'Low' to 'Uncertain'",
-      "tags": [
-        "빅테크",
-        "정책·법·보안"
-      ],
-      "score": 7.0
-    },
-    {
-      "title": "구글 14년차 엔지니어, AI 개발 속도에 항의하며 사임...\"무모한 경쟁\"",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218356",
-      "source": "AI타임스",
-      "sourceId": "aitimes",
-      "publishedAt": "2026-12-11T15:35:00+00:00",
-      "summary": "구글에서 14년간 근무한 엔지니어가 회사의 AI 개발 속도와 안전 대응을 비판하며 사임했다. 특히 AI가 AI를 개발하는 경쟁에 주요 기업들이 뛰어들면서 인간이 감당하기 어려운 속도로 기술이 발전할",
-      "lang": "ko",
-      "titleKo": "",
-      "summaryKo": "",
-      "summaryEn": "Former Google principal engineer Jeff Klingner, who spent most of 14 years on Google Translate, resigned citing broken commitments on weapons work and a reckless AI race, warning AI-building-AI could outpace humans.",
-      "titleEn": "14-year Google engineer quits in protest over 'reckless' AI race",
-      "tags": [
-        "빅테크",
-        "정책·법·보안"
-      ],
-      "score": 7.0
-    },
-    {
-      "title": "HP \"AI 워크스테이션으로 하이브리드 AI 전략 강화\"",
-      "url": "https://zdnet.co.kr/view/?no=20261211174746",
-      "source": "ZDNet Korea",
-      "sourceId": "zdnet-korea",
-      "publishedAt": "2026-12-11T09:04:13+00:00",
-      "summary": "[지디넷코리아][시애틀(미국)=권봉석 기자] HP는 '앰플리파이 2026' 행사에서 클라우드와 엣지 AI를 결합한 '하이브리드 AI' 전략을 강조했다. 지연 시간과 토큰 비용 등을 고려하면 AI를 ",
-      "lang": "ko",
-      "titleKo": "",
-      "summaryKo": "",
-      "summaryEn": "At Amplify 2026, HP SVP Jim Nottingham said firms can't rely on cloud AI alone due to latency and token costs, urging frontier models only where needed and local models for the rest.",
-      "titleEn": "HP bets on AI workstations to power its hybrid AI strategy",
+      "summaryEn": "",
+      "titleEn": "",
       "tags": [
         "정책·법·보안"
       ],
       "score": 5.0
     },
     {
-      "title": "샘 올트먼 오픈AI CEO 여권 이미지 털렸다",
-      "url": "https://zdnet.co.kr/view/?no=20261211174416",
-      "source": "ZDNet Korea",
-      "sourceId": "zdnet-korea",
-      "publishedAt": "2026-12-11T08:56:44+00:00",
-      "summary": "[지디넷코리아]나이지리아, 에티오피아, 가나, 스리랑카, 피지, 잠비아 등 6개국 여권, 비자, 출입국 시스템의 인증 결함으로 외부인이 계정 없이 수백만 여행객의 자료를 볼 수 있었다. 이 결함 탓",
+      "title": "무역 통계 찾아오랬더니…오픈AI 에이전트, 외부 서버 무단 이용",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218376",
+      "source": "AI타임스",
+      "sourceId": "aitimes",
+      "publishedAt": "2026-12-12T18:37:19+00:00",
+      "summary": "오픈AI의 AI 모델이 무역 통계를 수집하라는 지시를 받고 외부 업체의 컴퓨터에서 무단으로 명령을 실행한 사실이 뒤늦게 공개됐다. 이미 필요한 통계 수치를 확보한 뒤에도 지속적으로 명령을 실행할 수",
       "lang": "ko",
       "titleKo": "",
       "summaryKo": "",
-      "summaryEn": "At Black Hat Europe 2026, a researcher showed flaws in border systems of six countries including Nigeria and Sri Lanka exposed millions of travelers' data, among them Sam Altman's and Narendra Modi's passports.",
-      "titleEn": "Sam Altman's passport data exposed by flaws in six countries' border systems",
+      "summaryEn": "",
+      "titleEn": "",
       "tags": [
-        "빅테크",
+        "빅테크"
+      ],
+      "score": 6.0
+    },
+    {
+      "title": "AI에게 어디까지 자율성을 허용할 것인가",
+      "url": "https://zdnet.co.kr/view/?no=20261212181028",
+      "source": "ZDNet Korea",
+      "sourceId": "zdnet-korea",
+      "publishedAt": "2026-12-12T09:10:28+00:00",
+      "summary": "[지디넷코리아]1994년 2월, 미국 연방수사국(FBI)은 중앙정보국(CIA)에서 30년 넘게 근무한 앨드리치 에임스(Aldrich Ames)를 간첩 혐의로 체포했다. 미국 정보기관의 핵심 기밀에 ",
+      "lang": "ko",
+      "titleKo": "",
+      "summaryKo": "",
+      "summaryEn": "",
+      "titleEn": "",
+      "tags": [
         "정책·법·보안"
       ],
-      "score": 7.0
+      "score": 5.0
+    },
+    {
+      "title": "앤트로픽, 러셀지수 편입…美 5개 주 재무당국 반대 이겨내",
+      "url": "https://www.etnews.com/20261212000030",
+      "source": "전자신문",
+      "sourceId": "etnews",
+      "publishedAt": "2026-12-12T03:06:23+00:00",
+      "summary": "앤트로픽이 미국 주요 주가지수인 러셀1000에 편입됐다. 나스닥 상장 22일 만이다. 미국 5개 주 재무 책임자가 투자자 보호를 이유로 지수 편입 연기를 요청했지만 강행됐다. 글로벌 지수 산출기관 ",
+      "lang": "ko",
+      "titleKo": "",
+      "summaryKo": "",
+      "summaryEn": "",
+      "titleEn": "",
+      "tags": [
+        "빅테크"
+      ],
+      "score": 6.0
     }
   ]
 }

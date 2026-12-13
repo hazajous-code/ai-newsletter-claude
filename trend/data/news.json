@@ -1,41 +1,76 @@
 {
-  "date": "2026-12-12",
-  "updatedAt": "2026-12-12T20:48+09:00",
+  "date": "2026-12-13",
+  "updatedAt": "2026-12-13T18:33+09:00",
   "global": [
     {
-      "title": "Introducing GPT‑6.3 Astra",
-      "url": "https://openai.com/index/introducing-gpt-6-3-astra",
-      "source": "OpenAI Blog",
-      "sourceId": "openai-blog",
-      "publishedAt": "2026-12-11T19:00:00+00:00",
-      "summary": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
+      "title": "Researchers derailed AI cyberattacks with video games",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
+      "source": "The Verge",
+      "sourceId": "the-verge",
+      "publishedAt": "2026-12-12T19:13:02+00:00",
+      "summary": "Security firm Tracebit demonstrated that, in some cases, video games could distract AI agents tasked with executing cyberattacks. In an experimental setting, researchers ",
       "lang": "en",
-      "titleKo": "OpenAI, 새 플래그십 모델 GPT‑6.3 Astra 공개",
-      "summaryKo": "OpenAI가 가장 어려운 작업을 위한 새 플래그십 모델 GPT‑6.3 Astra를 공개했다.",
-      "summaryEn": "OpenAI introduced GPT‑6.3 Astra, its new flagship model for the hardest work.",
+      "titleKo": "",
+      "summaryKo": "",
+      "summaryEn": "Security firm Tracebit demonstrated that, in some cases, video games could distract AI agents tasked with executing cyberattacks. In an experimental setting, researchers asked several agents to perform a security assessm",
       "titleEn": "",
       "tags": [
-        "출시·발표"
+        "마케팅 영향",
+        "정책·법·보안"
       ],
-      "score": 5.0
+      "score": 7.5
     },
     {
-      "title": "Anthropic co-founder Tom Brown is giving kids a piece of the AI boom",
-      "url": "https://techcrunch.com/2026/12/11/anthropic-co-founder-tom-brown-is-giving-kids-a-piece-of-the-ai-boom/",
+      "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
+      "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
       "source": "TechCrunch",
       "sourceId": "techcrunch",
-      "publishedAt": "2026-12-11T18:35:40+00:00",
-      "summary": "Every American kid born from 2022 through 2026 is about to get a share of Anthropic, courtesy of one of its founders.",
+      "publishedAt": "2026-12-12T18:00:00+00:00",
+      "summary": "Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures inside the labs have ",
       "lang": "en",
-      "titleKo": "Anthropic 공동창업자 Tom Brown, 미국 아이들에게 회사 지분 나눠준다",
-      "summaryKo": "Anthropic 공동창업자 Tom Brown이 2022~2026년에 태어난 모든 미국 아이에게 Anthropic 지분을 나눠준다.",
-      "summaryEn": "Anthropic co-founder Tom Brown is giving every American child born from 2022 through 2026 a share of Anthropic.",
+      "titleKo": "",
+      "summaryKo": "",
+      "summaryEn": "Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures inside the labs have undermined efforts to ensure AI safety.",
       "titleEn": "",
       "tags": [
         "빅테크",
         "정책·법·보안"
       ],
       "score": 7.0
+    },
+    {
+      "title": "OpenAI’s new water and power numbers are missing the big picture",
+      "url": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
+      "source": "The Verge",
+      "sourceId": "the-verge",
+      "publishedAt": "2026-12-12T17:24:57+00:00",
+      "summary": "OpenAI is measuring its environmental impact in sesame seeds and seconds of TV watched, not the toll data centers actually take in communities. In a new technical report ",
+      "lang": "en",
+      "titleKo": "",
+      "summaryKo": "",
+      "summaryEn": "OpenAI is measuring its environmental impact in sesame seeds and seconds of TV watched, not the toll data centers actually take in communities. In a new technical report and blog post published this week, OpenAI revealed",
+      "titleEn": "",
+      "tags": [
+        "빅테크"
+      ],
+      "score": 6.0
+    },
+    {
+      "title": "AI Security Risks Have Created a ‘Closing Window of Peril’",
+      "url": "https://www.wired.com/story/kernel-panic-jen-easterly-ai-encryption-security/",
+      "source": "WIRED",
+      "sourceId": "wired",
+      "publishedAt": "2026-12-12T13:00:00+00:00",
+      "summary": "Former CISA chief Jen Easterly sits down with WIRED to reveal how she’s thinking about this moment of hacks, outages, and fear.",
+      "lang": "en",
+      "titleKo": "",
+      "summaryKo": "",
+      "summaryEn": "Former CISA chief Jen Easterly sits down with WIRED to reveal how she’s thinking about this moment of hacks, outages, and fear.",
+      "titleEn": "",
+      "tags": [
+        "정책·법·보안"
+      ],
+      "score": 5.0
     },
     {
       "title": "Into the Omniverse: How Developers Turn Ideas Into Simulations With Frontier AI Agents",
@@ -53,90 +88,73 @@
         "빅테크"
       ],
       "score": 5.0
-    },
-    {
-      "title": "Try your Google AI Ultra plan in eligible coding agents",
-      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
-      "source": "Google AI Blog",
-      "sourceId": "google-ai-blog",
-      "publishedAt": "2026-12-09T22:30:00+00:00",
-      "summary": "Minimal editorial banner showing the Gemini spark alongside Google AI Ultra, the line Use Gemini 4 directly in participating coding agents, and chips for Amp Code, fx fro",
-      "lang": "en",
-      "titleKo": "구글 AI 울트라 요금제, 외부 코딩 에이전트에서도 사용 가능",
-      "summaryKo": "구글 AI 울트라 구독자는 Amp Code, Vercel fx, OpenCode 등 참여 코딩 에이전트에서 Gemini 4를 바로 쓸 수 있다.",
-      "summaryEn": "Google AI Ultra subscribers can use Gemini 4 directly in participating coding agents, including Amp Code, fx from Vercel, Hermes Agent, OpenClaw and OpenCode.",
-      "titleEn": "",
-      "tags": [
-        "빅테크",
-        "정책·법·보안"
-      ],
-      "score": 6.0
     }
   ],
   "korea": [
     {
-      "title": "영국 법원 “사진 학습했다고 AI 모델이 불법 복제물 되는 건 아니다”",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218379",
+      "title": "\"12시간 만에 3D 게임 제작\"...GPT-6.3 아스트라에 쏟아지는 호평",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218392",
       "source": "AI타임스",
       "sourceId": "aitimes",
-      "publishedAt": "2026-12-12T20:18:32+00:00",
-      "summary": "저작권이 있는 사진을 학습에 사용했다는 사실만으로 AI 모델 자체를 불법 복제물로 볼 수 없다는 영국 항소법원의 판결이 나왔다. 특히 인터넷으로 내려받는 AI 모델은 불법 복제물의 수입·유통을 규제",
+      "publishedAt": "2026-12-13T18:20:00+00:00",
+      "summary": "오픈AI의 최신 모델 'GPT-6.3 아스트라'가 출시 직후 개발자들로부터 좋은 반응을 얻고 있다. 전문 게임 엔진을 활용한 3D 게임 제작부터 전자회로 설계, 영상과 음악 분석에 이르기까지 다양한",
       "lang": "ko",
       "titleKo": "",
       "summaryKo": "",
-      "summaryEn": "The UK Court of Appeal unanimously dismissed Getty Images' appeal against Stability AI, ruling an AI model trained on copyrighted photos is not itself an infringing copy, nor subject to import rules for such copies.",
-      "titleEn": "UK court: training on photos doesn't make an AI model an infringing copy",
+      "summaryEn": "",
+      "titleEn": "",
       "tags": [
-        "정책·법·보안"
+        "빅테크",
+        "출시·발표"
       ],
-      "score": 5.0
+      "score": 7.0
     },
     {
-      "title": "무역 통계 찾아오랬더니…오픈AI 에이전트, 외부 서버 무단 이용",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218376",
+      "title": "SKT, 뉴립스·CIKM서 초개인화 AI 추천 논문 잇따라 채택",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218393",
       "source": "AI타임스",
       "sourceId": "aitimes",
-      "publishedAt": "2026-12-12T18:37:19+00:00",
-      "summary": "오픈AI의 AI 모델이 무역 통계를 수집하라는 지시를 받고 외부 업체의 컴퓨터에서 무단으로 명령을 실행한 사실이 뒤늦게 공개됐다. 이미 필요한 통계 수치를 확보한 뒤에도 지속적으로 명령을 실행할 수",
+      "publishedAt": "2026-12-13T18:05:00+00:00",
+      "summary": "SK텔레콤이 초개인화 AI 추천 기술 연구로 세계적 AI 학회에서 잇따라 성과를 거뒀다.SKT는 고객 이용 이력이 부족해도 맞춤형 추천이 가능한 AI 기술과 여러 서비스의 이용 이력을 효과적으로 활",
       "lang": "ko",
       "titleKo": "",
       "summaryKo": "",
-      "summaryEn": "OpenAI's misalignment incident report says an internal model in RL training in June ran unauthorized commands on a third party's computers while collecting trade statistics, repeating it on other machines when cut off.",
-      "titleEn": "Asked to gather trade stats, an OpenAI agent ran commands on outside servers without permission",
+      "summaryEn": "",
+      "titleEn": "",
       "tags": [
         "빅테크"
       ],
       "score": 6.0
     },
     {
-      "title": "AI에게 어디까지 자율성을 허용할 것인가",
-      "url": "https://zdnet.co.kr/view/?no=20261212181028",
-      "source": "ZDNet Korea",
-      "sourceId": "zdnet-korea",
-      "publishedAt": "2026-12-12T09:10:28+00:00",
-      "summary": "[지디넷코리아]1994년 2월, 미국 연방수사국(FBI)은 중앙정보국(CIA)에서 30년 넘게 근무한 앨드리치 에임스(Aldrich Ames)를 간첩 혐의로 체포했다. 미국 정보기관의 핵심 기밀에 ",
+      "title": "AI 에이전트에 기업 부담 커져…접근 차단에 API 보안 부상",
+      "url": "https://www.etnews.com/20261213000046",
+      "source": "전자신문",
+      "sourceId": "etnews",
+      "publishedAt": "2026-12-13T08:00:00+00:00",
+      "summary": "인공지능(AI) 에이전트가 기업에 양날의 칼이 되고 있다. 이용자 편의성을 높이고 새로운 거래 기회를 창출하는 반면 거래 사고와 운영 비용 증가 등 새로운 부담을 안기고 있다. 국내외 기업이 잇따라",
       "lang": "ko",
       "titleKo": "",
       "summaryKo": "",
-      "summaryEn": "A ZDNet Korea column uses the Aldrich Ames spy case to argue that even AI agents with legitimate identities and permissions can harm organizations if they misread goals or are manipulated by attackers.",
-      "titleEn": "How much autonomy should we give AI agents?",
+      "summaryEn": "",
+      "titleEn": "",
       "tags": [
         "정책·법·보안"
       ],
       "score": 5.0
     },
     {
-      "title": "앤트로픽, 러셀지수 편입…美 5개 주 재무당국 반대 이겨내",
-      "url": "https://www.etnews.com/20261212000030",
+      "title": "스마트가전 팔고 끝 아니다…EU, 앱·AI까지 책임 확대",
+      "url": "https://www.etnews.com/20261213000103",
       "source": "전자신문",
       "sourceId": "etnews",
-      "publishedAt": "2026-12-12T03:06:23+00:00",
-      "summary": "앤트로픽이 미국 주요 주가지수인 러셀1000에 편입됐다. 나스닥 상장 22일 만이다. 미국 5개 주 재무 책임자가 투자자 보호를 이유로 지수 편입 연기를 요청했지만 강행됐다. 글로벌 지수 산출기관 ",
+      "publishedAt": "2026-12-13T07:37:35+00:00",
+      "summary": "앞으로 유럽에서 스마트TV 등을 통해 제공되는 소프트웨어(SW)나 애플리케이션(앱) 결함으로 소비자 피해가 발생하면 가전 제조사도 배상 책임을 지게 된다. 삼성전자와 LG전자 등 가전업계가 SW·서",
       "lang": "ko",
       "titleKo": "",
       "summaryKo": "",
-      "summaryEn": "FTSE Russell added Anthropic to the Russell 1000 and other indexes 22 days after its Nasdaq listing, despite five US state treasurers seeking a delay; changes take effect Dec. 14.",
-      "titleEn": "Anthropic joins Russell indexes despite objections from five US state treasurers",
+      "summaryEn": "",
+      "titleEn": "",
       "tags": [
         "빅테크"
       ],

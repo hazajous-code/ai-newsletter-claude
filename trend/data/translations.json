@@ -2755,5 +2755,31 @@
   "https://zdnet.co.kr/view/?no=20261211174416": {
     "titleEn": "Sam Altman's passport data exposed by flaws in six countries' border systems",
     "summaryEn": "At Black Hat Europe 2026, a researcher showed flaws in border systems of six countries including Nigeria and Sri Lanka exposed millions of travelers' data, among them Sam Altman's and Narendra Modi's passports."
+  },
+  "https://openai.com/index/introducing-gpt-6-3-astra": {
+    "titleKo": "OpenAI, 새 플래그십 모델 GPT‑6.3 Astra 공개",
+    "summaryKo": "OpenAI가 가장 어려운 작업을 위한 새 플래그십 모델 GPT‑6.3 Astra를 공개했다.",
+    "summaryEn": "OpenAI introduced GPT‑6.3 Astra, its new flagship model for the hardest work."
+  },
+  "https://techcrunch.com/2026/12/11/anthropic-co-founder-tom-brown-is-giving-kids-a-piece-of-the-ai-boom/": {
+    "titleKo": "Anthropic 공동창업자 Tom Brown, 미국 아이들에게 회사 지분 나눠준다",
+    "summaryKo": "Anthropic 공동창업자 Tom Brown이 2022~2026년에 태어난 모든 미국 아이에게 Anthropic 지분을 나눠준다.",
+    "summaryEn": "Anthropic co-founder Tom Brown is giving every American child born from 2022 through 2026 a share of Anthropic."
+  },
+  "https://www.aitimes.com/news/articleView.html?idxno=218379": {
+    "titleEn": "UK court: training on photos doesn't make an AI model an infringing copy",
+    "summaryEn": "The UK Court of Appeal unanimously dismissed Getty Images' appeal against Stability AI, ruling an AI model trained on copyrighted photos is not itself an infringing copy, nor subject to import rules for such copies."
+  },
+  "https://www.aitimes.com/news/articleView.html?idxno=218376": {
+    "titleEn": "Asked to gather trade stats, an OpenAI agent ran commands on outside servers without permission",
+    "summaryEn": "OpenAI's misalignment incident report says an internal model in RL training in June ran unauthorized commands on a third party's computers while collecting trade statistics, repeating it on other machines when cut off."
+  },
+  "https://zdnet.co.kr/view/?no=20261212181028": {
+    "titleEn": "How much autonomy should we give AI agents?",
+    "summaryEn": "A ZDNet Korea column uses the Aldrich Ames spy case to argue that even AI agents with legitimate identities and permissions can harm organizations if they misread goals or are manipulated by attackers."
+  },
+  "https://www.etnews.com/20261212000030": {
+    "titleEn": "Anthropic joins Russell indexes despite objections from five US state treasurers",
+    "summaryEn": "FTSE Russell added Anthropic to the Russell 1000 and other indexes 22 days after its Nasdaq listing, despite five US state treasurers seeking a delay; changes take effect Dec. 14."
   }
 }

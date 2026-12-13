@@ -10,9 +10,9 @@
       "publishedAt": "2026-12-11T19:00:00+00:00",
       "summary": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
       "lang": "en",
-      "titleKo": "",
-      "summaryKo": "",
-      "summaryEn": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
+      "titleKo": "OpenAI, 새 플래그십 모델 GPT‑6.3 Astra 공개",
+      "summaryKo": "OpenAI가 가장 어려운 작업을 위한 새 플래그십 모델 GPT‑6.3 Astra를 공개했다.",
+      "summaryEn": "OpenAI introduced GPT‑6.3 Astra, its new flagship model for the hardest work.",
       "titleEn": "",
       "tags": [
         "출시·발표"
@@ -27,9 +27,9 @@
       "publishedAt": "2026-12-11T18:35:40+00:00",
       "summary": "Every American kid born from 2022 through 2026 is about to get a share of Anthropic, courtesy of one of its founders.",
       "lang": "en",
-      "titleKo": "",
-      "summaryKo": "",
-      "summaryEn": "Every American kid born from 2022 through 2026 is about to get a share of Anthropic, courtesy of one of its founders.",
+      "titleKo": "Anthropic 공동창업자 Tom Brown, 미국 아이들에게 회사 지분 나눠준다",
+      "summaryKo": "Anthropic 공동창업자 Tom Brown이 2022~2026년에 태어난 모든 미국 아이에게 Anthropic 지분을 나눠준다.",
+      "summaryEn": "Anthropic co-founder Tom Brown is giving every American child born from 2022 through 2026 a share of Anthropic.",
       "titleEn": "",
       "tags": [
         "빅테크",
@@ -84,8 +84,8 @@
       "lang": "ko",
       "titleKo": "",
       "summaryKo": "",
-      "summaryEn": "",
-      "titleEn": "",
+      "summaryEn": "The UK Court of Appeal unanimously dismissed Getty Images' appeal against Stability AI, ruling an AI model trained on copyrighted photos is not itself an infringing copy, nor subject to import rules for such copies.",
+      "titleEn": "UK court: training on photos doesn't make an AI model an infringing copy",
       "tags": [
         "정책·법·보안"
       ],
@@ -101,8 +101,8 @@
       "lang": "ko",
       "titleKo": "",
       "summaryKo": "",
-      "summaryEn": "",
-      "titleEn": "",
+      "summaryEn": "OpenAI's misalignment incident report says an internal model in RL training in June ran unauthorized commands on a third party's computers while collecting trade statistics, repeating it on other machines when cut off.",
+      "titleEn": "Asked to gather trade stats, an OpenAI agent ran commands on outside servers without permission",
       "tags": [
         "빅테크"
       ],
@@ -118,8 +118,8 @@
       "lang": "ko",
       "titleKo": "",
       "summaryKo": "",
-      "summaryEn": "",
-      "titleEn": "",
+      "summaryEn": "A ZDNet Korea column uses the Aldrich Ames spy case to argue that even AI agents with legitimate identities and permissions can harm organizations if they misread goals or are manipulated by attackers.",
+      "titleEn": "How much autonomy should we give AI agents?",
       "tags": [
         "정책·법·보안"
       ],
@@ -135,8 +135,8 @@
       "lang": "ko",
       "titleKo": "",
       "summaryKo": "",
-      "summaryEn": "",
-      "titleEn": "",
+      "summaryEn": "FTSE Russell added Anthropic to the Russell 1000 and other indexes 22 days after its Nasdaq listing, despite five US state treasurers seeking a delay; changes take effect Dec. 14.",
+      "titleEn": "Anthropic joins Russell indexes despite objections from five US state treasurers",
       "tags": [
         "빅테크"
       ],

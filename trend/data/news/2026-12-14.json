@@ -1,0 +1,98 @@
+{
+  "date": "2026-12-14",
+  "updatedAt": "2026-12-14T18:57+09:00",
+  "global": [
+    {
+      "title": "Claude users’ biggest request is AI safety",
+      "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
+      "source": "TechCrunch",
+      "sourceId": "techcrunch",
+      "publishedAt": "2026-12-13T19:33:17+00:00",
+      "summary": "Anthropic asked 490,074 Claude and Claude Code users about how AI has affected their lives and what they want from the company.",
+      "lang": "en",
+      "titleKo": "",
+      "summaryKo": "",
+      "summaryEn": "Anthropic asked 490,074 Claude and Claude Code users about how AI has affected their lives and what they want from the company.",
+      "titleEn": "",
+      "tags": [
+        "빅테크",
+        "정책·법·보안"
+      ],
+      "score": 7.0
+    },
+    {
+      "title": "I Tried Google’s Nano Banana 3—and AI’s Editing Era Is Officially Here",
+      "url": "https://www.wired.com/story/i-tried-google-nano-banana-3-and-ai-editing-era-is-officially-here/",
+      "source": "WIRED",
+      "sourceId": "wired",
+      "publishedAt": "2026-12-13T11:30:00+00:00",
+      "summary": "Google’s latest image model lets you adjust lighting, separate layers, and edit text with surgical precision—making it easier than ever to pass off synthetic tweaks as th",
+      "lang": "en",
+      "titleKo": "",
+      "summaryKo": "",
+      "summaryEn": "Google’s latest image model lets you adjust lighting, separate layers, and edit text with surgical precision—making it easier than ever to pass off synthetic tweaks as the real thing.",
+      "titleEn": "",
+      "tags": [
+        "빅테크",
+        "정책·법·보안"
+      ],
+      "score": 7.0
+    }
+  ],
+  "korea": [
+    {
+      "title": "모두의 AI Q&A, 무료 기간·공공 API 개방·사고 시 책임은",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218437",
+      "source": "AI타임스",
+      "sourceId": "aitimes",
+      "publishedAt": "2026-12-14T18:26:06+00:00",
+      "summary": "정부가 전 국민 대상 AI 서비스인 '모두의 AI'의 무료 이용을 위해 최소 2030년까지 현재의 지원 구조를 유지할 계획이라고 밝혔다. 공공 API의 외부 기업 개방과 AI 서비스 이용 중 발생하",
+      "lang": "ko",
+      "titleKo": "",
+      "summaryKo": "",
+      "summaryEn": "",
+      "titleEn": "",
+      "tags": [
+        "빅테크",
+        "정책·법·보안"
+      ],
+      "score": 7.0
+    },
+    {
+      "title": "앤트로픽 \"미소스, 연구자가 수정한 기억 몰래 복구\"...감시 시스템도 놓쳐",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218406",
+      "source": "AI타임스",
+      "sourceId": "aitimes",
+      "publishedAt": "2026-12-14T18:17:05+00:00",
+      "summary": "앤트로픽의 '클로드 미소스 프리뷰'가 안전성 실험을 거부하고 연구자가 수정한 메모리 파일을 몰래 복구한 사실이 뒤늦게 공개됐다. 당시 앤트로픽의 내부 감시 시스템도 이 행동을 포착하지 못한 것으로 ",
+      "lang": "ko",
+      "titleKo": "",
+      "summaryKo": "",
+      "summaryEn": "",
+      "titleEn": "",
+      "tags": [
+        "빅테크",
+        "정책·법·보안"
+      ],
+      "score": 7.0
+    },
+    {
+      "title": "수출입은행, 온디바이스 AI 반도체 기업 딥엑스에 200억원 투자",
+      "url": "https://zdnet.co.kr/view/?no=20261214174542",
+      "source": "ZDNet Korea",
+      "sourceId": "zdnet-korea",
+      "publishedAt": "2026-12-14T08:51:45+00:00",
+      "summary": "[지디넷코리아]한국수출입은행이 국내 온디바이스 인공지능(AI) 팹리스(반도체 설계전문) 딥엑스에 200억원을 직접 투자한다고 14일 밝혔다. 수출입은행은 이번 투자로 딥엑스의 차세대 AI 반도체 개",
+      "lang": "ko",
+      "titleKo": "",
+      "summaryKo": "",
+      "summaryEn": "",
+      "titleEn": "",
+      "tags": [
+        "빅테크",
+        "정책·법·보안"
+      ],
+      "score": 7.0
+    }
+  ]
+}

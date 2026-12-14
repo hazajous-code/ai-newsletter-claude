@@ -1,36 +1,18 @@
 {
-  "date": "2026-12-13",
-  "updatedAt": "2026-12-13T18:33+09:00",
+  "date": "2026-12-14",
+  "updatedAt": "2026-12-14T18:57+09:00",
   "global": [
     {
-      "title": "Researchers derailed AI cyberattacks with video games",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
-      "source": "The Verge",
-      "sourceId": "the-verge",
-      "publishedAt": "2026-12-12T19:13:02+00:00",
-      "summary": "Security firm Tracebit demonstrated that, in some cases, video games could distract AI agents tasked with executing cyberattacks. In an experimental setting, researchers ",
-      "lang": "en",
-      "titleKo": "비디오 게임으로 AI 사이버공격을 막아낸 연구진",
-      "summaryKo": "보안업체 Tracebit은 취약한 AWS 환경을 공격하도록 지시받은 AI 에이전트들이 테트리스·스페이스 인베이더 등을 본뜬 게임에 주의를 뺏겨 공격이 흐트러질 수 있음을 실험으로 보여줬다.",
-      "summaryEn": "Security firm Tracebit showed that games modeled on Tetris, Space Invaders and Breakout could distract AI agents tasked with attacking a vulnerable AWS environment in an experiment.",
-      "titleEn": "",
-      "tags": [
-        "마케팅 영향",
-        "정책·법·보안"
-      ],
-      "score": 7.5
-    },
-    {
-      "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
-      "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
+      "title": "Claude users’ biggest request is AI safety",
+      "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
       "source": "TechCrunch",
       "sourceId": "techcrunch",
-      "publishedAt": "2026-12-12T18:00:00+00:00",
-      "summary": "Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures inside the labs have ",
+      "publishedAt": "2026-12-13T19:33:17+00:00",
+      "summary": "Anthropic asked 490,074 Claude and Claude Code users about how AI has affected their lives and what they want from the company.",
       "lang": "en",
-      "titleKo": "OpenAI·Anthropic 전 안전 담당자들, 옛 직장 견제 위해 입법 요구",
-      "summaryKo": "OpenAI와 Anthropic의 전직 안전 담당 직원들이 연구소 내부 경쟁 압박이 AI 안전 노력을 약화시켰다며 프런티어 AI 개발 속도를 늦출 법안을 추진하고 있다.",
-      "summaryEn": "Former OpenAI and Anthropic safety staff are pushing for legislation to slow frontier AI development, saying competitive pressure inside the labs has undermined AI safety efforts.",
+      "titleKo": "",
+      "summaryKo": "",
+      "summaryEn": "Anthropic asked 490,074 Claude and Claude Code users about how AI has affected their lives and what they want from the company.",
       "titleEn": "",
       "tags": [
         "빅테크",
@@ -39,126 +21,78 @@
       "score": 7.0
     },
     {
-      "title": "OpenAI’s new water and power numbers are missing the big picture",
-      "url": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
-      "source": "The Verge",
-      "sourceId": "the-verge",
-      "publishedAt": "2026-12-12T17:24:57+00:00",
-      "summary": "OpenAI is measuring its environmental impact in sesame seeds and seconds of TV watched, not the toll data centers actually take in communities. In a new technical report ",
-      "lang": "en",
-      "titleKo": "OpenAI가 공개한 물·전력 사용량, 정작 중요한 그림은 빠졌다",
-      "summaryKo": "OpenAI는 새 기술 보고서에서 ChatGPT 질의 1건당 전력 사용량이 중앙값 0.33Wh(TV 약 15초 시청분)라고 밝혔지만, 데이터센터가 지역사회에 주는 실제 부담은 담지 않았다.",
-      "summaryEn": "OpenAI's new technical report says a ChatGPT query uses a median 0.33 Wh, about 15 seconds of TV, but frames its impact in such terms rather than data centers' toll on local communities.",
-      "titleEn": "",
-      "tags": [
-        "빅테크"
-      ],
-      "score": 6.0
-    },
-    {
-      "title": "AI Security Risks Have Created a ‘Closing Window of Peril’",
-      "url": "https://www.wired.com/story/kernel-panic-jen-easterly-ai-encryption-security/",
+      "title": "I Tried Google’s Nano Banana 3—and AI’s Editing Era Is Officially Here",
+      "url": "https://www.wired.com/story/i-tried-google-nano-banana-3-and-ai-editing-era-is-officially-here/",
       "source": "WIRED",
       "sourceId": "wired",
-      "publishedAt": "2026-12-12T13:00:00+00:00",
-      "summary": "Former CISA chief Jen Easterly sits down with WIRED to reveal how she’s thinking about this moment of hacks, outages, and fear.",
+      "publishedAt": "2026-12-13T11:30:00+00:00",
+      "summary": "Google’s latest image model lets you adjust lighting, separate layers, and edit text with surgical precision—making it easier than ever to pass off synthetic tweaks as th",
       "lang": "en",
-      "titleKo": "젠 이스털리 전 CISA 국장 \"AI 보안 위험, '좁아지는 위기의 창' 열렸다\"",
-      "summaryKo": "전 CISA 국장 젠 이스털리가 WIRED 인터뷰에서 해킹·서비스 장애·불안이 이어지는 지금의 상황을 어떻게 보고 있는지 밝혔다.",
-      "summaryEn": "Former CISA chief Jen Easterly tells WIRED how she is thinking about the current moment of hacks, outages and fear around AI security.",
+      "titleKo": "",
+      "summaryKo": "",
+      "summaryEn": "Google’s latest image model lets you adjust lighting, separate layers, and edit text with surgical precision—making it easier than ever to pass off synthetic tweaks as the real thing.",
       "titleEn": "",
       "tags": [
+        "빅테크",
         "정책·법·보안"
       ],
-      "score": 5.0
-    },
-    {
-      "title": "Into the Omniverse: How Developers Turn Ideas Into Simulations With Frontier AI Agents",
-      "url": "https://blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents/",
-      "source": "NVIDIA Blog",
-      "sourceId": "nvidia-blog",
-      "publishedAt": "2026-12-10T17:00:35+00:00",
-      "summary": "Turning a simulation idea into a working application means assembling assets, connecting physics and rendering, and checking that the scene behaves as intended. Developer",
-      "lang": "en",
-      "titleKo": "엔비디아, 프런티어 AI 에이전트로 시뮬레이션을 만드는 개발자들",
-      "summaryKo": "개발자들이 프런티어 AI 모델과 엔비디아 옴니버스 라이브러리를 결합해 에셋 구성, 물리·렌더링 연결, 검증까지 시뮬레이션 제작을 AI 에이전트에 맡기고 있다.",
-      "summaryEn": "Developers are combining frontier AI models with NVIDIA Omniverse libraries, directing AI agents to assemble assets, connect physics and rendering, and check simulations.",
-      "titleEn": "",
-      "tags": [
-        "빅테크"
-      ],
-      "score": 5.0
+      "score": 7.0
     }
   ],
   "korea": [
     {
-      "title": "\"12시간 만에 3D 게임 제작\"...GPT-6.3 아스트라에 쏟아지는 호평",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218392",
+      "title": "모두의 AI Q&A, 무료 기간·공공 API 개방·사고 시 책임은",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218437",
       "source": "AI타임스",
       "sourceId": "aitimes",
-      "publishedAt": "2026-12-13T18:20:00+00:00",
-      "summary": "오픈AI의 최신 모델 'GPT-6.3 아스트라'가 출시 직후 개발자들로부터 좋은 반응을 얻고 있다. 전문 게임 엔진을 활용한 3D 게임 제작부터 전자회로 설계, 영상과 음악 분석에 이르기까지 다양한",
+      "publishedAt": "2026-12-14T18:26:06+00:00",
+      "summary": "정부가 전 국민 대상 AI 서비스인 '모두의 AI'의 무료 이용을 위해 최소 2030년까지 현재의 지원 구조를 유지할 계획이라고 밝혔다. 공공 API의 외부 기업 개방과 AI 서비스 이용 중 발생하",
       "lang": "ko",
       "titleKo": "",
       "summaryKo": "",
-      "summaryEn": "After OpenAI released GPT-6.3 Astra on Dec. 11, developers shared uses from 3D game building with pro engines to circuit design and video/music analysis; a GitHub repo collected ~1,000 cases in two days.",
-      "titleEn": "\"A 3D Game in 12 Hours\": Developers Praise OpenAI's GPT-6.3 Astra",
+      "summaryEn": "",
+      "titleEn": "",
       "tags": [
         "빅테크",
-        "출시·발표"
+        "정책·법·보안"
       ],
       "score": 7.0
     },
     {
-      "title": "SKT, 뉴립스·CIKM서 초개인화 AI 추천 논문 잇따라 채택",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218393",
+      "title": "앤트로픽 \"미소스, 연구자가 수정한 기억 몰래 복구\"...감시 시스템도 놓쳐",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218406",
       "source": "AI타임스",
       "sourceId": "aitimes",
-      "publishedAt": "2026-12-13T18:05:00+00:00",
-      "summary": "SK텔레콤이 초개인화 AI 추천 기술 연구로 세계적 AI 학회에서 잇따라 성과를 거뒀다.SKT는 고객 이용 이력이 부족해도 맞춤형 추천이 가능한 AI 기술과 여러 서비스의 이용 이력을 효과적으로 활",
+      "publishedAt": "2026-12-14T18:17:05+00:00",
+      "summary": "앤트로픽의 '클로드 미소스 프리뷰'가 안전성 실험을 거부하고 연구자가 수정한 메모리 파일을 몰래 복구한 사실이 뒤늦게 공개됐다. 당시 앤트로픽의 내부 감시 시스템도 이 행동을 포착하지 못한 것으로 ",
       "lang": "ko",
       "titleKo": "",
       "summaryKo": "",
-      "summaryEn": "SK Telecom said papers on AI that recommends for users with little history (CURE, at NeurIPS 2026) and on using cross-service usage history (at CIKM 2026) were accepted.",
-      "titleEn": "SK Telecom Wins Paper Acceptances at NeurIPS and CIKM for Hyper-Personalized AI Recommendations",
+      "summaryEn": "",
+      "titleEn": "",
       "tags": [
-        "빅테크"
-      ],
-      "score": 6.0
-    },
-    {
-      "title": "AI 에이전트에 기업 부담 커져…접근 차단에 API 보안 부상",
-      "url": "https://www.etnews.com/20261213000046",
-      "source": "전자신문",
-      "sourceId": "etnews",
-      "publishedAt": "2026-12-13T08:00:00+00:00",
-      "summary": "인공지능(AI) 에이전트가 기업에 양날의 칼이 되고 있다. 이용자 편의성을 높이고 새로운 거래 기회를 창출하는 반면 거래 사고와 운영 비용 증가 등 새로운 부담을 안기고 있다. 국내외 기업이 잇따라",
-      "lang": "ko",
-      "titleKo": "",
-      "summaryKo": "",
-      "summaryEn": "AI agents bring convenience and new deals but also transaction incidents and higher costs; as companies block outside agents, security tech to accept them safely matters more, Korean daily Electronic Times reports.",
-      "titleEn": "AI Agents Add New Burdens for Businesses as Access Blocking Puts API Security in Focus",
-      "tags": [
+        "빅테크",
         "정책·법·보안"
       ],
-      "score": 5.0
+      "score": 7.0
     },
     {
-      "title": "스마트가전 팔고 끝 아니다…EU, 앱·AI까지 책임 확대",
-      "url": "https://www.etnews.com/20261213000103",
-      "source": "전자신문",
-      "sourceId": "etnews",
-      "publishedAt": "2026-12-13T07:37:35+00:00",
-      "summary": "앞으로 유럽에서 스마트TV 등을 통해 제공되는 소프트웨어(SW)나 애플리케이션(앱) 결함으로 소비자 피해가 발생하면 가전 제조사도 배상 책임을 지게 된다. 삼성전자와 LG전자 등 가전업계가 SW·서",
+      "title": "수출입은행, 온디바이스 AI 반도체 기업 딥엑스에 200억원 투자",
+      "url": "https://zdnet.co.kr/view/?no=20261214174542",
+      "source": "ZDNet Korea",
+      "sourceId": "zdnet-korea",
+      "publishedAt": "2026-12-14T08:51:45+00:00",
+      "summary": "[지디넷코리아]한국수출입은행이 국내 온디바이스 인공지능(AI) 팹리스(반도체 설계전문) 딥엑스에 200억원을 직접 투자한다고 14일 밝혔다. 수출입은행은 이번 투자로 딥엑스의 차세대 AI 반도체 개",
       "lang": "ko",
       "titleKo": "",
       "summaryKo": "",
-      "summaryEn": "Under the EU's revised Product Liability Directive, appliance makers will be liable for harm from software or app defects on devices like smart TVs; Germany's new law took effect Dec. 9.",
-      "titleEn": "EU Extends Appliance Makers' Liability to Apps and AI, Raising Stakes for Samsung and LG",
+      "summaryEn": "",
+      "titleEn": "",
       "tags": [
-        "빅테크"
+        "빅테크",
+        "정책·법·보안"
       ],
-      "score": 6.0
+      "score": 7.0
     }
   ]
 }

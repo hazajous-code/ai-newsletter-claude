@@ -10,9 +10,9 @@
       "publishedAt": "2026-12-12T19:13:02+00:00",
       "summary": "Security firm Tracebit demonstrated that, in some cases, video games could distract AI agents tasked with executing cyberattacks. In an experimental setting, researchers ",
       "lang": "en",
-      "titleKo": "",
-      "summaryKo": "",
-      "summaryEn": "Security firm Tracebit demonstrated that, in some cases, video games could distract AI agents tasked with executing cyberattacks. In an experimental setting, researchers asked several agents to perform a security assessm",
+      "titleKo": "비디오 게임으로 AI 사이버공격을 막아낸 연구진",
+      "summaryKo": "보안업체 Tracebit은 취약한 AWS 환경을 공격하도록 지시받은 AI 에이전트들이 테트리스·스페이스 인베이더 등을 본뜬 게임에 주의를 뺏겨 공격이 흐트러질 수 있음을 실험으로 보여줬다.",
+      "summaryEn": "Security firm Tracebit showed that games modeled on Tetris, Space Invaders and Breakout could distract AI agents tasked with attacking a vulnerable AWS environment in an experiment.",
       "titleEn": "",
       "tags": [
         "마케팅 영향",
@@ -28,9 +28,9 @@
       "publishedAt": "2026-12-12T18:00:00+00:00",
       "summary": "Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures inside the labs have ",
       "lang": "en",
-      "titleKo": "",
-      "summaryKo": "",
-      "summaryEn": "Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures inside the labs have undermined efforts to ensure AI safety.",
+      "titleKo": "OpenAI·Anthropic 전 안전 담당자들, 옛 직장 견제 위해 입법 요구",
+      "summaryKo": "OpenAI와 Anthropic의 전직 안전 담당 직원들이 연구소 내부 경쟁 압박이 AI 안전 노력을 약화시켰다며 프런티어 AI 개발 속도를 늦출 법안을 추진하고 있다.",
+      "summaryEn": "Former OpenAI and Anthropic safety staff are pushing for legislation to slow frontier AI development, saying competitive pressure inside the labs has undermined AI safety efforts.",
       "titleEn": "",
       "tags": [
         "빅테크",
@@ -46,9 +46,9 @@
       "publishedAt": "2026-12-12T17:24:57+00:00",
       "summary": "OpenAI is measuring its environmental impact in sesame seeds and seconds of TV watched, not the toll data centers actually take in communities. In a new technical report ",
       "lang": "en",
-      "titleKo": "",
-      "summaryKo": "",
-      "summaryEn": "OpenAI is measuring its environmental impact in sesame seeds and seconds of TV watched, not the toll data centers actually take in communities. In a new technical report and blog post published this week, OpenAI revealed",
+      "titleKo": "OpenAI가 공개한 물·전력 사용량, 정작 중요한 그림은 빠졌다",
+      "summaryKo": "OpenAI는 새 기술 보고서에서 ChatGPT 질의 1건당 전력 사용량이 중앙값 0.33Wh(TV 약 15초 시청분)라고 밝혔지만, 데이터센터가 지역사회에 주는 실제 부담은 담지 않았다.",
+      "summaryEn": "OpenAI's new technical report says a ChatGPT query uses a median 0.33 Wh, about 15 seconds of TV, but frames its impact in such terms rather than data centers' toll on local communities.",
       "titleEn": "",
       "tags": [
         "빅테크"
@@ -63,9 +63,9 @@
       "publishedAt": "2026-12-12T13:00:00+00:00",
       "summary": "Former CISA chief Jen Easterly sits down with WIRED to reveal how she’s thinking about this moment of hacks, outages, and fear.",
       "lang": "en",
-      "titleKo": "",
-      "summaryKo": "",
-      "summaryEn": "Former CISA chief Jen Easterly sits down with WIRED to reveal how she’s thinking about this moment of hacks, outages, and fear.",
+      "titleKo": "젠 이스털리 전 CISA 국장 \"AI 보안 위험, '좁아지는 위기의 창' 열렸다\"",
+      "summaryKo": "전 CISA 국장 젠 이스털리가 WIRED 인터뷰에서 해킹·서비스 장애·불안이 이어지는 지금의 상황을 어떻게 보고 있는지 밝혔다.",
+      "summaryEn": "Former CISA chief Jen Easterly tells WIRED how she is thinking about the current moment of hacks, outages and fear around AI security.",
       "titleEn": "",
       "tags": [
         "정책·법·보안"
@@ -101,8 +101,8 @@
       "lang": "ko",
       "titleKo": "",
       "summaryKo": "",
-      "summaryEn": "",
-      "titleEn": "",
+      "summaryEn": "After OpenAI released GPT-6.3 Astra on Dec. 11, developers shared uses from 3D game building with pro engines to circuit design and video/music analysis; a GitHub repo collected ~1,000 cases in two days.",
+      "titleEn": "\"A 3D Game in 12 Hours\": Developers Praise OpenAI's GPT-6.3 Astra",
       "tags": [
         "빅테크",
         "출시·발표"
@@ -119,8 +119,8 @@
       "lang": "ko",
       "titleKo": "",
       "summaryKo": "",
-      "summaryEn": "",
-      "titleEn": "",
+      "summaryEn": "SK Telecom said papers on AI that recommends for users with little history (CURE, at NeurIPS 2026) and on using cross-service usage history (at CIKM 2026) were accepted.",
+      "titleEn": "SK Telecom Wins Paper Acceptances at NeurIPS and CIKM for Hyper-Personalized AI Recommendations",
       "tags": [
         "빅테크"
       ],
@@ -136,8 +136,8 @@
       "lang": "ko",
       "titleKo": "",
       "summaryKo": "",
-      "summaryEn": "",
-      "titleEn": "",
+      "summaryEn": "AI agents bring convenience and new deals but also transaction incidents and higher costs; as companies block outside agents, security tech to accept them safely matters more, Korean daily Electronic Times reports.",
+      "titleEn": "AI Agents Add New Burdens for Businesses as Access Blocking Puts API Security in Focus",
       "tags": [
         "정책·법·보안"
       ],
@@ -153,8 +153,8 @@
       "lang": "ko",
       "titleKo": "",
       "summaryKo": "",
-      "summaryEn": "",
-      "titleEn": "",
+      "summaryEn": "Under the EU's revised Product Liability Directive, appliance makers will be liable for harm from software or app defects on devices like smart TVs; Germany's new law took effect Dec. 9.",
+      "titleEn": "EU Extends Appliance Makers' Liability to Apps and AI, Raising Stakes for Samsung and LG",
       "tags": [
         "빅테크"
       ],

@@ -1,6 +1,6 @@
 {
   "date": "2026-12-12",
-  "updatedAt": "2026-12-12T20:48+09:00",
+  "updatedAt": "2026-12-12T09:00+09:00",
   "global": [
     {
       "title": "Introducing GPT‑6.3 Astra",
@@ -36,6 +36,21 @@
         "정책·법·보안"
       ],
       "score": 7.0
+    },
+    {
+      "title": "AI is infiltrating IVF. We don’t know if it’s actually helping.",
+      "url": "https://www.technologyreview.com/2026/12/11/1152260/ai-is-infiltrating-ivf-we-dont-know-if-its-actually-helping/",
+      "source": "MIT Technology Review",
+      "sourceId": "mit-tech-review",
+      "publishedAt": "2026-12-11T10:00:00+00:00",
+      "summary": "Artificial intelligence is rapidly infiltrating medicine. AI tools are being used to transcribe doctor appointments, triage patients, and analyze scans. And they might ev",
+      "lang": "en",
+      "titleKo": "IVF(체외수정)에 스며드는 AI, 실제로 도움이 되는지는 아직 모른다",
+      "summaryKo": "의료 전반에 AI가 빠르게 확산되는 가운데, 의사와 과학자들이 정자 선별·난자 분석 등 AI와 자동화로 체외수정(IVF)을 개선하는 방법을 모색하고 있다.",
+      "summaryEn": "As AI spreads rapidly through medicine, doctors and scientists are exploring ways to improve IVF with AI and automation, such as screening sperm and analyzing eggs.",
+      "titleEn": "",
+      "tags": [],
+      "score": 5.0
     },
     {
       "title": "Into the Omniverse: How Developers Turn Ideas Into Simulations With Frontier AI Agents",

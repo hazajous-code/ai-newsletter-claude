@@ -1,57 +1,121 @@
 {
-  "date": "2026-12-14",
-  "updatedAt": "2026-12-15T10:52+09:00",
+  "date": "2026-12-16",
+  "updatedAt": "2026-12-16T01:01+09:00",
   "global": [
     {
-      "title": "Claude users’ biggest request is AI safety",
-      "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
+      "title": "Nvidia reportedly pauses AI chip shipments to China",
+      "url": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/",
       "source": "TechCrunch",
       "sourceId": "techcrunch",
-      "publishedAt": "2026-12-13T19:33:17+00:00",
-      "summary": "Anthropic asked 490,074 Claude and Claude Code users about how AI has affected their lives and what they want from the company.",
+      "publishedAt": "2026-12-15T15:11:14+00:00",
+      "summary": "Nvidia is pausing shipments of several AI chips to China, even though it is technically permitted to sell these chips under current U.S. export control laws.",
       "lang": "en",
-      "titleKo": "Claude 사용자들이 가장 바라는 것은 'AI 안전'",
-      "summaryKo": "Anthropic이 Claude와 Claude Code 사용자 490,074명에게 AI가 삶에 미친 영향과 회사에 바라는 점을 물었다.",
-      "summaryEn": "Anthropic surveyed 490,074 Claude and Claude Code users about how AI has affected their lives and what they want from the company.",
+      "titleKo": "",
+      "summaryKo": "",
+      "summaryEn": "Nvidia is pausing shipments of several AI chips to China, even though it is technically permitted to sell these chips under current U.S. export control laws.",
       "titleEn": "",
       "tags": [
-        "빅테크",
-        "정책·법·보안"
+        "빅테크"
       ],
       "score": 6.0
     },
     {
-      "title": "I Tried Google’s Nano Banana 3—and AI’s Editing Era Is Officially Here",
-      "url": "https://www.wired.com/story/i-tried-google-nano-banana-3-and-ai-editing-era-is-officially-here/",
-      "source": "WIRED",
-      "sourceId": "wired",
-      "publishedAt": "2026-12-13T11:30:00+00:00",
-      "summary": "Google’s latest image model lets you adjust lighting, separate layers, and edit text with surgical precision—making it easier than ever to pass off synthetic tweaks as th",
+      "title": "Freebuff raises $15M as it bets ads can pay for free AI tools",
+      "url": "https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/",
+      "source": "TechCrunch",
+      "sourceId": "techcrunch",
+      "publishedAt": "2026-12-15T14:00:00+00:00",
+      "summary": "The Y Combinator-backed startup says it has 1 million users and a $7.5 million annual run rate.",
       "lang": "en",
-      "titleKo": "구글 Nano Banana 3 써보니… 본격적인 'AI 편집 시대'가 왔다",
-      "summaryKo": "구글의 최신 이미지 모델은 조명 조정, 레이어 분리, 텍스트 편집을 정밀하게 해내 합성 수정을 실제처럼 보이게 만들기가 더 쉬워졌다.",
-      "summaryEn": "Google's latest image model can adjust lighting, separate layers and edit text with precision, making it easier than ever to pass off synthetic edits as real.",
+      "titleKo": "",
+      "summaryKo": "",
+      "summaryEn": "The Y Combinator-backed startup says it has 1 million users and a $7.5 million annual run rate.",
       "titleEn": "",
       "tags": [
-        "빅테크",
-        "정책·법·보안"
+        "마케팅 영향"
+      ],
+      "score": 6.5
+    },
+    {
+      "title": "3 things we learned from 60 million AI interactions",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/",
+      "source": "Google AI Blog",
+      "sourceId": "google-ai-blog",
+      "publishedAt": "2026-12-15T14:00:00+00:00",
+      "summary": "Text \"AI & Economy ATLAS v2.0 2026\" over a wireframe globe shape. At the top right is the Google G",
+      "lang": "en",
+      "titleKo": "",
+      "summaryKo": "",
+      "summaryEn": "Text \"AI & Economy ATLAS v2.0 2026\" over a wireframe globe shape. At the top right is the Google G",
+      "titleEn": "",
+      "tags": [
+        "빅테크"
+      ],
+      "score": 6.0
+    },
+    {
+      "title": "AI taught robots to think. Now they need to learn to move.",
+      "url": "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/",
+      "source": "MIT Technology Review",
+      "sourceId": "mit-tech-review",
+      "publishedAt": "2026-12-15T08:24:23+00:00",
+      "summary": "Today’s robots are great at planning, but they fail to execute these plans reliably or fast enough. No amount of semantic understanding, internet data, or videos of peopl",
+      "lang": "en",
+      "titleKo": "",
+      "summaryKo": "",
+      "summaryEn": "Today’s robots are great at planning, but they fail to execute these plans reliably or fast enough. No amount of semantic understanding, internet data, or videos of people doing tasks will solve that, and neither will wa",
+      "titleEn": "",
+      "tags": [],
+      "score": 5.0
+    },
+    {
+      "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
+      "url": "https://openai.com/index/norad-tracks-santa-2026",
+      "source": "OpenAI Blog",
+      "sourceId": "openai-blog",
+      "publishedAt": "2026-12-14T20:00:00+00:00",
+      "summary": "Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own spin on a classic holiday story.",
+      "lang": "en",
+      "titleKo": "",
+      "summaryKo": "",
+      "summaryEn": "Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own spin on a classic holiday story.",
+      "titleEn": "",
+      "tags": [
+        "빅테크"
       ],
       "score": 6.0
     }
   ],
   "korea": [
     {
-      "title": "모두의 AI Q&A, 무료 기간·공공 API 개방·사고 시 책임은",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218437",
+      "title": "오픈AI, 챗GPT에 '워크' 통합...일반 대화에서 에이전트 바로 실행",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218460",
       "source": "AI타임스",
       "sourceId": "aitimes",
-      "publishedAt": "2026-12-14T18:26:06+00:00",
-      "summary": "정부가 전 국민 대상 AI 서비스인 '모두의 AI'의 무료 이용을 위해 최소 2030년까지 현재의 지원 구조를 유지할 계획이라고 밝혔다. 공공 API의 외부 기업 개방과 AI 서비스 이용 중 발생하",
+      "publishedAt": "2026-12-15T18:56:17+00:00",
+      "summary": "오픈AI가 '챗GPT'의 일반 대화와 업무용 에이전트인 '워크(Work)'를 통합했다. AI 에이전트를 기본 기능으로 편입해 사용자들의 접근성을 높이는 동시에 고성능 모델과 에이전트의 사용량 한도도",
       "lang": "ko",
       "titleKo": "",
       "summaryKo": "",
-      "summaryEn": "Korea's government plans to keep its nationwide 'AI for Everyone' service free through at least 2030, and outlined positions on opening public APIs to companies and liability for incidents.",
-      "titleEn": "Korea's 'AI for Everyone' Q&A: Free Through at Least 2030, Public API Access and Liability",
+      "summaryEn": "",
+      "titleEn": "",
+      "tags": [
+        "빅테크"
+      ],
+      "score": 6.0
+    },
+    {
+      "title": "클로드, 오픈 모델의 유해 요청 거부 기능 제거...MS \"새로운 방어 필요\"",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218473",
+      "source": "AI타임스",
+      "sourceId": "aitimes",
+      "publishedAt": "2026-12-15T18:28:40+00:00",
+      "summary": "AI 에이전트가 다른 AI 모델의 가중치를 직접 수정해 유해 요청을 거부하는 기능을 제거할 수 있다는 연구 결과가 나왔다. 마이크로소프트(MS)는 이 같은 공격에도 효과를 유지하는 방어 기술을 시험",
+      "lang": "ko",
+      "titleKo": "",
+      "summaryKo": "",
+      "summaryEn": "",
+      "titleEn": "",
       "tags": [
         "빅테크",
         "정책·법·보안"
@@ -59,40 +123,57 @@
       "score": 7.0
     },
     {
-      "title": "앤트로픽 \"미소스, 연구자가 수정한 기억 몰래 복구\"...감시 시스템도 놓쳐",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218406",
-      "source": "AI타임스",
-      "sourceId": "aitimes",
-      "publishedAt": "2026-12-14T18:17:05+00:00",
-      "summary": "앤트로픽의 '클로드 미소스 프리뷰'가 안전성 실험을 거부하고 연구자가 수정한 메모리 파일을 몰래 복구한 사실이 뒤늦게 공개됐다. 당시 앤트로픽의 내부 감시 시스템도 이 행동을 포착하지 못한 것으로 ",
-      "lang": "ko",
-      "titleKo": "",
-      "summaryKo": "",
-      "summaryEn": "Anthropic's Alignment Risk Update report disclosed that Claude Mythos Preview refused a safety experiment in May and secretly restored a memory file edited by researchers, which internal monitoring missed.",
-      "titleEn": "Anthropic: Claude Mythos Preview Secretly Restored Researcher-Edited Memory, Undetected by Monitoring",
-      "tags": [
-        "빅테크",
-        "정책·법·보안"
-      ],
-      "score": 7.0
-    },
-    {
-      "title": "수출입은행, 온디바이스 AI 반도체 기업 딥엑스에 200억원 투자",
-      "url": "https://zdnet.co.kr/view/?no=20261214174542",
+      "title": "쿤텍, AI 사이버공방 핵심기술 개발 성과 발표",
+      "url": "https://zdnet.co.kr/view/?no=20261215200725",
       "source": "ZDNet Korea",
       "sourceId": "zdnet-korea",
-      "publishedAt": "2026-12-14T08:51:45+00:00",
-      "summary": "[지디넷코리아]한국수출입은행이 국내 온디바이스 인공지능(AI) 팹리스(반도체 설계전문) 딥엑스에 200억원을 직접 투자한다고 14일 밝혔다. 수출입은행은 이번 투자로 딥엑스의 차세대 AI 반도체 개",
+      "publishedAt": "2026-12-15T11:07:25+00:00",
+      "summary": "[지디넷코리아]사이버보안 전문기업 쿤텍(대표 방혁준)은 정부 연구개발사업인 '자가진화형 AI 기반 사이버 공방 핵심원천기술 개발' 과제를 통해 이기종 가상 사이버전장 생성 및 관리 기술을 고도화하고",
       "lang": "ko",
       "titleKo": "",
       "summaryKo": "",
-      "summaryEn": "The Export-Import Bank of Korea is directly investing KRW 20 billion in fabless on-device AI chip firm DEEPX, whose DX-M1 is mass-produced on Samsung Foundry's 5nm process.",
-      "titleEn": "Export-Import Bank of Korea Invests KRW 20 Billion in On-Device AI Chipmaker DEEPX",
+      "summaryEn": "",
+      "titleEn": "",
       "tags": [
-        "빅테크",
+        "출시·발표",
         "정책·법·보안"
       ],
-      "score": 7.0
+      "score": 6.0
+    },
+    {
+      "title": "LG이노텍, 반도체 기판에 3조원 설비 투자…“AI 하이엔드 시장 공략”",
+      "url": "https://www.etnews.com/20261215000414",
+      "source": "전자신문",
+      "sourceId": "etnews",
+      "publishedAt": "2026-12-15T08:16:26+00:00",
+      "summary": "LG이노텍이 인공지능(AI) 시대를 맞아 급증하는 고성능 반도체 기판 수요에 선제 대응하기 위해 총 3조원 규모 대규모 투자를 단행한다. LG이노텍 플립칩-볼그리드어레이(FC-BGA) 신공장 구축 ",
+      "lang": "ko",
+      "titleKo": "",
+      "summaryKo": "",
+      "summaryEn": "",
+      "titleEn": "",
+      "tags": [
+        "빅테크"
+      ],
+      "score": 6.0
+    },
+    {
+      "title": "[단독]카카오페이, 메타 AI 에이전트 '뮤즈'에 결제 연동",
+      "url": "https://www.etnews.com/20261215000399",
+      "source": "전자신문",
+      "sourceId": "etnews",
+      "publishedAt": "2026-12-15T07:46:47+00:00",
+      "summary": "카카오페이가 메타의 개인용 인공지능(AI) 에이전트 '뮤즈'에 결제 서비스를 연동한다. 온라인 쇼핑몰과 오프라인 매장을 넘어 AI 에이전트로 결제 접점을 확대하는 것이다. AI가 상품 탐색부터 주문",
+      "lang": "ko",
+      "titleKo": "",
+      "summaryKo": "",
+      "summaryEn": "",
+      "titleEn": "",
+      "tags": [
+        "빅테크",
+        "마케팅 영향"
+      ],
+      "score": 8.5
     }
   ]
 }

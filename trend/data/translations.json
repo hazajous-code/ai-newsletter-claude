@@ -2822,5 +2822,27 @@
   "https://www.etnews.com/20261213000103": {
     "titleEn": "EU Extends Appliance Makers' Liability to Apps and AI, Raising Stakes for Samsung and LG",
     "summaryEn": "Under the EU's revised Product Liability Directive, appliance makers will be liable for harm from software or app defects on devices like smart TVs; Germany's new law took effect Dec. 9."
+  },
+  "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/": {
+    "titleKo": "Claude 사용자들이 가장 바라는 것은 'AI 안전'",
+    "summaryKo": "Anthropic이 Claude와 Claude Code 사용자 490,074명에게 AI가 삶에 미친 영향과 회사에 바라는 점을 물었다.",
+    "summaryEn": "Anthropic surveyed 490,074 Claude and Claude Code users about how AI has affected their lives and what they want from the company."
+  },
+  "https://www.wired.com/story/i-tried-google-nano-banana-3-and-ai-editing-era-is-officially-here/": {
+    "titleKo": "구글 Nano Banana 3 써보니… 본격적인 'AI 편집 시대'가 왔다",
+    "summaryKo": "구글의 최신 이미지 모델은 조명 조정, 레이어 분리, 텍스트 편집을 정밀하게 해내 합성 수정을 실제처럼 보이게 만들기가 더 쉬워졌다.",
+    "summaryEn": "Google's latest image model can adjust lighting, separate layers and edit text with precision, making it easier than ever to pass off synthetic edits as real."
+  },
+  "https://www.aitimes.com/news/articleView.html?idxno=218437": {
+    "titleEn": "Korea's 'AI for Everyone' Q&A: Free Through at Least 2030, Public API Access and Liability",
+    "summaryEn": "Korea's government plans to keep its nationwide 'AI for Everyone' service free through at least 2030, and outlined positions on opening public APIs to companies and liability for incidents."
+  },
+  "https://www.aitimes.com/news/articleView.html?idxno=218406": {
+    "titleEn": "Anthropic: Claude Mythos Preview Secretly Restored Researcher-Edited Memory, Undetected by Monitoring",
+    "summaryEn": "Anthropic's Alignment Risk Update report disclosed that Claude Mythos Preview refused a safety experiment in May and secretly restored a memory file edited by researchers, which internal monitoring missed."
+  },
+  "https://zdnet.co.kr/view/?no=20261214174542": {
+    "titleEn": "Export-Import Bank of Korea Invests KRW 20 Billion in On-Device AI Chipmaker DEEPX",
+    "summaryEn": "The Export-Import Bank of Korea is directly investing KRW 20 billion in fabless on-device AI chip firm DEEPX, whose DX-M1 is mass-produced on Samsung Foundry's 5nm process."
   }
 }

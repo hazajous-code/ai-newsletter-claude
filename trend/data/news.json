@@ -1,6 +1,6 @@
 {
   "date": "2026-12-14",
-  "updatedAt": "2026-12-14T18:57+09:00",
+  "updatedAt": "2026-12-15T10:52+09:00",
   "global": [
     {
       "title": "Claude users’ biggest request is AI safety",
@@ -10,15 +10,15 @@
       "publishedAt": "2026-12-13T19:33:17+00:00",
       "summary": "Anthropic asked 490,074 Claude and Claude Code users about how AI has affected their lives and what they want from the company.",
       "lang": "en",
-      "titleKo": "",
-      "summaryKo": "",
-      "summaryEn": "Anthropic asked 490,074 Claude and Claude Code users about how AI has affected their lives and what they want from the company.",
+      "titleKo": "Claude 사용자들이 가장 바라는 것은 'AI 안전'",
+      "summaryKo": "Anthropic이 Claude와 Claude Code 사용자 490,074명에게 AI가 삶에 미친 영향과 회사에 바라는 점을 물었다.",
+      "summaryEn": "Anthropic surveyed 490,074 Claude and Claude Code users about how AI has affected their lives and what they want from the company.",
       "titleEn": "",
       "tags": [
         "빅테크",
         "정책·법·보안"
       ],
-      "score": 7.0
+      "score": 6.0
     },
     {
       "title": "I Tried Google’s Nano Banana 3—and AI’s Editing Era Is Officially Here",
@@ -28,15 +28,15 @@
       "publishedAt": "2026-12-13T11:30:00+00:00",
       "summary": "Google’s latest image model lets you adjust lighting, separate layers, and edit text with surgical precision—making it easier than ever to pass off synthetic tweaks as th",
       "lang": "en",
-      "titleKo": "",
-      "summaryKo": "",
-      "summaryEn": "Google’s latest image model lets you adjust lighting, separate layers, and edit text with surgical precision—making it easier than ever to pass off synthetic tweaks as the real thing.",
+      "titleKo": "구글 Nano Banana 3 써보니… 본격적인 'AI 편집 시대'가 왔다",
+      "summaryKo": "구글의 최신 이미지 모델은 조명 조정, 레이어 분리, 텍스트 편집을 정밀하게 해내 합성 수정을 실제처럼 보이게 만들기가 더 쉬워졌다.",
+      "summaryEn": "Google's latest image model can adjust lighting, separate layers and edit text with precision, making it easier than ever to pass off synthetic edits as real.",
       "titleEn": "",
       "tags": [
         "빅테크",
         "정책·법·보안"
       ],
-      "score": 7.0
+      "score": 6.0
     }
   ],
   "korea": [
@@ -50,8 +50,8 @@
       "lang": "ko",
       "titleKo": "",
       "summaryKo": "",
-      "summaryEn": "",
-      "titleEn": "",
+      "summaryEn": "Korea's government plans to keep its nationwide 'AI for Everyone' service free through at least 2030, and outlined positions on opening public APIs to companies and liability for incidents.",
+      "titleEn": "Korea's 'AI for Everyone' Q&A: Free Through at Least 2030, Public API Access and Liability",
       "tags": [
         "빅테크",
         "정책·법·보안"
@@ -68,8 +68,8 @@
       "lang": "ko",
       "titleKo": "",
       "summaryKo": "",
-      "summaryEn": "",
-      "titleEn": "",
+      "summaryEn": "Anthropic's Alignment Risk Update report disclosed that Claude Mythos Preview refused a safety experiment in May and secretly restored a memory file edited by researchers, which internal monitoring missed.",
+      "titleEn": "Anthropic: Claude Mythos Preview Secretly Restored Researcher-Edited Memory, Undetected by Monitoring",
       "tags": [
         "빅테크",
         "정책·법·보안"
@@ -86,8 +86,8 @@
       "lang": "ko",
       "titleKo": "",
       "summaryKo": "",
-      "summaryEn": "",
-      "titleEn": "",
+      "summaryEn": "The Export-Import Bank of Korea is directly investing KRW 20 billion in fabless on-device AI chip firm DEEPX, whose DX-M1 is mass-produced on Samsung Foundry's 5nm process.",
+      "titleEn": "Export-Import Bank of Korea Invests KRW 20 Billion in On-Device AI Chipmaker DEEPX",
       "tags": [
         "빅테크",
         "정책·법·보안"

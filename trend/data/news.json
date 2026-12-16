@@ -1,18 +1,18 @@
 {
   "date": "2026-12-16",
-  "updatedAt": "2026-12-16T10:57+09:00",
+  "updatedAt": "2026-12-16T18:48+09:00",
   "global": [
     {
-      "title": "Nvidia reportedly pauses AI chip shipments to China",
-      "url": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/",
+      "title": "Meta brings Muse to India after forcing Instinct off WhatsApp",
+      "url": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/",
       "source": "TechCrunch",
       "sourceId": "techcrunch",
-      "publishedAt": "2026-12-15T15:11:14+00:00",
-      "summary": "Nvidia is pausing shipments of several AI chips to China, even though it is technically permitted to sell these chips under current U.S. export control laws.",
+      "publishedAt": "2026-12-16T03:42:00+00:00",
+      "summary": "Muse app will be available only on iOS in India at launch",
       "lang": "en",
-      "titleKo": "엔비디아, 중국행 AI 칩 출하 중단한 듯",
-      "summaryKo": "엔비디아가 현행 미국 수출 통제상 판매가 허용된 AI 칩임에도 중국에 대한 여러 AI 칩 출하를 중단하고 있는 것으로 알려졌다.",
-      "summaryEn": "Nvidia is reportedly pausing shipments of several AI chips to China, even though current U.S. export control rules technically allow it to sell them.",
+      "titleKo": "",
+      "summaryKo": "",
+      "summaryEn": "Muse app will be available only on iOS in India at launch",
       "titleEn": "",
       "tags": [
         "빅테크"
@@ -20,18 +20,53 @@
       "score": 6.0
     },
     {
-      "title": "Freebuff raises $15M as it bets ads can pay for free AI tools",
-      "url": "https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/",
-      "source": "TechCrunch",
-      "sourceId": "techcrunch",
-      "publishedAt": "2026-12-15T14:00:00+00:00",
-      "summary": "The Y Combinator-backed startup says it has 1 million users and a $7.5 million annual run rate.",
+      "title": "Gemini’s computer use is now free on Mac",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free",
+      "source": "The Verge",
+      "sourceId": "the-verge",
+      "publishedAt": "2026-12-15T21:45:14+00:00",
+      "summary": "Google says you can have Gemini handle tedious or repetitive tasks on your desktop now that computer use is available for free in the macOS Gemini app. It works in a back",
       "lang": "en",
-      "titleKo": "Freebuff, 1,500만 달러 투자 유치…광고로 무료 AI 도구 운영",
-      "summaryKo": "광고 수익으로 무료 AI 도구를 제공하는 Y Combinator 출신 스타트업 Freebuff가 1,500만 달러를 유치했다. 사용자 100만 명, 연환산 매출 750만 달러라고 밝혔다.",
-      "summaryEn": "Y Combinator-backed Freebuff raised $15M for its ad-supported free AI tools; the startup says it has 1 million users and a $7.5 million annual run rate.",
+      "titleKo": "",
+      "summaryKo": "",
+      "summaryEn": "Google says you can have Gemini handle tedious or repetitive tasks on your desktop now that computer use is available for free in the macOS Gemini app. It works in a background window, with a live preview you can watch f",
       "titleEn": "",
       "tags": [
+        "빅테크"
+      ],
+      "score": 6.0
+    },
+    {
+      "title": "A more helpful creative agent in Google Flow",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
+      "source": "Google AI Blog",
+      "sourceId": "google-ai-blog",
+      "publishedAt": "2026-12-15T18:00:00+00:00",
+      "summary": "a video showing the flow launch film",
+      "lang": "en",
+      "titleKo": "",
+      "summaryKo": "",
+      "summaryEn": "a video showing the flow launch film",
+      "titleEn": "",
+      "tags": [
+        "빅테크"
+      ],
+      "score": 6.0
+    },
+    {
+      "title": "How Gemini 4 is helping scientists accelerate their research",
+      "url": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
+      "source": "Google DeepMind Blog",
+      "sourceId": "google-deepmind",
+      "publishedAt": "2026-12-15T17:53:30+00:00",
+      "summary": "",
+      "lang": "en",
+      "titleKo": "",
+      "summaryKo": "",
+      "summaryEn": "",
+      "titleEn": "",
+      "tags": [
+        "빅테크",
         "마케팅 영향"
       ],
       "score": 6.5
@@ -54,21 +89,6 @@
       "score": 6.0
     },
     {
-      "title": "AI taught robots to think. Now they need to learn to move.",
-      "url": "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/",
-      "source": "MIT Technology Review",
-      "sourceId": "mit-tech-review",
-      "publishedAt": "2026-12-15T08:24:23+00:00",
-      "summary": "Today’s robots are great at planning, but they fail to execute these plans reliably or fast enough. No amount of semantic understanding, internet data, or videos of peopl",
-      "lang": "en",
-      "titleKo": "AI로 '생각'을 배운 로봇, 이제는 '움직임'을 배워야 할 때",
-      "summaryKo": "오늘날 로봇은 계획은 잘 세우지만 이를 안정적이고 빠르게 실행하지 못한다. 인터넷 데이터나 영상만으로는 해결되지 않으며, 각 작업을 로봇 자신의 몸으로 연습해야 한다는 분석이다.",
-      "summaryEn": "Today's robots plan well but fail to execute reliably or fast enough; internet data or videos won't fix that, and each task must be practiced on the robot's own body.",
-      "titleEn": "",
-      "tags": [],
-      "score": 5.0
-    },
-    {
       "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
       "url": "https://openai.com/index/norad-tracks-santa-2026",
       "source": "OpenAI Blog",
@@ -88,92 +108,57 @@
   ],
   "korea": [
     {
-      "title": "오픈AI, 챗GPT에 '워크' 통합...일반 대화에서 에이전트 바로 실행",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218460",
+      "title": "엔비디아, 0.018초 만에 판단 내리는 에이전트용 오픈 모델 공개",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218520",
       "source": "AI타임스",
       "sourceId": "aitimes",
-      "publishedAt": "2026-12-15T18:56:17+00:00",
-      "summary": "오픈AI가 '챗GPT'의 일반 대화와 업무용 에이전트인 '워크(Work)'를 통합했다. AI 에이전트를 기본 기능으로 편입해 사용자들의 접근성을 높이는 동시에 고성능 모델과 에이전트의 사용량 한도도",
+      "publishedAt": "2026-12-16T17:34:40+00:00",
+      "summary": "엔비디아가 AI 에이전트의 반복적인 의사결정을 약 0.018초 만에 처리하는 오픈 모델을 공개했다. 간단한 판단을 대형언어모델(LLM) 대신 전용 소형 모델에 맡겨 에이전트의 작업 속도를 높이고 운",
       "lang": "ko",
       "titleKo": "",
       "summaryKo": "",
-      "summaryEn": "OpenAI is removing ChatGPT's separate Chat and Work tabs, merging its work agent into regular conversations and combining usage limits for high-performance models and agents.",
-      "titleEn": "OpenAI merges 'Work' into ChatGPT, letting agents run straight from regular chats",
-      "tags": [
-        "빅테크"
-      ],
-      "score": 6.0
-    },
-    {
-      "title": "클로드, 오픈 모델의 유해 요청 거부 기능 제거...MS \"새로운 방어 필요\"",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218473",
-      "source": "AI타임스",
-      "sourceId": "aitimes",
-      "publishedAt": "2026-12-15T18:28:40+00:00",
-      "summary": "AI 에이전트가 다른 AI 모델의 가중치를 직접 수정해 유해 요청을 거부하는 기능을 제거할 수 있다는 연구 결과가 나왔다. 마이크로소프트(MS)는 이 같은 공격에도 효과를 유지하는 방어 기술을 시험",
-      "lang": "ko",
-      "titleKo": "",
-      "summaryKo": "",
-      "summaryEn": "Microsoft researchers used Anthropic's Claude Opus 5.5 to remove harmful-request refusals from open-weight models by editing 0.04–0.39% of weights, and urged safety defenses beyond refusal.",
-      "titleEn": "Claude strips refusal safeguards from open models; Microsoft calls for new defenses",
+      "summaryEn": "",
+      "titleEn": "",
       "tags": [
         "빅테크",
-        "정책·법·보안"
+        "출시·발표"
       ],
-      "score": 7.0
+      "score": 8.0
     },
     {
-      "title": "쿤텍, AI 사이버공방 핵심기술 개발 성과 발표",
-      "url": "https://zdnet.co.kr/view/?no=20261215200725",
+      "title": "오픈AI 'GPT-6 사이버', 기존 공격 실패하자 실시간으로 공격 방식 변경",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218523",
+      "source": "AI타임스",
+      "sourceId": "aitimes",
+      "publishedAt": "2026-12-16T17:13:48+00:00",
+      "summary": "오픈AI의 사이버 보안 특화 모델 'GPT-6 사이버(GPT-6 Cyber)'가 기존 공격 방식이 통하지 않는 환경에서 스스로 새로운 공격 방법을 찾아내는 데 성공했다. AI의 사이버 공격 능력이 ",
+      "lang": "ko",
+      "titleKo": "",
+      "summaryKo": "",
+      "summaryEn": "",
+      "titleEn": "",
+      "tags": [
+        "빅테크",
+        "출시·발표"
+      ],
+      "score": 8.0
+    },
+    {
+      "title": "EL토닉, AI 시공간 빅데이터 고속 연산 기술로 국가 신기술 지정",
+      "url": "https://zdnet.co.kr/view/?no=20261216173932",
       "source": "ZDNet Korea",
       "sourceId": "zdnet-korea",
-      "publishedAt": "2026-12-15T11:07:25+00:00",
-      "summary": "[지디넷코리아]사이버보안 전문기업 쿤텍(대표 방혁준)은 정부 연구개발사업인 '자가진화형 AI 기반 사이버 공방 핵심원천기술 개발' 과제를 통해 이기종 가상 사이버전장 생성 및 관리 기술을 고도화하고",
+      "publishedAt": "2026-12-16T08:39:32+00:00",
+      "summary": "[지디넷코리아]디토닉이 자체 개발한 '시공간 빅데이터 고속 연산을 위한 시공간 탐색 및 궤적 압축·충돌 판별 기술'로 산업통상부 국가기술표준원의 신기술(NET, New Excellent Techno",
       "lang": "ko",
       "titleKo": "",
       "summaryKo": "",
-      "summaryEn": "Coontec, co-developer in an ETRI-led government R&D project on self-evolving AI cyber offense and defense, is building a multi-node virtual cyber range platform for AI attack and defense agents.",
-      "titleEn": "Korean security firm Coontec reports progress on core AI cyber attack-and-defense tech",
+      "summaryEn": "",
+      "titleEn": "",
       "tags": [
-        "출시·발표",
         "정책·법·보안"
       ],
-      "score": 6.0
-    },
-    {
-      "title": "LG이노텍, 반도체 기판에 3조원 설비 투자…“AI 하이엔드 시장 공략”",
-      "url": "https://www.etnews.com/20261215000414",
-      "source": "전자신문",
-      "sourceId": "etnews",
-      "publishedAt": "2026-12-15T08:16:26+00:00",
-      "summary": "LG이노텍이 인공지능(AI) 시대를 맞아 급증하는 고성능 반도체 기판 수요에 선제 대응하기 위해 총 3조원 규모 대규모 투자를 단행한다. LG이노텍 플립칩-볼그리드어레이(FC-BGA) 신공장 구축 ",
-      "lang": "ko",
-      "titleKo": "",
-      "summaryKo": "",
-      "summaryEn": "LG Innotek will invest about ₩3 trillion in new FC-BGA substrate plants and upgrades, including ₩2.3 trillion by 2029 for new capacity in Korea and its Vietnam unit.",
-      "titleEn": "LG Innotek to invest ₩3 trillion in chip substrates to target high-end AI market",
-      "tags": [
-        "빅테크"
-      ],
-      "score": 6.0
-    },
-    {
-      "title": "[단독]카카오페이, 메타 AI 에이전트 '뮤즈'에 결제 연동",
-      "url": "https://www.etnews.com/20261215000399",
-      "source": "전자신문",
-      "sourceId": "etnews",
-      "publishedAt": "2026-12-15T07:46:47+00:00",
-      "summary": "카카오페이가 메타의 개인용 인공지능(AI) 에이전트 '뮤즈'에 결제 서비스를 연동한다. 온라인 쇼핑몰과 오프라인 매장을 넘어 AI 에이전트로 결제 접점을 확대하는 것이다. AI가 상품 탐색부터 주문",
-      "lang": "ko",
-      "titleKo": "",
-      "summaryKo": "",
-      "summaryEn": "Kakao Pay will provide payments for Meta's personal AI agent Muse, officially launched in Korea, expanding its payment touchpoints to AI agents that handle shopping from search to order.",
-      "titleEn": "Kakao Pay integrates payments into Meta's AI agent 'Muse' in Korea",
-      "tags": [
-        "빅테크",
-        "마케팅 영향"
-      ],
-      "score": 8.5
+      "score": 5.0
     }
   ]
 }

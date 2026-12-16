@@ -2844,5 +2844,50 @@
   "https://zdnet.co.kr/view/?no=20261214174542": {
     "titleEn": "Export-Import Bank of Korea Invests KRW 20 Billion in On-Device AI Chipmaker DEEPX",
     "summaryEn": "The Export-Import Bank of Korea is directly investing KRW 20 billion in fabless on-device AI chip firm DEEPX, whose DX-M1 is mass-produced on Samsung Foundry's 5nm process."
+  },
+  "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/": {
+    "titleKo": "엔비디아, 중국행 AI 칩 출하 중단한 듯",
+    "summaryKo": "엔비디아가 현행 미국 수출 통제상 판매가 허용된 AI 칩임에도 중국에 대한 여러 AI 칩 출하를 중단하고 있는 것으로 알려졌다.",
+    "summaryEn": "Nvidia is reportedly pausing shipments of several AI chips to China, even though current U.S. export control rules technically allow it to sell them."
+  },
+  "https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/": {
+    "titleKo": "Freebuff, 1,500만 달러 투자 유치…광고로 무료 AI 도구 운영",
+    "summaryKo": "광고 수익으로 무료 AI 도구를 제공하는 Y Combinator 출신 스타트업 Freebuff가 1,500만 달러를 유치했다. 사용자 100만 명, 연환산 매출 750만 달러라고 밝혔다.",
+    "summaryEn": "Y Combinator-backed Freebuff raised $15M for its ad-supported free AI tools; the startup says it has 1 million users and a $7.5 million annual run rate."
+  },
+  "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/": {
+    "titleKo": "AI 상호작용 6,000만 건에서 얻은 3가지 인사이트",
+    "summaryKo": "",
+    "summaryEn": ""
+  },
+  "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/": {
+    "titleKo": "AI로 '생각'을 배운 로봇, 이제는 '움직임'을 배워야 할 때",
+    "summaryKo": "오늘날 로봇은 계획은 잘 세우지만 이를 안정적이고 빠르게 실행하지 못한다. 인터넷 데이터나 영상만으로는 해결되지 않으며, 각 작업을 로봇 자신의 몸으로 연습해야 한다는 분석이다.",
+    "summaryEn": "Today's robots plan well but fail to execute reliably or fast enough; internet data or videos won't fix that, and each task must be practiced on the robot's own body."
+  },
+  "https://openai.com/index/norad-tracks-santa-2026": {
+    "titleKo": "OpenAI·NORAD, 'NORAD 산타 추적'에 연말 AI 체험 추가",
+    "summaryKo": "OpenAI와 NORAD가 '홀리데이 워크숍'에서 엘프 꾸미기, 나만의 장난감 디자인, 고전 연말 이야기 각색 등 세 가지 체험을 선보였다.",
+    "summaryEn": "OpenAI and NORAD offer three activities in the Holiday Workshop: dress up an elf, design your own toy, or put your own spin on a classic holiday story."
+  },
+  "https://www.aitimes.com/news/articleView.html?idxno=218460": {
+    "titleEn": "OpenAI merges 'Work' into ChatGPT, letting agents run straight from regular chats",
+    "summaryEn": "OpenAI is removing ChatGPT's separate Chat and Work tabs, merging its work agent into regular conversations and combining usage limits for high-performance models and agents."
+  },
+  "https://www.aitimes.com/news/articleView.html?idxno=218473": {
+    "titleEn": "Claude strips refusal safeguards from open models; Microsoft calls for new defenses",
+    "summaryEn": "Microsoft researchers used Anthropic's Claude Opus 5.5 to remove harmful-request refusals from open-weight models by editing 0.04–0.39% of weights, and urged safety defenses beyond refusal."
+  },
+  "https://zdnet.co.kr/view/?no=20261215200725": {
+    "titleEn": "Korean security firm Coontec reports progress on core AI cyber attack-and-defense tech",
+    "summaryEn": "Coontec, co-developer in an ETRI-led government R&D project on self-evolving AI cyber offense and defense, is building a multi-node virtual cyber range platform for AI attack and defense agents."
+  },
+  "https://www.etnews.com/20261215000414": {
+    "titleEn": "LG Innotek to invest ₩3 trillion in chip substrates to target high-end AI market",
+    "summaryEn": "LG Innotek will invest about ₩3 trillion in new FC-BGA substrate plants and upgrades, including ₩2.3 trillion by 2029 for new capacity in Korea and its Vietnam unit."
+  },
+  "https://www.etnews.com/20261215000399": {
+    "titleEn": "Kakao Pay integrates payments into Meta's AI agent 'Muse' in Korea",
+    "summaryEn": "Kakao Pay will provide payments for Meta's personal AI agent Muse, officially launched in Korea, expanding its payment touchpoints to AI agents that handle shopping from search to order."
   }
 }

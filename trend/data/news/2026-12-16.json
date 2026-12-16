@@ -1,6 +1,6 @@
 {
   "date": "2026-12-16",
-  "updatedAt": "2026-12-16T01:01+09:00",
+  "updatedAt": "2026-12-16T10:57+09:00",
   "global": [
     {
       "title": "Nvidia reportedly pauses AI chip shipments to China",
@@ -10,9 +10,9 @@
       "publishedAt": "2026-12-15T15:11:14+00:00",
       "summary": "Nvidia is pausing shipments of several AI chips to China, even though it is technically permitted to sell these chips under current U.S. export control laws.",
       "lang": "en",
-      "titleKo": "",
-      "summaryKo": "",
-      "summaryEn": "Nvidia is pausing shipments of several AI chips to China, even though it is technically permitted to sell these chips under current U.S. export control laws.",
+      "titleKo": "엔비디아, 중국행 AI 칩 출하 중단한 듯",
+      "summaryKo": "엔비디아가 현행 미국 수출 통제상 판매가 허용된 AI 칩임에도 중국에 대한 여러 AI 칩 출하를 중단하고 있는 것으로 알려졌다.",
+      "summaryEn": "Nvidia is reportedly pausing shipments of several AI chips to China, even though current U.S. export control rules technically allow it to sell them.",
       "titleEn": "",
       "tags": [
         "빅테크"
@@ -27,9 +27,9 @@
       "publishedAt": "2026-12-15T14:00:00+00:00",
       "summary": "The Y Combinator-backed startup says it has 1 million users and a $7.5 million annual run rate.",
       "lang": "en",
-      "titleKo": "",
-      "summaryKo": "",
-      "summaryEn": "The Y Combinator-backed startup says it has 1 million users and a $7.5 million annual run rate.",
+      "titleKo": "Freebuff, 1,500만 달러 투자 유치…광고로 무료 AI 도구 운영",
+      "summaryKo": "광고 수익으로 무료 AI 도구를 제공하는 Y Combinator 출신 스타트업 Freebuff가 1,500만 달러를 유치했다. 사용자 100만 명, 연환산 매출 750만 달러라고 밝혔다.",
+      "summaryEn": "Y Combinator-backed Freebuff raised $15M for its ad-supported free AI tools; the startup says it has 1 million users and a $7.5 million annual run rate.",
       "titleEn": "",
       "tags": [
         "마케팅 영향"
@@ -44,7 +44,7 @@
       "publishedAt": "2026-12-15T14:00:00+00:00",
       "summary": "Text \"AI & Economy ATLAS v2.0 2026\" over a wireframe globe shape. At the top right is the Google G",
       "lang": "en",
-      "titleKo": "",
+      "titleKo": "AI 상호작용 6,000만 건에서 얻은 3가지 인사이트",
       "summaryKo": "",
       "summaryEn": "Text \"AI & Economy ATLAS v2.0 2026\" over a wireframe globe shape. At the top right is the Google G",
       "titleEn": "",
@@ -61,9 +61,9 @@
       "publishedAt": "2026-12-15T08:24:23+00:00",
       "summary": "Today’s robots are great at planning, but they fail to execute these plans reliably or fast enough. No amount of semantic understanding, internet data, or videos of peopl",
       "lang": "en",
-      "titleKo": "",
-      "summaryKo": "",
-      "summaryEn": "Today’s robots are great at planning, but they fail to execute these plans reliably or fast enough. No amount of semantic understanding, internet data, or videos of people doing tasks will solve that, and neither will wa",
+      "titleKo": "AI로 '생각'을 배운 로봇, 이제는 '움직임'을 배워야 할 때",
+      "summaryKo": "오늘날 로봇은 계획은 잘 세우지만 이를 안정적이고 빠르게 실행하지 못한다. 인터넷 데이터나 영상만으로는 해결되지 않으며, 각 작업을 로봇 자신의 몸으로 연습해야 한다는 분석이다.",
+      "summaryEn": "Today's robots plan well but fail to execute reliably or fast enough; internet data or videos won't fix that, and each task must be practiced on the robot's own body.",
       "titleEn": "",
       "tags": [],
       "score": 5.0
@@ -76,14 +76,14 @@
       "publishedAt": "2026-12-14T20:00:00+00:00",
       "summary": "Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own spin on a classic holiday story.",
       "lang": "en",
-      "titleKo": "",
-      "summaryKo": "",
-      "summaryEn": "Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own spin on a classic holiday story.",
+      "titleKo": "OpenAI·NORAD, 'NORAD 산타 추적'에 연말 AI 체험 추가",
+      "summaryKo": "OpenAI와 NORAD가 '홀리데이 워크숍'에서 엘프 꾸미기, 나만의 장난감 디자인, 고전 연말 이야기 각색 등 세 가지 체험을 선보였다.",
+      "summaryEn": "OpenAI and NORAD offer three activities in the Holiday Workshop: dress up an elf, design your own toy, or put your own spin on a classic holiday story.",
       "titleEn": "",
       "tags": [
         "빅테크"
       ],
-      "score": 6.0
+      "score": 5.0
     }
   ],
   "korea": [
@@ -97,8 +97,8 @@
       "lang": "ko",
       "titleKo": "",
       "summaryKo": "",
-      "summaryEn": "",
-      "titleEn": "",
+      "summaryEn": "OpenAI is removing ChatGPT's separate Chat and Work tabs, merging its work agent into regular conversations and combining usage limits for high-performance models and agents.",
+      "titleEn": "OpenAI merges 'Work' into ChatGPT, letting agents run straight from regular chats",
       "tags": [
         "빅테크"
       ],
@@ -114,8 +114,8 @@
       "lang": "ko",
       "titleKo": "",
       "summaryKo": "",
-      "summaryEn": "",
-      "titleEn": "",
+      "summaryEn": "Microsoft researchers used Anthropic's Claude Opus 5.5 to remove harmful-request refusals from open-weight models by editing 0.04–0.39% of weights, and urged safety defenses beyond refusal.",
+      "titleEn": "Claude strips refusal safeguards from open models; Microsoft calls for new defenses",
       "tags": [
         "빅테크",
         "정책·법·보안"
@@ -132,8 +132,8 @@
       "lang": "ko",
       "titleKo": "",
       "summaryKo": "",
-      "summaryEn": "",
-      "titleEn": "",
+      "summaryEn": "Coontec, co-developer in an ETRI-led government R&D project on self-evolving AI cyber offense and defense, is building a multi-node virtual cyber range platform for AI attack and defense agents.",
+      "titleEn": "Korean security firm Coontec reports progress on core AI cyber attack-and-defense tech",
       "tags": [
         "출시·발표",
         "정책·법·보안"
@@ -150,8 +150,8 @@
       "lang": "ko",
       "titleKo": "",
       "summaryKo": "",
-      "summaryEn": "",
-      "titleEn": "",
+      "summaryEn": "LG Innotek will invest about ₩3 trillion in new FC-BGA substrate plants and upgrades, including ₩2.3 trillion by 2029 for new capacity in Korea and its Vietnam unit.",
+      "titleEn": "LG Innotek to invest ₩3 trillion in chip substrates to target high-end AI market",
       "tags": [
         "빅테크"
       ],
@@ -167,8 +167,8 @@
       "lang": "ko",
       "titleKo": "",
       "summaryKo": "",
-      "summaryEn": "",
-      "titleEn": "",
+      "summaryEn": "Kakao Pay will provide payments for Meta's personal AI agent Muse, officially launched in Korea, expanding its payment touchpoints to AI agents that handle shopping from search to order.",
+      "titleEn": "Kakao Pay integrates payments into Meta's AI agent 'Muse' in Korea",
       "tags": [
         "빅테크",
         "마케팅 영향"

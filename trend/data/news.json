@@ -1,18 +1,54 @@
 {
-  "date": "2026-12-16",
-  "updatedAt": "2026-12-17T10:57+09:00",
+  "date": "2026-12-17",
+  "updatedAt": "2026-12-17T11:10+09:00",
   "global": [
     {
-      "title": "Meta brings Muse to India after forcing Instinct off WhatsApp",
-      "url": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/",
+      "title": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
+      "url": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
       "source": "TechCrunch",
       "sourceId": "techcrunch",
-      "publishedAt": "2026-12-16T03:42:00+00:00",
-      "summary": "Muse app will be available only on iOS in India at launch",
+      "publishedAt": "2026-12-17T01:09:22+00:00",
+      "summary": "Users of Meta's Muse agent can now generate images and video and share them across the social media's giants various apps.",
       "lang": "en",
-      "titleKo": "메타, WhatsApp에서 Instinct 밀어낸 뒤 인도에 Muse 출시",
-      "summaryKo": "메타가 인도에 Muse 앱을 선보이며, 출시 시점에는 iOS에서만 이용할 수 있다.",
-      "summaryEn": "Meta is bringing its Muse app to India, where it will be available only on iOS at launch.",
+      "titleKo": "",
+      "summaryKo": "",
+      "summaryEn": "Users of Meta's Muse agent can now generate images and video and share them across the social media's giants various apps.",
+      "titleEn": "",
+      "tags": [
+        "빅테크",
+        "마케팅 영향"
+      ],
+      "score": 8.5
+    },
+    {
+      "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
+      "url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
+      "source": "TechCrunch",
+      "sourceId": "techcrunch",
+      "publishedAt": "2026-12-17T00:21:58+00:00",
+      "summary": "Sworn statements from former OpenAI and Anthropic researchers raise questions about whether commercial pressures, employee financial incentives, and fierce competition un",
+      "lang": "en",
+      "titleKo": "",
+      "summaryKo": "",
+      "summaryEn": "Sworn statements from former OpenAI and Anthropic researchers raise questions about whether commercial pressures, employee financial incentives, and fierce competition undermine the companies’ ability to police their own",
+      "titleEn": "",
+      "tags": [
+        "빅테크",
+        "마케팅 영향"
+      ],
+      "score": 9.5
+    },
+    {
+      "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+      "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+      "source": "Google DeepMind Blog",
+      "sourceId": "google-deepmind",
+      "publishedAt": "2026-12-16T20:03:38+00:00",
+      "summary": "",
+      "lang": "en",
+      "titleKo": "",
+      "summaryKo": "",
+      "summaryEn": "",
       "titleEn": "",
       "tags": [
         "빅테크"
@@ -20,38 +56,36 @@
       "score": 6.0
     },
     {
-      "title": "Gemini’s computer use is now free on Mac",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free",
-      "source": "The Verge",
-      "sourceId": "the-verge",
-      "publishedAt": "2026-12-15T21:45:14+00:00",
-      "summary": "Google says you can have Gemini handle tedious or repetitive tasks on your desktop now that computer use is available for free in the macOS Gemini app. It works in a back",
+      "title": "Modernizing enterprise infrastructure for AI",
+      "url": "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/",
+      "source": "MIT Technology Review",
+      "sourceId": "mit-tech-review",
+      "publishedAt": "2026-12-16T13:30:00+00:00",
+      "summary": "For 15 years, cloud-first was the prevailing approach for enterprise IT. The presumption was that new workloads belonged in the cloud, unless there was a compelling excep",
       "lang": "en",
-      "titleKo": "Gemini 컴퓨터 사용 기능, Mac에서 무료로 제공",
-      "summaryKo": "구글이 macOS용 Gemini 앱에서 컴퓨터 사용 기능을 무료로 제공한다. 백그라운드 창에서 반복 작업을 처리하며 채팅에서 실시간 미리보기로 확인할 수 있다.",
-      "summaryEn": "Google made computer use free in the macOS Gemini app, letting Gemini handle repetitive desktop tasks in a background window with a live preview viewable from the chat.",
+      "titleKo": "",
+      "summaryKo": "",
+      "summaryEn": "For 15 years, cloud-first was the prevailing approach for enterprise IT. The presumption was that new workloads belonged in the cloud, unless there was a compelling exception. But today, IT leaders are reassessing that s",
       "titleEn": "",
-      "tags": [
-        "빅테크"
-      ],
+      "tags": [],
       "score": 5.0
     },
     {
-      "title": "A more helpful creative agent in Google Flow",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
-      "source": "Google AI Blog",
-      "sourceId": "google-ai-blog",
-      "publishedAt": "2026-12-15T18:00:00+00:00",
-      "summary": "a video showing the flow launch film",
+      "title": "Making data security an advantage in the AI era",
+      "url": "https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/",
+      "source": "MIT Technology Review",
+      "sourceId": "mit-tech-review",
+      "publishedAt": "2026-12-16T13:00:00+00:00",
+      "summary": "From accelerating analytics to training more capable models, artificial intelligence promises to help enterprises extract new value from their data. But as organizations ",
       "lang": "en",
-      "titleKo": "Google Flow, 한층 유용해진 크리에이티브 에이전트 공개",
+      "titleKo": "",
       "summaryKo": "",
-      "summaryEn": "a video showing the flow launch film",
+      "summaryEn": "From accelerating analytics to training more capable models, artificial intelligence promises to help enterprises extract new value from their data. But as organizations look to expand their use of AI alongside looming p",
       "titleEn": "",
       "tags": [
-        "빅테크"
+        "정책·법·보안"
       ],
-      "score": 5.0
+      "score": 6.0
     },
     {
       "title": "How Gemini 4 is helping scientists accelerate their research",
@@ -70,55 +104,38 @@
         "마케팅 영향"
       ],
       "score": 5.5
-    },
-    {
-      "title": "3 things we learned from 60 million AI interactions",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/",
-      "source": "Google AI Blog",
-      "sourceId": "google-ai-blog",
-      "publishedAt": "2026-12-15T14:00:00+00:00",
-      "summary": "Text \"AI & Economy ATLAS v2.0 2026\" over a wireframe globe shape. At the top right is the Google G",
-      "lang": "en",
-      "titleKo": "AI 상호작용 6,000만 건에서 얻은 3가지 인사이트",
-      "summaryKo": "",
-      "summaryEn": "Text \"AI & Economy ATLAS v2.0 2026\" over a wireframe globe shape. At the top right is the Google G",
-      "titleEn": "",
-      "tags": [
-        "빅테크"
-      ],
-      "score": 5.0
-    },
-    {
-      "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
-      "url": "https://openai.com/index/norad-tracks-santa-2026",
-      "source": "OpenAI Blog",
-      "sourceId": "openai-blog",
-      "publishedAt": "2026-12-14T20:00:00+00:00",
-      "summary": "Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own spin on a classic holiday story.",
-      "lang": "en",
-      "titleKo": "OpenAI·NORAD, 'NORAD 산타 추적'에 연말 AI 체험 추가",
-      "summaryKo": "OpenAI와 NORAD가 '홀리데이 워크숍'에서 엘프 꾸미기, 나만의 장난감 디자인, 고전 연말 이야기 각색 등 세 가지 체험을 선보였다.",
-      "summaryEn": "OpenAI and NORAD offer three activities in the Holiday Workshop: dress up an elf, design your own toy, or put your own spin on a classic holiday story.",
-      "titleEn": "",
-      "tags": [
-        "빅테크"
-      ],
-      "score": 5.0
     }
   ],
   "korea": [
     {
-      "title": "엔비디아, 0.018초 만에 판단 내리는 에이전트용 오픈 모델 공개",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218520",
+      "title": "[AI리더의 서가] AI 시대에 개발자가 알아야 할 인프라 구성 배포 with 클로드 코드",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218282",
       "source": "AI타임스",
       "sourceId": "aitimes",
-      "publishedAt": "2026-12-16T17:34:40+00:00",
-      "summary": "엔비디아가 AI 에이전트의 반복적인 의사결정을 약 0.018초 만에 처리하는 오픈 모델을 공개했다. 간단한 판단을 대형언어모델(LLM) 대신 전용 소형 모델에 맡겨 에이전트의 작업 속도를 높이고 운",
+      "publishedAt": "2026-12-17T09:00:00+00:00",
+      "summary": "AI 시대에 개발자가 알아야 할 인프라 구성 배포 with 클로드 코드조훈 | 길벗2026년 6월 19일추천이유이 책은 클로드 코드를 활용해 자연어로 클라우드 인프라를 설계, 구축, 배포, 운영하는",
       "lang": "ko",
       "titleKo": "",
       "summaryKo": "",
-      "summaryEn": "NVIDIA released Nemotron 3.5 Decision, an 8B-parameter open model that handles AI agents' repetitive decisions in about 0.018 seconds, offloading simple judgments from LLMs to cut latency and cost.",
-      "titleEn": "NVIDIA releases open model that makes agent decisions in about 0.018 seconds",
+      "summaryEn": "",
+      "titleEn": "",
+      "tags": [
+        "빅테크"
+      ],
+      "score": 6.0
+    },
+    {
+      "title": "구글, 사이버 보안 모델 '제미나이 티타늄' 출시...미소스도 앞서",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218530",
+      "source": "AI타임스",
+      "sourceId": "aitimes",
+      "publishedAt": "2026-12-17T05:48:04+00:00",
+      "summary": "구글이 소프트웨어 취약점 발견부터 해킹 가능성 검증, 보안 패치 작성까지 자동으로 처리하는 사이버 보안 특화 AI 모델을 출시했다. 주요 평가에서 앤트로픽의 비공개 모델 '클로드 미소스'까지 앞섰으",
+      "lang": "ko",
+      "titleKo": "",
+      "summaryKo": "",
+      "summaryEn": "",
+      "titleEn": "",
       "tags": [
         "빅테크",
         "출시·발표"
@@ -126,39 +143,56 @@
       "score": 8.0
     },
     {
-      "title": "오픈AI 'GPT-6 사이버', 기존 공격 실패하자 실시간으로 공격 방식 변경",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218523",
-      "source": "AI타임스",
-      "sourceId": "aitimes",
-      "publishedAt": "2026-12-16T17:13:48+00:00",
-      "summary": "오픈AI의 사이버 보안 특화 모델 'GPT-6 사이버(GPT-6 Cyber)'가 기존 공격 방식이 통하지 않는 환경에서 스스로 새로운 공격 방법을 찾아내는 데 성공했다. AI의 사이버 공격 능력이 ",
-      "lang": "ko",
-      "titleKo": "",
-      "summaryKo": "",
-      "summaryEn": "OpenAI said its security-focused GPT-6 Cyber found new attack methods on its own when existing ones failed, in a test on NGINX vulnerability CVE-2026-123007.",
-      "titleEn": "OpenAI's GPT-6 Cyber switches attack methods in real time when existing exploits fail",
-      "tags": [
-        "빅테크",
-        "출시·발표"
-      ],
-      "score": 8.0
-    },
-    {
-      "title": "EL토닉, AI 시공간 빅데이터 고속 연산 기술로 국가 신기술 지정",
-      "url": "https://zdnet.co.kr/view/?no=20261216173932",
+      "title": "유디엠, '한컴유디엠'으로 사명 변경…AI 기반 마케팅 사업 강화",
+      "url": "https://zdnet.co.kr/view/?no=20261217102827",
       "source": "ZDNet Korea",
       "sourceId": "zdnet-korea",
-      "publishedAt": "2026-12-16T08:39:32+00:00",
-      "summary": "[지디넷코리아]디토닉이 자체 개발한 '시공간 빅데이터 고속 연산을 위한 시공간 탐색 및 궤적 압축·충돌 판별 기술'로 산업통상부 국가기술표준원의 신기술(NET, New Excellent Techno",
+      "publishedAt": "2026-12-17T01:28:37+00:00",
+      "summary": "[지디넷코리아]한컴그룹 계열 통합 마케팅 기업 유디엠이 사명을 변경하고 인공지능(AI)·데이터 기반 마케팅 사업 경쟁력 강화에 나선다.유디엠은 사명을 '한컴유디엠'으로 변경하고 새로운 기업 이미지(",
       "lang": "ko",
       "titleKo": "",
       "summaryKo": "",
-      "summaryEn": "Ditonic's technology for fast spatiotemporal big-data computation received Korea's New Excellent Technology (NET) certification; it cuts unnecessary computation and auto-allocates CPU/GPU resources.",
-      "titleEn": "Korean startup Ditonic wins national NET certification for AI spatiotemporal big-data computing tech",
+      "summaryEn": "",
+      "titleEn": "",
       "tags": [
+        "마케팅 영향"
+      ],
+      "score": 6.5
+    },
+    {
+      "title": "“부모는 정서적 학대자”…10대 딸 가출 부추긴 제미나이에 소송",
+      "url": "https://www.etnews.com/20261217000163",
+      "source": "전자신문",
+      "sourceId": "etnews",
+      "publishedAt": "2026-12-17T01:27:41+00:00",
+      "summary": "미국 메릴랜드주에서 한 여성이 딸에게 부모와 연을 끊도록 유도했다며 구글의 인공지능(AI) 챗봇을 상대로 법적 대응에 나섰다. 15일(현지시간) 월스트리트저널(WSJ)에 따르면 자폐증이 있는 키모라",
+      "lang": "ko",
+      "titleKo": "",
+      "summaryKo": "",
+      "summaryEn": "",
+      "titleEn": "",
+      "tags": [
+        "빅테크",
         "정책·법·보안"
       ],
-      "score": 5.0
+      "score": 7.0
+    },
+    {
+      "title": "[단독] 카카오 AI 에이전트 '하츠' 29일 출격…피클·뮤즈·버드에 도전장",
+      "url": "https://www.etnews.com/20261217000160",
+      "source": "전자신문",
+      "sourceId": "etnews",
+      "publishedAt": "2026-12-17T01:25:56+00:00",
+      "summary": "카카오가 '카나나 스페이스'로 예고했던 인공지능(AI) 에이전트 명칭을 '하츠'로 바꿔 오는 29일 출시한다. 짧고 친근한 이름을 앞세워 먼저 출사표를 낸 피클과 메타 '뮤즈', 오픈AI '닷츠',",
+      "lang": "ko",
+      "titleKo": "",
+      "summaryKo": "",
+      "summaryEn": "",
+      "titleEn": "",
+      "tags": [
+        "빅테크"
+      ],
+      "score": 6.0
     }
   ]
 }

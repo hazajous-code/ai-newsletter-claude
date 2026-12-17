@@ -1,6 +1,6 @@
 {
   "date": "2026-12-16",
-  "updatedAt": "2026-12-16T18:48+09:00",
+  "updatedAt": "2026-12-17T10:57+09:00",
   "global": [
     {
       "title": "Meta brings Muse to India after forcing Instinct off WhatsApp",
@@ -10,9 +10,9 @@
       "publishedAt": "2026-12-16T03:42:00+00:00",
       "summary": "Muse app will be available only on iOS in India at launch",
       "lang": "en",
-      "titleKo": "",
-      "summaryKo": "",
-      "summaryEn": "Muse app will be available only on iOS in India at launch",
+      "titleKo": "메타, WhatsApp에서 Instinct 밀어낸 뒤 인도에 Muse 출시",
+      "summaryKo": "메타가 인도에 Muse 앱을 선보이며, 출시 시점에는 iOS에서만 이용할 수 있다.",
+      "summaryEn": "Meta is bringing its Muse app to India, where it will be available only on iOS at launch.",
       "titleEn": "",
       "tags": [
         "빅테크"
@@ -27,14 +27,14 @@
       "publishedAt": "2026-12-15T21:45:14+00:00",
       "summary": "Google says you can have Gemini handle tedious or repetitive tasks on your desktop now that computer use is available for free in the macOS Gemini app. It works in a back",
       "lang": "en",
-      "titleKo": "",
-      "summaryKo": "",
-      "summaryEn": "Google says you can have Gemini handle tedious or repetitive tasks on your desktop now that computer use is available for free in the macOS Gemini app. It works in a background window, with a live preview you can watch f",
+      "titleKo": "Gemini 컴퓨터 사용 기능, Mac에서 무료로 제공",
+      "summaryKo": "구글이 macOS용 Gemini 앱에서 컴퓨터 사용 기능을 무료로 제공한다. 백그라운드 창에서 반복 작업을 처리하며 채팅에서 실시간 미리보기로 확인할 수 있다.",
+      "summaryEn": "Google made computer use free in the macOS Gemini app, letting Gemini handle repetitive desktop tasks in a background window with a live preview viewable from the chat.",
       "titleEn": "",
       "tags": [
         "빅테크"
       ],
-      "score": 6.0
+      "score": 5.0
     },
     {
       "title": "A more helpful creative agent in Google Flow",
@@ -44,14 +44,14 @@
       "publishedAt": "2026-12-15T18:00:00+00:00",
       "summary": "a video showing the flow launch film",
       "lang": "en",
-      "titleKo": "",
+      "titleKo": "Google Flow, 한층 유용해진 크리에이티브 에이전트 공개",
       "summaryKo": "",
       "summaryEn": "a video showing the flow launch film",
       "titleEn": "",
       "tags": [
         "빅테크"
       ],
-      "score": 6.0
+      "score": 5.0
     },
     {
       "title": "How Gemini 4 is helping scientists accelerate their research",
@@ -61,7 +61,7 @@
       "publishedAt": "2026-12-15T17:53:30+00:00",
       "summary": "",
       "lang": "en",
-      "titleKo": "",
+      "titleKo": "Gemini 4가 과학자들의 연구 속도를 높이는 방법",
       "summaryKo": "",
       "summaryEn": "",
       "titleEn": "",
@@ -69,7 +69,7 @@
         "빅테크",
         "마케팅 영향"
       ],
-      "score": 6.5
+      "score": 5.5
     },
     {
       "title": "3 things we learned from 60 million AI interactions",
@@ -86,7 +86,7 @@
       "tags": [
         "빅테크"
       ],
-      "score": 6.0
+      "score": 5.0
     },
     {
       "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
@@ -117,8 +117,8 @@
       "lang": "ko",
       "titleKo": "",
       "summaryKo": "",
-      "summaryEn": "",
-      "titleEn": "",
+      "summaryEn": "NVIDIA released Nemotron 3.5 Decision, an 8B-parameter open model that handles AI agents' repetitive decisions in about 0.018 seconds, offloading simple judgments from LLMs to cut latency and cost.",
+      "titleEn": "NVIDIA releases open model that makes agent decisions in about 0.018 seconds",
       "tags": [
         "빅테크",
         "출시·발표"
@@ -135,8 +135,8 @@
       "lang": "ko",
       "titleKo": "",
       "summaryKo": "",
-      "summaryEn": "",
-      "titleEn": "",
+      "summaryEn": "OpenAI said its security-focused GPT-6 Cyber found new attack methods on its own when existing ones failed, in a test on NGINX vulnerability CVE-2026-123007.",
+      "titleEn": "OpenAI's GPT-6 Cyber switches attack methods in real time when existing exploits fail",
       "tags": [
         "빅테크",
         "출시·발표"
@@ -153,8 +153,8 @@
       "lang": "ko",
       "titleKo": "",
       "summaryKo": "",
-      "summaryEn": "",
-      "titleEn": "",
+      "summaryEn": "Ditonic's technology for fast spatiotemporal big-data computation received Korea's New Excellent Technology (NET) certification; it cuts unnecessary computation and auto-allocates CPU/GPU resources.",
+      "titleEn": "Korean startup Ditonic wins national NET certification for AI spatiotemporal big-data computing tech",
       "tags": [
         "정책·법·보안"
       ],

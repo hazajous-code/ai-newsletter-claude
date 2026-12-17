@@ -2889,5 +2889,37 @@
   "https://www.etnews.com/20261215000399": {
     "titleEn": "Kakao Pay integrates payments into Meta's AI agent 'Muse' in Korea",
     "summaryEn": "Kakao Pay will provide payments for Meta's personal AI agent Muse, officially launched in Korea, expanding its payment touchpoints to AI agents that handle shopping from search to order."
+  },
+  "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/": {
+    "titleKo": "메타, WhatsApp에서 Instinct 밀어낸 뒤 인도에 Muse 출시",
+    "summaryKo": "메타가 인도에 Muse 앱을 선보이며, 출시 시점에는 iOS에서만 이용할 수 있다.",
+    "summaryEn": "Meta is bringing its Muse app to India, where it will be available only on iOS at launch."
+  },
+  "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free": {
+    "titleKo": "Gemini 컴퓨터 사용 기능, Mac에서 무료로 제공",
+    "summaryKo": "구글이 macOS용 Gemini 앱에서 컴퓨터 사용 기능을 무료로 제공한다. 백그라운드 창에서 반복 작업을 처리하며 채팅에서 실시간 미리보기로 확인할 수 있다.",
+    "summaryEn": "Google made computer use free in the macOS Gemini app, letting Gemini handle repetitive desktop tasks in a background window with a live preview viewable from the chat."
+  },
+  "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/": {
+    "titleKo": "Google Flow, 한층 유용해진 크리에이티브 에이전트 공개",
+    "summaryKo": "",
+    "summaryEn": ""
+  },
+  "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/": {
+    "titleKo": "Gemini 4가 과학자들의 연구 속도를 높이는 방법",
+    "summaryKo": "",
+    "summaryEn": ""
+  },
+  "https://www.aitimes.com/news/articleView.html?idxno=218520": {
+    "titleEn": "NVIDIA releases open model that makes agent decisions in about 0.018 seconds",
+    "summaryEn": "NVIDIA released Nemotron 3.5 Decision, an 8B-parameter open model that handles AI agents' repetitive decisions in about 0.018 seconds, offloading simple judgments from LLMs to cut latency and cost."
+  },
+  "https://www.aitimes.com/news/articleView.html?idxno=218523": {
+    "titleEn": "OpenAI's GPT-6 Cyber switches attack methods in real time when existing exploits fail",
+    "summaryEn": "OpenAI said its security-focused GPT-6 Cyber found new attack methods on its own when existing ones failed, in a test on NGINX vulnerability CVE-2026-123007."
+  },
+  "https://zdnet.co.kr/view/?no=20261216173932": {
+    "titleEn": "Korean startup Ditonic wins national NET certification for AI spatiotemporal big-data computing tech",
+    "summaryEn": "Ditonic's technology for fast spatiotemporal big-data computation received Korea's New Excellent Technology (NET) certification; it cuts unnecessary computation and auto-allocates CPU/GPU resources."
   }
 }

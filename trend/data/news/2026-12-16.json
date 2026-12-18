@@ -1,6 +1,6 @@
 {
   "date": "2026-12-16",
-  "updatedAt": "2026-12-17T10:57+09:00",
+  "updatedAt": "2026-12-16T09:00+09:00",
   "global": [
     {
       "title": "Meta brings Muse to India after forcing Instinct off WhatsApp",
@@ -34,7 +34,7 @@
       "tags": [
         "빅테크"
       ],
-      "score": 5.0
+      "score": 6.0
     },
     {
       "title": "A more helpful creative agent in Google Flow",
@@ -51,7 +51,7 @@
       "tags": [
         "빅테크"
       ],
-      "score": 5.0
+      "score": 6.0
     },
     {
       "title": "How Gemini 4 is helping scientists accelerate their research",
@@ -69,7 +69,7 @@
         "빅테크",
         "마케팅 영향"
       ],
-      "score": 5.5
+      "score": 6.5
     },
     {
       "title": "3 things we learned from 60 million AI interactions",
@@ -86,23 +86,21 @@
       "tags": [
         "빅테크"
       ],
-      "score": 5.0
+      "score": 6.0
     },
     {
-      "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
-      "url": "https://openai.com/index/norad-tracks-santa-2026",
-      "source": "OpenAI Blog",
-      "sourceId": "openai-blog",
-      "publishedAt": "2026-12-14T20:00:00+00:00",
-      "summary": "Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own spin on a classic holiday story.",
+      "title": "AI taught robots to think. Now they need to learn to move.",
+      "url": "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/",
+      "source": "MIT Technology Review",
+      "sourceId": "mit-tech-review",
+      "publishedAt": "2026-12-15T08:24:23+00:00",
+      "summary": "Today’s robots are great at planning, but they fail to execute these plans reliably or fast enough. No amount of semantic understanding, internet data, or videos of peopl",
       "lang": "en",
-      "titleKo": "OpenAI·NORAD, 'NORAD 산타 추적'에 연말 AI 체험 추가",
-      "summaryKo": "OpenAI와 NORAD가 '홀리데이 워크숍'에서 엘프 꾸미기, 나만의 장난감 디자인, 고전 연말 이야기 각색 등 세 가지 체험을 선보였다.",
-      "summaryEn": "OpenAI and NORAD offer three activities in the Holiday Workshop: dress up an elf, design your own toy, or put your own spin on a classic holiday story.",
+      "titleKo": "AI로 '생각'을 배운 로봇, 이제는 '움직임'을 배워야 할 때",
+      "summaryKo": "오늘날 로봇은 계획은 잘 세우지만 이를 안정적이고 빠르게 실행하지 못한다. 인터넷 데이터나 영상만으로는 해결되지 않으며, 각 작업을 로봇 자신의 몸으로 연습해야 한다는 분석이다.",
+      "summaryEn": "Today's robots plan well but fail to execute reliably or fast enough; internet data or videos won't fix that, and each task must be practiced on the robot's own body.",
       "titleEn": "",
-      "tags": [
-        "빅테크"
-      ],
+      "tags": [],
       "score": 5.0
     }
   ],

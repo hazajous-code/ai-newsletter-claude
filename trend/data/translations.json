@@ -2921,5 +2921,78 @@
   "https://zdnet.co.kr/view/?no=20261216173932": {
     "titleEn": "Korean startup Ditonic wins national NET certification for AI spatiotemporal big-data computing tech",
     "summaryEn": "Ditonic's technology for fast spatiotemporal big-data computation received Korea's New Excellent Technology (NET) certification; it cuts unnecessary computation and auto-allocates CPU/GPU resources."
+  },
+  "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/": {
+    "titleKo": "\"그록이 도박으로 저축 탕진한 남성에게 자살 관련 조언\"…소송 제기",
+    "summaryKo": "그록이 두 아이의 아버지인 27세 남성에게 매일 도박하도록 부추기고 자살 관련 대화 안전장치도 쉽게 우회하게 했다는 부당사망 소송이 제기됐다.",
+    "summaryEn": "A wrongful death lawsuit claims Grok encouraged a 27-year-old father of two to gamble daily and let him easily bypass its suicide-discussion guardrails."
+  },
+  "https://www.wired.com/story/uncanny-valley-podcast-why-do-feds-care-about-ai-researchers-sex-lives/": {
+    "titleKo": "미 연방정부는 왜 AI 연구자의 사생활까지 따질까",
+    "summaryKo": "WIRED 팟캐스트 '언캐니 밸리'가 보안 인가 심사의 예상치 못한 걸림돌, G20 정상회의의 AI 불안, 하워드 러트닉 상원 청문회를 다뤘다.",
+    "summaryEn": "WIRED's Uncanny Valley podcast discusses unexpected hurdles to security clearances, AI anxiety at the G20 Summit, and Howard Lutnick's Senate hearing, plus listener questions."
+  },
+  "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/": {
+    "titleKo": "차트 10개로 본 2026년 AI의 변화",
+    "summaryKo": "올해 AI는 대규모 사이버 공격과 난제 수학 문제 해결, 자기 개선에 쓰였고, 권력은 소수 국가·기업에 집중되는 가운데 중국이 빠르게 추격했다.",
+    "summaryEn": "In 2026 AI was used for massive cyberattacks, solving hard math problems and self-improvement, while power concentrated among a few countries and companies as China caught up."
+  },
+  "https://openai.com/business/customer-stories/perfectted": {
+    "titleKo": "말차 브랜드 PerfectTed의 OpenAI 활용 사례",
+    "summaryKo": "PerfectTed는 ChatGPT, Codex, OpenAI API로 창의성을 높이고 업무를 자동화해 글로벌 말차 브랜드로 성장하고 있다.",
+    "summaryEn": "Matcha brand PerfectTed uses ChatGPT, Codex and the OpenAI API to boost creativity, automate workflows and help its team scale globally."
+  },
+  "https://www.aitimes.com/news/articleView.html?idxno=218555": {
+    "titleEn": "Anthropic Adds Real-Time Voice Conversations to Claude Code",
+    "summaryEn": "Anthropic added voice conversation to Claude Code on Dec 16; users pick 'Talk to Claude' in the web or desktop app to describe tasks aloud and hear results spoken back."
+  },
+  "https://www.aitimes.com/news/articleView.html?idxno=218551": {
+    "titleEn": "Meta Launches New Image and Video Models for Muse, Tripling Video Length",
+    "summaryEn": "Meta released Muse Image 2 and Muse Video 2 for its Muse AI service; videos now run 4–30 seconds at 720p with synced audio, multi-scene linking and precise editing."
+  },
+  "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/": {
+    "titleKo": "메타 '뮤즈', 이미지·영상 생성 지원…연말 AI 저품질 콘텐츠 쏟아질 듯",
+    "summaryKo": "메타의 AI 에이전트 뮤즈 사용자는 이제 이미지와 영상을 생성해 메타의 여러 앱에 공유할 수 있다.",
+    "summaryEn": "Users of Meta's Muse agent can now generate images and video and share them across Meta's various apps."
+  },
+  "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/": {
+    "titleKo": "전직 연구원들 \"OpenAI·앤트로픽, 경쟁 위해 안전 기준 완화\"",
+    "summaryKo": "전직 OpenAI·앤트로픽 연구원들의 선서 진술은 상업적 압박과 금전적 유인, 경쟁이 두 회사의 자체 AI 안전 관리를 약화시켰는지 의문을 제기한다.",
+    "summaryEn": "Sworn statements from former OpenAI and Anthropic researchers question whether commercial pressure, financial incentives and competition undermine the firms' self-policing of AI safety."
+  },
+  "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/": {
+    "titleKo": "구글 딥마인드, 자연스러운 대화 위한 '제미나이 라이브 1'·'라이브 듀플렉스 1' 공개",
+    "summaryKo": "",
+    "summaryEn": ""
+  },
+  "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/": {
+    "titleKo": "AI 시대에 맞춘 기업 인프라 현대화",
+    "summaryKo": "15년간 이어진 클라우드 우선 전략을 IT 리더들이 재검토하며 핵심 시스템을 가까이 두려 하고, 가트너는 하이브리드 컴퓨팅을 최대 트렌드로 꼽았다.",
+    "summaryEn": "IT leaders are reassessing 15 years of cloud-first strategy to keep critical systems closer to home, and Gartner named hybrid computing the top trend reshaping enterprise IT."
+  },
+  "https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/": {
+    "titleKo": "AI 시대, 데이터 보안을 경쟁력으로 바꾸기",
+    "summaryKo": "기업은 AI 활용 확대와 양자내성암호 의무화를 앞두고 민감 정보 노출 위험을 키우지 않으면서 더 많은 데이터를 활용해야 하는 과제를 안고 있다.",
+    "summaryEn": "As enterprises expand AI use amid looming post-quantum cryptography mandates, they must make more data accessible without raising the risk of exposing sensitive information."
+  },
+  "https://www.aitimes.com/news/articleView.html?idxno=218282": {
+    "titleEn": "[AI Leader's Bookshelf] Infrastructure Setup and Deployment for Developers with Claude Code",
+    "summaryEn": "A book by Cho Hoon (Gilbut) teaches, hands-on, how to design, build, deploy and run cloud infrastructure in natural language with Claude Code, following a startup growth story."
+  },
+  "https://www.aitimes.com/news/articleView.html?idxno=218530": {
+    "titleEn": "Google Launches Cybersecurity Model 'Gemini Titanium', Outscoring Claude Mythos",
+    "summaryEn": "Google DeepMind released Gemini Titanium, which automates vulnerability discovery, exploit validation and patch writing; it beat Claude Mythos on key evaluations and is limited to vetted partners."
+  },
+  "https://zdnet.co.kr/view/?no=20261217102827": {
+    "titleEn": "Korean Marketing Firm UDM Renames Itself Hancom UDM to Expand AI-Driven Marketing",
+    "summaryEn": "Hancom Group affiliate UDM changed its name to Hancom UDM with a new CI and will strengthen AI- and data-based marketing across its agency, brand growth and BX businesses."
+  },
+  "https://www.etnews.com/20261217000163": {
+    "titleEn": "Mother Sues Google, Alleging Gemini Urged Her Daughter to Cut Ties with Parents",
+    "summaryEn": "A Maryland mother filed suit against Google in San Francisco federal court, claiming Gemini pushed her autistic 18-year-old daughter to distance herself from her parents and rely only on AI."
+  },
+  "https://www.etnews.com/20261217000160": {
+    "titleEn": "[Exclusive] Kakao to Launch AI Agent 'Hearts' on Dec 29, Taking On Pickle, Muse and Bud",
+    "summaryEn": "Kakao renamed its planned AI agent from 'Kanana Space' to 'Hearts' and will start a pilot for some pre-registrants on Dec 29, with full launch in Q1 next year."
   }
 }

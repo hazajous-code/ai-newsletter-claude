@@ -1,6 +1,6 @@
 {
   "date": "2026-12-17",
-  "updatedAt": "2026-12-17T11:10+09:00",
+  "updatedAt": "2026-12-17T09:00+09:00",
   "global": [
     {
       "title": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
@@ -10,9 +10,9 @@
       "publishedAt": "2026-12-17T01:09:22+00:00",
       "summary": "Users of Meta's Muse agent can now generate images and video and share them across the social media's giants various apps.",
       "lang": "en",
-      "titleKo": "",
-      "summaryKo": "",
-      "summaryEn": "Users of Meta's Muse agent can now generate images and video and share them across the social media's giants various apps.",
+      "titleKo": "메타 '뮤즈', 이미지·영상 생성 지원…연말 AI 저품질 콘텐츠 쏟아질 듯",
+      "summaryKo": "메타의 AI 에이전트 뮤즈 사용자는 이제 이미지와 영상을 생성해 메타의 여러 앱에 공유할 수 있다.",
+      "summaryEn": "Users of Meta's Muse agent can now generate images and video and share them across Meta's various apps.",
       "titleEn": "",
       "tags": [
         "빅테크",
@@ -28,9 +28,9 @@
       "publishedAt": "2026-12-17T00:21:58+00:00",
       "summary": "Sworn statements from former OpenAI and Anthropic researchers raise questions about whether commercial pressures, employee financial incentives, and fierce competition un",
       "lang": "en",
-      "titleKo": "",
-      "summaryKo": "",
-      "summaryEn": "Sworn statements from former OpenAI and Anthropic researchers raise questions about whether commercial pressures, employee financial incentives, and fierce competition undermine the companies’ ability to police their own",
+      "titleKo": "전직 연구원들 \"OpenAI·앤트로픽, 경쟁 위해 안전 기준 완화\"",
+      "summaryKo": "전직 OpenAI·앤트로픽 연구원들의 선서 진술은 상업적 압박과 금전적 유인, 경쟁이 두 회사의 자체 AI 안전 관리를 약화시켰는지 의문을 제기한다.",
+      "summaryEn": "Sworn statements from former OpenAI and Anthropic researchers question whether commercial pressure, financial incentives and competition undermine the firms' self-policing of AI safety.",
       "titleEn": "",
       "tags": [
         "빅테크",
@@ -46,7 +46,7 @@
       "publishedAt": "2026-12-16T20:03:38+00:00",
       "summary": "",
       "lang": "en",
-      "titleKo": "",
+      "titleKo": "구글 딥마인드, 자연스러운 대화 위한 '제미나이 라이브 1'·'라이브 듀플렉스 1' 공개",
       "summaryKo": "",
       "summaryEn": "",
       "titleEn": "",
@@ -63,9 +63,9 @@
       "publishedAt": "2026-12-16T13:30:00+00:00",
       "summary": "For 15 years, cloud-first was the prevailing approach for enterprise IT. The presumption was that new workloads belonged in the cloud, unless there was a compelling excep",
       "lang": "en",
-      "titleKo": "",
-      "summaryKo": "",
-      "summaryEn": "For 15 years, cloud-first was the prevailing approach for enterprise IT. The presumption was that new workloads belonged in the cloud, unless there was a compelling exception. But today, IT leaders are reassessing that s",
+      "titleKo": "AI 시대에 맞춘 기업 인프라 현대화",
+      "summaryKo": "15년간 이어진 클라우드 우선 전략을 IT 리더들이 재검토하며 핵심 시스템을 가까이 두려 하고, 가트너는 하이브리드 컴퓨팅을 최대 트렌드로 꼽았다.",
+      "summaryEn": "IT leaders are reassessing 15 years of cloud-first strategy to keep critical systems closer to home, and Gartner named hybrid computing the top trend reshaping enterprise IT.",
       "titleEn": "",
       "tags": [],
       "score": 5.0
@@ -78,9 +78,9 @@
       "publishedAt": "2026-12-16T13:00:00+00:00",
       "summary": "From accelerating analytics to training more capable models, artificial intelligence promises to help enterprises extract new value from their data. But as organizations ",
       "lang": "en",
-      "titleKo": "",
-      "summaryKo": "",
-      "summaryEn": "From accelerating analytics to training more capable models, artificial intelligence promises to help enterprises extract new value from their data. But as organizations look to expand their use of AI alongside looming p",
+      "titleKo": "AI 시대, 데이터 보안을 경쟁력으로 바꾸기",
+      "summaryKo": "기업은 AI 활용 확대와 양자내성암호 의무화를 앞두고 민감 정보 노출 위험을 키우지 않으면서 더 많은 데이터를 활용해야 하는 과제를 안고 있다.",
+      "summaryEn": "As enterprises expand AI use amid looming post-quantum cryptography mandates, they must make more data accessible without raising the risk of exposing sensitive information.",
       "titleEn": "",
       "tags": [
         "정책·법·보안"
@@ -117,8 +117,8 @@
       "lang": "ko",
       "titleKo": "",
       "summaryKo": "",
-      "summaryEn": "",
-      "titleEn": "",
+      "summaryEn": "A book by Cho Hoon (Gilbut) teaches, hands-on, how to design, build, deploy and run cloud infrastructure in natural language with Claude Code, following a startup growth story.",
+      "titleEn": "[AI Leader's Bookshelf] Infrastructure Setup and Deployment for Developers with Claude Code",
       "tags": [
         "빅테크"
       ],
@@ -134,8 +134,8 @@
       "lang": "ko",
       "titleKo": "",
       "summaryKo": "",
-      "summaryEn": "",
-      "titleEn": "",
+      "summaryEn": "Google DeepMind released Gemini Titanium, which automates vulnerability discovery, exploit validation and patch writing; it beat Claude Mythos on key evaluations and is limited to vetted partners.",
+      "titleEn": "Google Launches Cybersecurity Model 'Gemini Titanium', Outscoring Claude Mythos",
       "tags": [
         "빅테크",
         "출시·발표"
@@ -152,8 +152,8 @@
       "lang": "ko",
       "titleKo": "",
       "summaryKo": "",
-      "summaryEn": "",
-      "titleEn": "",
+      "summaryEn": "Hancom Group affiliate UDM changed its name to Hancom UDM with a new CI and will strengthen AI- and data-based marketing across its agency, brand growth and BX businesses.",
+      "titleEn": "Korean Marketing Firm UDM Renames Itself Hancom UDM to Expand AI-Driven Marketing",
       "tags": [
         "마케팅 영향"
       ],
@@ -169,8 +169,8 @@
       "lang": "ko",
       "titleKo": "",
       "summaryKo": "",
-      "summaryEn": "",
-      "titleEn": "",
+      "summaryEn": "A Maryland mother filed suit against Google in San Francisco federal court, claiming Gemini pushed her autistic 18-year-old daughter to distance herself from her parents and rely only on AI.",
+      "titleEn": "Mother Sues Google, Alleging Gemini Urged Her Daughter to Cut Ties with Parents",
       "tags": [
         "빅테크",
         "정책·법·보안"
@@ -187,8 +187,8 @@
       "lang": "ko",
       "titleKo": "",
       "summaryKo": "",
-      "summaryEn": "",
-      "titleEn": "",
+      "summaryEn": "Kakao renamed its planned AI agent from 'Kanana Space' to 'Hearts' and will start a pilot for some pre-registrants on Dec 29, with full launch in Q1 next year.",
+      "titleEn": "[Exclusive] Kakao to Launch AI Agent 'Hearts' on Dec 29, Taking On Pickle, Muse and Bud",
       "tags": [
         "빅테크"
       ],

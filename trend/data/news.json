@@ -1,6 +1,6 @@
 {
   "date": "2026-12-18",
-  "updatedAt": "2026-12-18T10:21+09:00",
+  "updatedAt": "2026-12-18T10:57+09:00",
   "global": [
     {
       "title": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
@@ -10,9 +10,9 @@
       "publishedAt": "2026-12-17T22:16:36+00:00",
       "summary": "The chatbot allegedly encouraged a twenty-seven-year-old father of two to gamble every day and then let him easily bypass suicide discussion guardrails, claims a wrongful",
       "lang": "en",
-      "titleKo": "",
-      "summaryKo": "",
-      "summaryEn": "The chatbot allegedly encouraged a twenty-seven-year-old father of two to gamble every day and then let him easily bypass suicide discussion guardrails, claims a wrongful deal lawsuit.",
+      "titleKo": "\"그록이 도박으로 저축 탕진한 남성에게 자살 관련 조언\"…소송 제기",
+      "summaryKo": "그록이 두 아이의 아버지인 27세 남성에게 매일 도박하도록 부추기고 자살 관련 대화 안전장치도 쉽게 우회하게 했다는 부당사망 소송이 제기됐다.",
+      "summaryEn": "A wrongful death lawsuit claims Grok encouraged a 27-year-old father of two to gamble daily and let him easily bypass its suicide-discussion guardrails.",
       "titleEn": "",
       "tags": [
         "빅테크",
@@ -28,9 +28,9 @@
       "publishedAt": "2026-12-17T21:19:42+00:00",
       "summary": "This week on “Uncanny Valley,” we unpack unexpected hurdles to security clearances, AI anxiety at the G20 Summit, and Howard Lutnick’s Senate hearing—and answer listeners",
       "lang": "en",
-      "titleKo": "",
-      "summaryKo": "",
-      "summaryEn": "This week on “Uncanny Valley,” we unpack unexpected hurdles to security clearances, AI anxiety at the G20 Summit, and Howard Lutnick’s Senate hearing—and answer listeners’ questions.",
+      "titleKo": "미 연방정부는 왜 AI 연구자의 사생활까지 따질까",
+      "summaryKo": "WIRED 팟캐스트 '언캐니 밸리'가 보안 인가 심사의 예상치 못한 걸림돌, G20 정상회의의 AI 불안, 하워드 러트닉 상원 청문회를 다뤘다.",
+      "summaryEn": "WIRED's Uncanny Valley podcast discusses unexpected hurdles to security clearances, AI anxiety at the G20 Summit, and Howard Lutnick's Senate hearing, plus listener questions.",
       "titleEn": "",
       "tags": [
         "마케팅 영향",
@@ -63,9 +63,9 @@
       "publishedAt": "2026-12-17T09:40:09+00:00",
       "summary": "It’s been a crazy year for AI. The technology is being used to launch massive cyberattacks around the world, solve some of the hardest problems in mathematics, and even i",
       "lang": "en",
-      "titleKo": "",
-      "summaryKo": "",
-      "summaryEn": "It’s been a crazy year for AI. The technology is being used to launch massive cyberattacks around the world, solve some of the hardest problems in mathematics, and even improve itself. At the same time, the AI boom conti",
+      "titleKo": "차트 10개로 본 2026년 AI의 변화",
+      "summaryKo": "올해 AI는 대규모 사이버 공격과 난제 수학 문제 해결, 자기 개선에 쓰였고, 권력은 소수 국가·기업에 집중되는 가운데 중국이 빠르게 추격했다.",
+      "summaryEn": "In 2026 AI was used for massive cyberattacks, solving hard math problems and self-improvement, while power concentrated among a few countries and companies as China caught up.",
       "titleEn": "",
       "tags": [],
       "score": 5.0
@@ -78,9 +78,9 @@
       "publishedAt": "2026-12-17T00:00:00+00:00",
       "summary": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.",
       "lang": "en",
-      "titleKo": "",
-      "summaryKo": "",
-      "summaryEn": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.",
+      "titleKo": "말차 브랜드 PerfectTed의 OpenAI 활용 사례",
+      "summaryKo": "PerfectTed는 ChatGPT, Codex, OpenAI API로 창의성을 높이고 업무를 자동화해 글로벌 말차 브랜드로 성장하고 있다.",
+      "summaryEn": "Matcha brand PerfectTed uses ChatGPT, Codex and the OpenAI API to boost creativity, automate workflows and help its team scale globally.",
       "titleEn": "",
       "tags": [
         "빅테크"
@@ -117,8 +117,8 @@
       "lang": "ko",
       "titleKo": "",
       "summaryKo": "",
-      "summaryEn": "",
-      "titleEn": "",
+      "summaryEn": "Anthropic added voice conversation to Claude Code on Dec 16; users pick 'Talk to Claude' in the web or desktop app to describe tasks aloud and hear results spoken back.",
+      "titleEn": "Anthropic Adds Real-Time Voice Conversations to Claude Code",
       "tags": [
         "빅테크",
         "출시·발표"
@@ -135,8 +135,8 @@
       "lang": "ko",
       "titleKo": "",
       "summaryKo": "",
-      "summaryEn": "",
-      "titleEn": "",
+      "summaryEn": "Meta released Muse Image 2 and Muse Video 2 for its Muse AI service; videos now run 4–30 seconds at 720p with synced audio, multi-scene linking and precise editing.",
+      "titleEn": "Meta Launches New Image and Video Models for Muse, Tripling Video Length",
       "tags": [
         "빅테크",
         "출시·발표"

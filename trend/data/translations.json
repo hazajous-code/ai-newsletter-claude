@@ -2994,5 +2994,47 @@
   "https://www.etnews.com/20261217000160": {
     "titleEn": "[Exclusive] Kakao to Launch AI Agent 'Hearts' on Dec 29, Taking On Pickle, Muse and Bud",
     "summaryEn": "Kakao renamed its planned AI agent from 'Kanana Space' to 'Hearts' and will start a pilot for some pre-registrants on Dec 29, with full launch in Q1 next year."
+  },
+  "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control": {
+    "titleKo": "ChatGPT 음성 컴퓨터 제어 'Skydive', 윈도우에도 출시",
+    "summaryKo": "이번 주 macOS에 먼저 나온 OpenAI의 음성 컴퓨터 제어 모드 Skydive가 윈도우용 ChatGPT 데스크톱 앱에도 출시됐습니다. Pro 전용이던 기능을 한시적으로 더 저렴한 요금제에도 엽니다.",
+    "summaryEn": "OpenAI's Skydive voice control mode, launched on macOS earlier this week, is now on the ChatGPT Windows desktop app, and access is temporarily expanding from Pro to more affordable plans."
+  },
+  "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/": {
+    "titleKo": "EFF, 구글에 '검색 AI 끄기' 전면 허용 요구…AI 요약 제거 확장 프로그램도 공개",
+    "summaryKo": "디지털 권리 단체 EFF가 구글에 모든 사용자가 검색의 AI 기능을 끌 수 있게 하라고 요구하고, 구글·빙의 AI 요약을 없애는 무료 브라우저 확장 프로그램을 내놨습니다.",
+    "summaryEn": "Digital rights group EFF called on Google to let everyone turn off AI in Search and released a free browser extension that removes AI-generated summaries from Google and Bing."
+  },
+  "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/": {
+    "titleKo": "구글 2026 결산: 에이전트 시대를 연 연구 성과",
+    "summaryKo": "구글이 '에이전트 시대'를 주제로 2026년 연구 성과를 정리했습니다. 주방 로봇, Gemini Neon, Gemma 4 등이 소개됩니다.",
+    "summaryEn": "Google reviews its 2026 research breakthroughs for the agentic era, with highlights including a kitchen robot, Gemini Neon and Gemma 4."
+  },
+  "https://www.wired.com/story/a-kill-switch-for-ai-chips-is-a-security-nightmare/": {
+    "titleKo": "AI 칩 '킬 스위치', 보안엔 악몽",
+    "summaryKo": "미국 정부가 AI 칩이 제재 대상 지역으로 넘어가면 작동을 멈추게 하는 의무화를 검토 중입니다. 보안 전문가들과 엔비디아는 이 방안에 강하게 반대합니다.",
+    "summaryEn": "The US government is considering a mandate to brick AI chips if they cross into blacklisted territories, an idea security experts and Nvidia strongly oppose."
+  },
+  "https://openai.com/index/human-oversight-of-ai-research": {
+    "titleKo": "OpenAI, 에이전트가 수행하는 AI 연구에서 사람의 감독 수준 측정",
+    "summaryKo": "OpenAI가 Codex가 실험을 설계하며 내리는 결정을 추적하고, 연구자가 이를 얼마나 자주 알아차리는지 측정해 AI 연구에서 사람의 감독 수준을 평가했습니다.",
+    "summaryEn": "OpenAI measured human oversight in AI research by tracking the decisions Codex makes when designing experiments and how often researchers can identify them."
+  },
+  "https://openai.com/index/introducing-gpt-live-1-2": {
+    "titleKo": "OpenAI, 전이중 영상 대화 지원 'GPT-Live-1.2' 공개",
+    "summaryKo": "GPT-Live-1.2가 ChatGPT와 OpenAI API에 전이중 영상 기능을 제공합니다. 사용자가 공유하는 화면을 보면서 동시에 듣고 실시간으로 답합니다.",
+    "summaryEn": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API, seeing what users share while listening and responding in real time."
+  },
+  "https://www.aitimes.com/news/articleView.html?idxno=218629": {
+    "titleEn": "Google Launches Gemini Helium, Matching Claude Opus 5.5 at One-Third the Cost",
+    "summaryEn": "Google DeepMind released Gemini Helium, a mid-tier model for large-scale work, coding and AI agents that tied Claude Opus 5.5 on an intelligence index at a third of the cost. It also powers Gemini Agent in Korea."
+  },
+  "https://www.etnews.com/20261219000005": {
+    "titleEn": "Study Finds Inverted-U Link Between AI Model Openness and Market Concentration as Korean AI Firms Race for Ecosystems",
+    "summaryEn": "Korean researchers found an inverted-U relationship between AI model license openness and market concentration. Korean AI firms are using permissive licenses to expand into the global AI ecosystem."
+  },
+  "https://www.aitimes.com/news/articleView.html?idxno=218603": {
+    "titleEn": "Google AI Flagged 15 of 18 New Ebola Outbreak Areas in Advance, Cutting Weeks of Analysis to Minutes",
+    "summaryEn": "Google's Earth AI pre-classified 15 of 18 new Ebola areas in the DR Congo as high-risk under its Outbreak Resilience program; WHO used it to finish weeks of risk analysis in minutes."
   }
 }

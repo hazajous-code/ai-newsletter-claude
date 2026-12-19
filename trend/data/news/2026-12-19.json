@@ -1,6 +1,6 @@
 {
   "date": "2026-12-19",
-  "updatedAt": "2026-12-19T10:08+09:00",
+  "updatedAt": "2026-12-19T10:57+09:00",
   "global": [
     {
       "title": "ChatGPT’s Skydive voice control is now on Windows",
@@ -10,9 +10,9 @@
       "publishedAt": "2026-12-18T23:04:08+00:00",
       "summary": "OpenAI just launched its Skydive voice control mode for computers on macOS earlier this week, but it's now available on the ChatGPT desktop app for Windows, OpenAI announ",
       "lang": "en",
-      "titleKo": "",
-      "summaryKo": "",
-      "summaryEn": "OpenAI just launched its Skydive voice control mode for computers on macOS earlier this week, but it's now available on the ChatGPT desktop app for Windows, OpenAI announced today. The company is also opening up Skydive ",
+      "titleKo": "ChatGPT 음성 컴퓨터 제어 'Skydive', 윈도우에도 출시",
+      "summaryKo": "이번 주 macOS에 먼저 나온 OpenAI의 음성 컴퓨터 제어 모드 Skydive가 윈도우용 ChatGPT 데스크톱 앱에도 출시됐습니다. Pro 전용이던 기능을 한시적으로 더 저렴한 요금제에도 엽니다.",
+      "summaryEn": "OpenAI's Skydive voice control mode, launched on macOS earlier this week, is now on the ChatGPT Windows desktop app, and access is temporarily expanding from Pro to more affordable plans.",
       "titleEn": "",
       "tags": [
         "빅테크"
@@ -27,9 +27,9 @@
       "publishedAt": "2026-12-18T22:19:44+00:00",
       "summary": "The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bing.",
       "lang": "en",
-      "titleKo": "",
-      "summaryKo": "",
-      "summaryEn": "The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bing.",
+      "titleKo": "EFF, 구글에 '검색 AI 끄기' 전면 허용 요구…AI 요약 제거 확장 프로그램도 공개",
+      "summaryKo": "디지털 권리 단체 EFF가 구글에 모든 사용자가 검색의 AI 기능을 끌 수 있게 하라고 요구하고, 구글·빙의 AI 요약을 없애는 무료 브라우저 확장 프로그램을 내놨습니다.",
+      "summaryEn": "Digital rights group EFF called on Google to let everyone turn off AI in Search and released a free browser extension that removes AI-generated summaries from Google and Bing.",
       "titleEn": "",
       "tags": [
         "빅테크",
@@ -45,9 +45,9 @@
       "publishedAt": "2026-12-18T16:00:00+00:00",
       "summary": "Collage of 2026 research visuals, including a robot in a kitchen, a hummingbird, and tiles for Gemini Neon and Gemma 4.",
       "lang": "en",
-      "titleKo": "",
-      "summaryKo": "",
-      "summaryEn": "Collage of 2026 research visuals, including a robot in a kitchen, a hummingbird, and tiles for Gemini Neon and Gemma 4.",
+      "titleKo": "구글 2026 결산: 에이전트 시대를 연 연구 성과",
+      "summaryKo": "구글이 '에이전트 시대'를 주제로 2026년 연구 성과를 정리했습니다. 주방 로봇, Gemini Neon, Gemma 4 등이 소개됩니다.",
+      "summaryEn": "Google reviews its 2026 research breakthroughs for the agentic era, with highlights including a kitchen robot, Gemini Neon and Gemma 4.",
       "titleEn": "",
       "tags": [
         "빅테크",
@@ -63,9 +63,9 @@
       "publishedAt": "2026-12-18T16:00:00+00:00",
       "summary": "The US government is considering a mandate that would brick AI chips if they cross into blacklisted territories. Security experts (and Nvidia) hate the idea.",
       "lang": "en",
-      "titleKo": "",
-      "summaryKo": "",
-      "summaryEn": "The US government is considering a mandate that would brick AI chips if they cross into blacklisted territories. Security experts (and Nvidia) hate the idea.",
+      "titleKo": "AI 칩 '킬 스위치', 보안엔 악몽",
+      "summaryKo": "미국 정부가 AI 칩이 제재 대상 지역으로 넘어가면 작동을 멈추게 하는 의무화를 검토 중입니다. 보안 전문가들과 엔비디아는 이 방안에 강하게 반대합니다.",
+      "summaryEn": "The US government is considering a mandate to brick AI chips if they cross into blacklisted territories, an idea security experts and Nvidia strongly oppose.",
       "titleEn": "",
       "tags": [
         "빅테크",
@@ -81,9 +81,9 @@
       "publishedAt": "2026-12-18T11:30:00+00:00",
       "summary": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
       "lang": "en",
-      "titleKo": "",
-      "summaryKo": "",
-      "summaryEn": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
+      "titleKo": "OpenAI, 에이전트가 수행하는 AI 연구에서 사람의 감독 수준 측정",
+      "summaryKo": "OpenAI가 Codex가 실험을 설계하며 내리는 결정을 추적하고, 연구자가 이를 얼마나 자주 알아차리는지 측정해 AI 연구에서 사람의 감독 수준을 평가했습니다.",
+      "summaryEn": "OpenAI measured human oversight in AI research by tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
       "titleEn": "",
       "tags": [
         "빅테크",
@@ -99,9 +99,9 @@
       "publishedAt": "2026-12-18T08:00:00+00:00",
       "summary": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
       "lang": "en",
-      "titleKo": "",
-      "summaryKo": "",
-      "summaryEn": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
+      "titleKo": "OpenAI, 전이중 영상 대화 지원 'GPT-Live-1.2' 공개",
+      "summaryKo": "GPT-Live-1.2가 ChatGPT와 OpenAI API에 전이중 영상 기능을 제공합니다. 사용자가 공유하는 화면을 보면서 동시에 듣고 실시간으로 답합니다.",
+      "summaryEn": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API, seeing what users share while listening and responding in real time.",
       "titleEn": "",
       "tags": [
         "빅테크",
@@ -121,8 +121,8 @@
       "lang": "ko",
       "titleKo": "",
       "summaryKo": "",
-      "summaryEn": "",
-      "titleEn": "",
+      "summaryEn": "Google DeepMind released Gemini Helium, a mid-tier model for large-scale work, coding and AI agents that tied Claude Opus 5.5 on an intelligence index at a third of the cost. It also powers Gemini Agent in Korea.",
+      "titleEn": "Google Launches Gemini Helium, Matching Claude Opus 5.5 at One-Third the Cost",
       "tags": [
         "빅테크",
         "출시·발표"
@@ -139,8 +139,8 @@
       "lang": "ko",
       "titleKo": "",
       "summaryKo": "",
-      "summaryEn": "",
-      "titleEn": "",
+      "summaryEn": "Korean researchers found an inverted-U relationship between AI model license openness and market concentration. Korean AI firms are using permissive licenses to expand into the global AI ecosystem.",
+      "titleEn": "Study Finds Inverted-U Link Between AI Model Openness and Market Concentration as Korean AI Firms Race for Ecosystems",
       "tags": [
         "정책·법·보안"
       ],
@@ -156,8 +156,8 @@
       "lang": "ko",
       "titleKo": "",
       "summaryKo": "",
-      "summaryEn": "",
-      "titleEn": "",
+      "summaryEn": "Google's Earth AI pre-classified 15 of 18 new Ebola areas in the DR Congo as high-risk under its Outbreak Resilience program; WHO used it to finish weeks of risk analysis in minutes.",
+      "titleEn": "Google AI Flagged 15 of 18 New Ebola Outbreak Areas in Advance, Cutting Weeks of Analysis to Minutes",
       "tags": [
         "빅테크"
       ],

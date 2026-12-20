@@ -1,0 +1,133 @@
+{
+  "date": "2026-12-20",
+  "updatedAt": "2026-12-20T09:38+09:00",
+  "global": [
+    {
+      "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
+      "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
+      "source": "TechCrunch",
+      "sourceId": "techcrunch",
+      "publishedAt": "2026-12-19T20:05:57+00:00",
+      "summary": "Anthropic said, \"We expect this approach to be unpopular.\"",
+      "lang": "en",
+      "titleKo": "",
+      "summaryKo": "",
+      "summaryEn": "Anthropic said, \"We expect this approach to be unpopular.\"",
+      "titleEn": "",
+      "tags": [
+        "빅테크",
+        "마케팅 영향"
+      ],
+      "score": 9.5
+    },
+    {
+      "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
+      "source": "Google AI Blog",
+      "sourceId": "google-ai-blog",
+      "publishedAt": "2026-12-18T16:00:00+00:00",
+      "summary": "Collage of 2026 research visuals, including a robot in a kitchen, a hummingbird, and tiles for Gemini Neon and Gemma 4.",
+      "lang": "en",
+      "titleKo": "구글 2026 결산: 에이전트 시대를 연 연구 성과",
+      "summaryKo": "구글이 '에이전트 시대'를 주제로 2026년 연구 성과를 정리했습니다. 주방 로봇, Gemini Neon, Gemma 4 등이 소개됩니다.",
+      "summaryEn": "Google reviews its 2026 research breakthroughs for the agentic era, with highlights including a kitchen robot, Gemini Neon and Gemma 4.",
+      "titleEn": "",
+      "tags": [
+        "빅테크",
+        "마케팅 영향"
+      ],
+      "score": 7.5
+    },
+    {
+      "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+      "url": "https://openai.com/index/human-oversight-of-ai-research",
+      "source": "OpenAI Blog",
+      "sourceId": "openai-blog",
+      "publishedAt": "2026-12-18T11:30:00+00:00",
+      "summary": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
+      "lang": "en",
+      "titleKo": "OpenAI, 에이전트가 수행하는 AI 연구에서 사람의 감독 수준 측정",
+      "summaryKo": "OpenAI가 Codex가 실험을 설계하며 내리는 결정을 추적하고, 연구자가 이를 얼마나 자주 알아차리는지 측정해 AI 연구에서 사람의 감독 수준을 평가했습니다.",
+      "summaryEn": "OpenAI measured human oversight in AI research by tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
+      "titleEn": "",
+      "tags": [
+        "빅테크",
+        "마케팅 영향"
+      ],
+      "score": 7.5
+    },
+    {
+      "title": "Introducing GPT-Live-1.2 with full-duplex video",
+      "url": "https://openai.com/index/introducing-gpt-live-1-2",
+      "source": "OpenAI Blog",
+      "sourceId": "openai-blog",
+      "publishedAt": "2026-12-18T08:00:00+00:00",
+      "summary": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
+      "lang": "en",
+      "titleKo": "OpenAI, 전이중 영상 대화 지원 'GPT-Live-1.2' 공개",
+      "summaryKo": "GPT-Live-1.2가 ChatGPT와 OpenAI API에 전이중 영상 기능을 제공합니다. 사용자가 공유하는 화면을 보면서 동시에 듣고 실시간으로 답합니다.",
+      "summaryEn": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API, seeing what users share while listening and responding in real time.",
+      "titleEn": "",
+      "tags": [
+        "빅테크",
+        "출시·발표"
+      ],
+      "score": 6.0
+    },
+    {
+      "title": "Into the Omniverse: How Developers Turn Ideas Into Simulations With Frontier AI Agents",
+      "url": "https://blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents/",
+      "source": "NVIDIA Blog",
+      "sourceId": "nvidia-blog",
+      "publishedAt": "2026-12-17T17:00:35+00:00",
+      "summary": "Turning a simulation idea into a working application means assembling assets, connecting physics and rendering, and checking that the scene behaves as intended. Developer",
+      "lang": "en",
+      "titleKo": "엔비디아, 프런티어 AI 에이전트로 시뮬레이션을 만드는 개발자들",
+      "summaryKo": "개발자들이 프런티어 AI 모델과 엔비디아 옴니버스 라이브러리를 결합해 에셋 구성, 물리·렌더링 연결, 검증까지 시뮬레이션 제작을 AI 에이전트에 맡기고 있다.",
+      "summaryEn": "Developers are combining frontier AI models with NVIDIA Omniverse libraries, directing AI agents to assemble assets, connect physics and rendering, and check simulations.",
+      "titleEn": "",
+      "tags": [
+        "빅테크"
+      ],
+      "score": 5.0
+    }
+  ],
+  "korea": [
+    {
+      "title": "MS, AI 위협에 양자내성암호 전환 2년 앞당겨...빅테크 잇따라 일정 단축",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218646",
+      "source": "AI타임스",
+      "sourceId": "aitimes",
+      "publishedAt": "2026-12-19T20:22:01+00:00",
+      "summary": "마이크로소프트(MS)가 핵심 제품과 서비스의 양자내성암호 전환 시점을 2029년에서 내년 말로 2년 앞당겼다. AI가 기존 암호 체계의 취약점을 잇달아 발견하면서 당초 양자컴퓨터의 등장에 대비해 추",
+      "lang": "ko",
+      "titleKo": "",
+      "summaryKo": "",
+      "summaryEn": "",
+      "titleEn": "",
+      "tags": [
+        "빅테크",
+        "정책·법·보안"
+      ],
+      "score": 7.0
+    },
+    {
+      "title": "머스크, 오픈AI처럼 '루프 트랜스포머' 도입...다음달 그록 4.9 출시",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218647",
+      "source": "AI타임스",
+      "sourceId": "aitimes",
+      "publishedAt": "2026-12-19T20:05:35+00:00",
+      "summary": "일론 머스크 CEO의 스페이스X가 오픈AI도 도입한 것으로 알려진 '루프 트랜스포머(Looped Transformer)'를 차세대 AI 모델에 적용했다. 동일한 신경망을 반복해서 사용하는 방식으로,",
+      "lang": "ko",
+      "titleKo": "",
+      "summaryKo": "",
+      "summaryEn": "",
+      "titleEn": "",
+      "tags": [
+        "빅테크",
+        "출시·발표"
+      ],
+      "score": 7.0
+    }
+  ]
+}

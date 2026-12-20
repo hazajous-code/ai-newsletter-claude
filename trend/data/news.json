@@ -1,6 +1,6 @@
 {
   "date": "2026-12-20",
-  "updatedAt": "2026-12-20T09:38+09:00",
+  "updatedAt": "2026-12-20T10:57+09:00",
   "global": [
     {
       "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
@@ -10,9 +10,9 @@
       "publishedAt": "2026-12-19T20:05:57+00:00",
       "summary": "Anthropic said, \"We expect this approach to be unpopular.\"",
       "lang": "en",
-      "titleKo": "",
-      "summaryKo": "",
-      "summaryEn": "Anthropic said, \"We expect this approach to be unpopular.\"",
+      "titleKo": "Anthropic의 AI 연구 제한, 안전 때문인가 경쟁사 견제인가",
+      "summaryKo": "Anthropic의 AI 연구 제한이 안전을 위한 것인지 경쟁사를 견제하려는 것인지 짚는다. Anthropic은 이 방식이 환영받지 못할 것으로 예상한다고 밝혔다.",
+      "summaryEn": "TechCrunch asks whether Anthropic's restrictions on AI research are about safety or holding back competitors. Anthropic said, \"We expect this approach to be unpopular.\"",
       "titleEn": "",
       "tags": [
         "빅테크",
@@ -103,8 +103,8 @@
       "lang": "ko",
       "titleKo": "",
       "summaryKo": "",
-      "summaryEn": "",
-      "titleEn": "",
+      "summaryEn": "Microsoft will apply hybrid post-quantum cryptography to core products and services by end of 2027, two years ahead of its 2029 target, as AI keeps exposing flaws in existing encryption.",
+      "titleEn": "Microsoft Moves Post-Quantum Cryptography Deadline Up Two Years Amid AI Threats; Big Tech Follows Suit",
       "tags": [
         "빅테크",
         "정책·법·보안"
@@ -121,8 +121,8 @@
       "lang": "ko",
       "titleKo": "",
       "summaryKo": "",
-      "summaryEn": "",
-      "titleEn": "",
+      "summaryEn": "Musk said Grok 4.8 launches next week and Grok 4.9, using a looped transformer that reuses the same network to boost reasoning, follows in 3-4 weeks with 1.8 trillion parameters, up from 1.7 trillion.",
+      "titleEn": "Musk Adopts OpenAI-Style 'Looped Transformer'; Grok 4.9 Coming Next Month",
       "tags": [
         "빅테크",
         "출시·발표"

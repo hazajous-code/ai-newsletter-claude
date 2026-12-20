@@ -3036,5 +3036,18 @@
   "https://www.aitimes.com/news/articleView.html?idxno=218603": {
     "titleEn": "Google AI Flagged 15 of 18 New Ebola Outbreak Areas in Advance, Cutting Weeks of Analysis to Minutes",
     "summaryEn": "Google's Earth AI pre-classified 15 of 18 new Ebola areas in the DR Congo as high-risk under its Outbreak Resilience program; WHO used it to finish weeks of risk analysis in minutes."
+  },
+  "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/": {
+    "titleKo": "Anthropic의 AI 연구 제한, 안전 때문인가 경쟁사 견제인가",
+    "summaryKo": "Anthropic의 AI 연구 제한이 안전을 위한 것인지 경쟁사를 견제하려는 것인지 짚는다. Anthropic은 이 방식이 환영받지 못할 것으로 예상한다고 밝혔다.",
+    "summaryEn": "TechCrunch asks whether Anthropic's restrictions on AI research are about safety or holding back competitors. Anthropic said, \"We expect this approach to be unpopular.\""
+  },
+  "https://www.aitimes.com/news/articleView.html?idxno=218646": {
+    "titleEn": "Microsoft Moves Post-Quantum Cryptography Deadline Up Two Years Amid AI Threats; Big Tech Follows Suit",
+    "summaryEn": "Microsoft will apply hybrid post-quantum cryptography to core products and services by end of 2027, two years ahead of its 2029 target, as AI keeps exposing flaws in existing encryption."
+  },
+  "https://www.aitimes.com/news/articleView.html?idxno=218647": {
+    "titleEn": "Musk Adopts OpenAI-Style 'Looped Transformer'; Grok 4.9 Coming Next Month",
+    "summaryEn": "Musk said Grok 4.8 launches next week and Grok 4.9, using a looped transformer that reuses the same network to boost reasoning, follows in 3-4 weeks with 1.8 trillion parameters, up from 1.7 trillion."
   }
 }

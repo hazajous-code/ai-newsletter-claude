@@ -1,24 +1,23 @@
 {
-  "date": "2026-12-20",
-  "updatedAt": "2026-12-20T10:57+09:00",
+  "date": "2026-12-21",
+  "updatedAt": "2026-12-21T10:02+09:00",
   "global": [
     {
-      "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
-      "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
-      "source": "TechCrunch",
-      "sourceId": "techcrunch",
-      "publishedAt": "2026-12-19T20:05:57+00:00",
-      "summary": "Anthropic said, \"We expect this approach to be unpopular.\"",
+      "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
+      "source": "The Verge",
+      "sourceId": "the-verge",
+      "publishedAt": "2026-12-20T11:59:15+00:00",
+      "summary": "OpenAI says it has solved one of mathematics' most fiendish open problems, overcoming a challenge that has eluded some of the world's best mathematicians for decades. If ",
       "lang": "en",
-      "titleKo": "Anthropic의 AI 연구 제한, 안전 때문인가 경쟁사 견제인가",
-      "summaryKo": "Anthropic의 AI 연구 제한이 안전을 위한 것인지 경쟁사를 견제하려는 것인지 짚는다. Anthropic은 이 방식이 환영받지 못할 것으로 예상한다고 밝혔다.",
-      "summaryEn": "TechCrunch asks whether Anthropic's restrictions on AI research are about safety or holding back competitors. Anthropic said, \"We expect this approach to be unpopular.\"",
+      "titleKo": "",
+      "summaryKo": "",
+      "summaryEn": "OpenAI says it has solved one of mathematics' most fiendish open problems, overcoming a challenge that has eluded some of the world's best mathematicians for decades. If verified, it would add to a growing series of grou",
       "titleEn": "",
       "tags": [
-        "빅테크",
-        "마케팅 영향"
+        "빅테크"
       ],
-      "score": 9.5
+      "score": 6.0
     },
     {
       "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
@@ -73,59 +72,76 @@
         "출시·발표"
       ],
       "score": 6.0
-    },
-    {
-      "title": "Into the Omniverse: How Developers Turn Ideas Into Simulations With Frontier AI Agents",
-      "url": "https://blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents/",
-      "source": "NVIDIA Blog",
-      "sourceId": "nvidia-blog",
-      "publishedAt": "2026-12-17T17:00:35+00:00",
-      "summary": "Turning a simulation idea into a working application means assembling assets, connecting physics and rendering, and checking that the scene behaves as intended. Developer",
-      "lang": "en",
-      "titleKo": "엔비디아, 프런티어 AI 에이전트로 시뮬레이션을 만드는 개발자들",
-      "summaryKo": "개발자들이 프런티어 AI 모델과 엔비디아 옴니버스 라이브러리를 결합해 에셋 구성, 물리·렌더링 연결, 검증까지 시뮬레이션 제작을 AI 에이전트에 맡기고 있다.",
-      "summaryEn": "Developers are combining frontier AI models with NVIDIA Omniverse libraries, directing AI agents to assemble assets, connect physics and rendering, and check simulations.",
-      "titleEn": "",
-      "tags": [
-        "빅테크"
-      ],
-      "score": 5.0
     }
   ],
   "korea": [
     {
-      "title": "MS, AI 위협에 양자내성암호 전환 2년 앞당겨...빅테크 잇따라 일정 단축",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218646",
-      "source": "AI타임스",
-      "sourceId": "aitimes",
-      "publishedAt": "2026-12-19T20:22:01+00:00",
-      "summary": "마이크로소프트(MS)가 핵심 제품과 서비스의 양자내성암호 전환 시점을 2029년에서 내년 말로 2년 앞당겼다. AI가 기존 암호 체계의 취약점을 잇달아 발견하면서 당초 양자컴퓨터의 등장에 대비해 추",
+      "title": "삼성전자, CES 2027서 차세대 AI TV 예고…'더 퍼스트 룩' 영상 공개",
+      "url": "https://www.etnews.com/20261221000006",
+      "source": "전자신문",
+      "sourceId": "etnews",
+      "publishedAt": "2026-12-20T23:24:54+00:00",
+      "summary": "삼성전자가 내년 1월 열리는 CES 2027에서 차세대 TV 출시를 예고했다. 삼성전자는 21일 'TV의 다음 시대를 열다(The next era of TV begins)'를 주제로 한 '더 퍼스트",
       "lang": "ko",
       "titleKo": "",
       "summaryKo": "",
-      "summaryEn": "Microsoft will apply hybrid post-quantum cryptography to core products and services by end of 2027, two years ahead of its 2029 target, as AI keeps exposing flaws in existing encryption.",
-      "titleEn": "Microsoft Moves Post-Quantum Cryptography Deadline Up Two Years Amid AI Threats; Big Tech Follows Suit",
+      "summaryEn": "",
+      "titleEn": "",
       "tags": [
         "빅테크",
-        "정책·법·보안"
+        "출시·발표"
       ],
       "score": 7.0
     },
     {
-      "title": "머스크, 오픈AI처럼 '루프 트랜스포머' 도입...다음달 그록 4.9 출시",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218647",
-      "source": "AI타임스",
-      "sourceId": "aitimes",
-      "publishedAt": "2026-12-19T20:05:35+00:00",
-      "summary": "일론 머스크 CEO의 스페이스X가 오픈AI도 도입한 것으로 알려진 '루프 트랜스포머(Looped Transformer)'를 차세대 AI 모델에 적용했다. 동일한 신경망을 반복해서 사용하는 방식으로,",
+      "title": "보안 점검용 AI 도구가 해킹 무기로…글로벌 보안업계 비상",
+      "url": "https://www.etnews.com/20261221000001",
+      "source": "전자신문",
+      "sourceId": "etnews",
+      "publishedAt": "2026-12-20T21:03:06+00:00",
+      "summary": "기업의 보안 취약점을 찾아내기 위해 개발된 인공지능(AI) 해킹 도구가 사이버 범죄의 주요 수단으로 자리 잡은 것으로 확인됐다. 오픈소스로 공개된 AI 침투 테스트 도구가 해커들 사이에서 빠르게 확",
       "lang": "ko",
       "titleKo": "",
       "summaryKo": "",
-      "summaryEn": "Musk said Grok 4.8 launches next week and Grok 4.9, using a looped transformer that reuses the same network to boost reasoning, follows in 3-4 weeks with 1.8 trillion parameters, up from 1.7 trillion.",
-      "titleEn": "Musk Adopts OpenAI-Style 'Looped Transformer'; Grok 4.9 Coming Next Month",
+      "summaryEn": "",
+      "titleEn": "",
+      "tags": [
+        "정책·법·보안"
+      ],
+      "score": 5.0
+    },
+    {
+      "title": "앤트로픽, 클로드에 월급 주고 은행 계좌 만들어주는 방안까지 논의",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218666",
+      "source": "AI타임스",
+      "sourceId": "aitimes",
+      "publishedAt": "2026-12-20T19:57:17+00:00",
+      "summary": "앤트로픽 내부에서 AI가 의식을 갖게 된다면 클로드에 월급을 지급하고 은행 계좌를 개설해 주는 방안까지 거론된 것으로 알려졌다. AI가 인간과 동등한 대우를 받을 자격이 있는지, 이를 개발한 기업은",
+      "lang": "ko",
+      "titleKo": "",
+      "summaryKo": "",
+      "summaryEn": "",
+      "titleEn": "",
+      "tags": [
+        "빅테크"
+      ],
+      "score": 6.0
+    },
+    {
+      "title": "오픈AI, 연구·안전 조직 통합 5개월 만에 철회...기술 기밀·안전 검증 놓고 갈등",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218663",
+      "source": "AI타임스",
+      "sourceId": "aitimes",
+      "publishedAt": "2026-12-20T18:40:38+00:00",
+      "summary": "오픈AI가 모델 개발 초기부터 안전 연구진을 참여시키기 위해 통합했던 연구·안전 조직을 5개월 만에 다시 분리했다. AI 에이전트의 통제 이탈과 핵심 기술 유출 의혹을 잇달아 겪으며 불거진 내부 갈",
+      "lang": "ko",
+      "titleKo": "",
+      "summaryKo": "",
+      "summaryEn": "",
+      "titleEn": "",
       "tags": [
         "빅테크",
-        "출시·발표"
+        "정책·법·보안"
       ],
       "score": 7.0
     }

@@ -3049,5 +3049,26 @@
   "https://www.aitimes.com/news/articleView.html?idxno=218647": {
     "titleEn": "Musk Adopts OpenAI-Style 'Looped Transformer'; Grok 4.9 Coming Next Month",
     "summaryEn": "Musk said Grok 4.8 launches next week and Grok 4.9, using a looped transformer that reuses the same network to boost reasoning, follows in 3-4 weeks with 1.8 trillion parameters, up from 1.7 trillion."
+  },
+  "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem": {
+    "titleKo": "OpenAI, 또 하나의 밀레니엄 난제 풀었다고 주장",
+    "summaryKo": "OpenAI가 수십 년간 세계적 수학자들도 풀지 못한 수학 난제 하나를 해결했다고 밝혔다. 검증되면 수학계를 뒤흔든 AI 성과가 하나 더 추가된다.",
+    "summaryEn": "OpenAI says it has solved a mathematics problem that eluded top mathematicians for decades. If verified, it would add to a growing series of AI achievements that have upended the field."
+  },
+  "https://www.etnews.com/20261221000006": {
+    "titleEn": "Samsung Teases Next-Gen AI TV for CES 2027 With 'The First Look' Video",
+    "summaryEn": "Samsung Electronics released a 27-second teaser for 'The First Look 2027' under the theme 'The next era of TV begins,' previewing new TVs at CES 2027 and tracing 50 years of its TV history."
+  },
+  "https://www.etnews.com/20261221000001": {
+    "titleEn": "AI Security-Testing Tools Turned Into Hacking Weapons, Alarming Global Security Industry",
+    "summaryEn": "Per the WSJ, 'Artex,' an open-source AI penetration-testing tool built by a researcher at Chinese firm ThreatBook, is being used in cyberattacks worldwide, letting non-experts run large-scale attacks."
+  },
+  "https://www.aitimes.com/news/articleView.html?idxno=218666": {
+    "titleEn": "Anthropic Staff Discussed Paying Claude a Salary and Opening a Bank Account for It",
+    "summaryEn": "The FT reports Anthropic employees discussed hypothetical scenarios treating a future, possibly conscious Claude as equal to human colleagues, including paying it a salary and opening a bank account."
+  },
+  "https://www.aitimes.com/news/articleView.html?idxno=218663": {
+    "titleEn": "OpenAI Reverses Research-Safety Merger After Five Months Amid Internal Conflict",
+    "summaryEn": "Per the WSJ, OpenAI moved its AI safety team back under Chief Research Officer Mark Chen, undoing a July merger of research and safety under VP Mia Glaese after internal conflicts."
   }
 }

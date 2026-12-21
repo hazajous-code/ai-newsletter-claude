@@ -1,6 +1,6 @@
 {
   "date": "2026-12-21",
-  "updatedAt": "2026-12-21T10:02+09:00",
+  "updatedAt": "2026-12-21T10:52+09:00",
   "global": [
     {
       "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
@@ -10,9 +10,9 @@
       "publishedAt": "2026-12-20T11:59:15+00:00",
       "summary": "OpenAI says it has solved one of mathematics' most fiendish open problems, overcoming a challenge that has eluded some of the world's best mathematicians for decades. If ",
       "lang": "en",
-      "titleKo": "",
-      "summaryKo": "",
-      "summaryEn": "OpenAI says it has solved one of mathematics' most fiendish open problems, overcoming a challenge that has eluded some of the world's best mathematicians for decades. If verified, it would add to a growing series of grou",
+      "titleKo": "OpenAI, 또 하나의 밀레니엄 난제 풀었다고 주장",
+      "summaryKo": "OpenAI가 수십 년간 세계적 수학자들도 풀지 못한 수학 난제 하나를 해결했다고 밝혔다. 검증되면 수학계를 뒤흔든 AI 성과가 하나 더 추가된다.",
+      "summaryEn": "OpenAI says it has solved a mathematics problem that eluded top mathematicians for decades. If verified, it would add to a growing series of AI achievements that have upended the field.",
       "titleEn": "",
       "tags": [
         "빅테크"
@@ -85,8 +85,8 @@
       "lang": "ko",
       "titleKo": "",
       "summaryKo": "",
-      "summaryEn": "",
-      "titleEn": "",
+      "summaryEn": "Samsung Electronics released a 27-second teaser for 'The First Look 2027' under the theme 'The next era of TV begins,' previewing new TVs at CES 2027 and tracing 50 years of its TV history.",
+      "titleEn": "Samsung Teases Next-Gen AI TV for CES 2027 With 'The First Look' Video",
       "tags": [
         "빅테크",
         "출시·발표"
@@ -103,8 +103,8 @@
       "lang": "ko",
       "titleKo": "",
       "summaryKo": "",
-      "summaryEn": "",
-      "titleEn": "",
+      "summaryEn": "Per the WSJ, 'Artex,' an open-source AI penetration-testing tool built by a researcher at Chinese firm ThreatBook, is being used in cyberattacks worldwide, letting non-experts run large-scale attacks.",
+      "titleEn": "AI Security-Testing Tools Turned Into Hacking Weapons, Alarming Global Security Industry",
       "tags": [
         "정책·법·보안"
       ],
@@ -120,8 +120,8 @@
       "lang": "ko",
       "titleKo": "",
       "summaryKo": "",
-      "summaryEn": "",
-      "titleEn": "",
+      "summaryEn": "The FT reports Anthropic employees discussed hypothetical scenarios treating a future, possibly conscious Claude as equal to human colleagues, including paying it a salary and opening a bank account.",
+      "titleEn": "Anthropic Staff Discussed Paying Claude a Salary and Opening a Bank Account for It",
       "tags": [
         "빅테크"
       ],
@@ -137,8 +137,8 @@
       "lang": "ko",
       "titleKo": "",
       "summaryKo": "",
-      "summaryEn": "",
-      "titleEn": "",
+      "summaryEn": "Per the WSJ, OpenAI moved its AI safety team back under Chief Research Officer Mark Chen, undoing a July merger of research and safety under VP Mia Glaese after internal conflicts.",
+      "titleEn": "OpenAI Reverses Research-Safety Merger After Five Months Amid Internal Conflict",
       "tags": [
         "빅테크",
         "정책·법·보안"

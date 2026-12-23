@@ -1,0 +1,184 @@
+{
+  "date": "2026-12-23",
+  "updatedAt": "2026-12-23T11:04+09:00",
+  "global": [
+    {
+      "title": "Friend’s AI pendant now does errands — for a whopping $999 a month",
+      "url": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
+      "source": "TechCrunch",
+      "sourceId": "techcrunch",
+      "publishedAt": "2026-12-22T21:13:30+00:00",
+      "summary": "The AI companion is adding web browsing and shopping capabilities, as the startup shifts to a premium subscription model.",
+      "lang": "en",
+      "titleKo": "",
+      "summaryKo": "",
+      "summaryEn": "The AI companion is adding web browsing and shopping capabilities, as the startup shifts to a premium subscription model.",
+      "titleEn": "",
+      "tags": [
+        "마케팅 영향"
+      ],
+      "score": 6.5
+    },
+    {
+      "title": "Mathematicians challenge OpenAI to show its receipts",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize",
+      "source": "The Verge",
+      "sourceId": "the-verge",
+      "publishedAt": "2026-12-22T19:43:10+00:00",
+      "summary": "OpenAI and Anthropic claim to have solved some of the biggest mathematics problems in the world. But they seem reluctant to follow the field's cardinal rule - \"show your ",
+      "lang": "en",
+      "titleKo": "",
+      "summaryKo": "",
+      "summaryEn": "OpenAI and Anthropic claim to have solved some of the biggest mathematics problems in the world. But they seem reluctant to follow the field's cardinal rule - \"show your work,\" a basic step that any serious practitioner ",
+      "titleEn": "",
+      "tags": [
+        "빅테크"
+      ],
+      "score": 6.0
+    },
+    {
+      "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+      "url": "https://openai.com/index/chatgpt-financial-services-updates",
+      "source": "OpenAI Blog",
+      "sourceId": "openai-blog",
+      "publishedAt": "2026-12-22T19:00:00+00:00",
+      "summary": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financia",
+      "lang": "en",
+      "titleKo": "",
+      "summaryKo": "",
+      "summaryEn": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
+      "titleEn": "",
+      "tags": [
+        "빅테크",
+        "출시·발표"
+      ],
+      "score": 7.0
+    },
+    {
+      "title": "There’s Good News and Bad News in Anthropic’s New Open-Source Patch Report",
+      "url": "https://www.wired.com/story/theres-good-news-and-bad-news-in-anthropics-new-open-source-patch-report/",
+      "source": "WIRED",
+      "sourceId": "wired",
+      "publishedAt": "2026-12-22T18:00:43+00:00",
+      "summary": "Anthropic’s Claude is getting better at writing decent patches for software vulnerabilities, not just finding bugs. But the latest numbers show defenders are still overwh",
+      "lang": "en",
+      "titleKo": "",
+      "summaryKo": "",
+      "summaryEn": "Anthropic’s Claude is getting better at writing decent patches for software vulnerabilities, not just finding bugs. But the latest numbers show defenders are still overwhelmed by flaws.",
+      "titleEn": "",
+      "tags": [
+        "빅테크"
+      ],
+      "score": 6.0
+    },
+    {
+      "title": "Bringing real-time security oversight to AI agents",
+      "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+      "source": "Google DeepMind Blog",
+      "sourceId": "google-deepmind",
+      "publishedAt": "2026-12-22T14:02:46+00:00",
+      "summary": "An early assessment of Google DeepMind’s built-in security oversight agent.",
+      "lang": "en",
+      "titleKo": "",
+      "summaryKo": "",
+      "summaryEn": "An early assessment of Google DeepMind’s built-in security oversight agent.",
+      "titleEn": "",
+      "tags": [
+        "빅테크",
+        "정책·법·보안"
+      ],
+      "score": 7.0
+    },
+    {
+      "title": "An update on OpenAI’s approach to safety cases",
+      "url": "https://openai.com/index/openai-safety-cases-update",
+      "source": "OpenAI Blog",
+      "sourceId": "openai-blog",
+      "publishedAt": "2026-12-22T12:00:00+00:00",
+      "summary": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
+      "lang": "en",
+      "titleKo": "",
+      "summaryKo": "",
+      "summaryEn": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
+      "titleEn": "",
+      "tags": [
+        "빅테크",
+        "정책·법·보안"
+      ],
+      "score": 7.0
+    }
+  ],
+  "korea": [
+    {
+      "title": "포스코DX, 사장 직속 AI 조직 신설...내년 대외 사업화",
+      "url": "https://zdnet.co.kr/view/?no=20261223102847",
+      "source": "ZDNet Korea",
+      "sourceId": "zdnet-korea",
+      "publishedAt": "2026-12-23T01:29:36+00:00",
+      "summary": "[지디넷코리아]포스코DX가 사장 직속 인공지능(AI) 전담 조직을 신설하고 내년도 대외 사업화를 추진한다.포스코DX는 심민석 대표 직속으로 '인공지능전환(AX)사업센터'와 '피지컬AI사업추진센터'를",
+      "lang": "ko",
+      "titleKo": "",
+      "summaryKo": "",
+      "summaryEn": "",
+      "titleEn": "",
+      "tags": [
+        "정책·법·보안"
+      ],
+      "score": 5.0
+    },
+    {
+      "title": "현대차그룹, 아틀라스·모셔널 로보택시 티저 공개…CES 2027 '피지컬 AI' 바통 터치",
+      "url": "https://www.etnews.com/20261223000172",
+      "source": "전자신문",
+      "sourceId": "etnews",
+      "publishedAt": "2026-12-23T01:22:07+00:00",
+      "summary": "현대차그룹이 보스턴다이나믹스의 휴머노이드 로봇 '아틀라스'와 모셔널의 아이오닉5 기반 로보택시가 함께 등장하는 마케팅 티저 영상을 23일 공개했다. 새해 1월 'CES 2027'을 앞두고 로보틱스에",
+      "lang": "ko",
+      "titleKo": "",
+      "summaryKo": "",
+      "summaryEn": "",
+      "titleEn": "",
+      "tags": [
+        "빅테크",
+        "마케팅 영향"
+      ],
+      "score": 9.5
+    },
+    {
+      "title": "앤트로픽에 쏟아진 개발자 반발...코드 삭제 제안 역대 최다 반응",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218746",
+      "source": "AI타임스",
+      "sourceId": "aitimes",
+      "publishedAt": "2026-12-22T18:08:06+00:00",
+      "summary": "앤트로픽이 공개한 새로운 프로그래밍 언어의 코드 1327만줄을 모두 삭제하자는 제안이 깃허브에서 역대 최다 반응을 기록했다. 앤트로픽의 소프트웨어 사용 권한을 제한하는 라이선스까지 등장하는 등 최근",
+      "lang": "ko",
+      "titleKo": "",
+      "summaryKo": "",
+      "summaryEn": "",
+      "titleEn": "",
+      "tags": [
+        "빅테크",
+        "정책·법·보안"
+      ],
+      "score": 7.0
+    },
+    {
+      "title": "아마존, 외부 AI 에이전트에 상품 검색 첫 허용...결제는 자사 플랫폼에서",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218748",
+      "source": "AI타임스",
+      "sourceId": "aitimes",
+      "publishedAt": "2026-12-22T17:47:31+00:00",
+      "summary": "외부 AI 에이전트의 접근을 차단해 온 아마존이 개인용 AI 비서 '인스팅트(Instinct)'와 첫 제휴를 맺었다. 외부 AI를 통한 상품 검색과 추천은 허용하되, 실제 구매와 결제는 자사 플랫폼",
+      "lang": "ko",
+      "titleKo": "",
+      "summaryKo": "",
+      "summaryEn": "",
+      "titleEn": "",
+      "tags": [
+        "빅테크",
+        "마케팅 영향"
+      ],
+      "score": 8.5
+    }
+  ]
+}

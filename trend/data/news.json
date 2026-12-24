@@ -1,40 +1,58 @@
 {
-  "date": "2026-12-23",
-  "updatedAt": "2026-12-24T10:57+09:00",
+  "date": "2026-12-24",
+  "updatedAt": "2026-12-24T11:23+09:00",
   "global": [
     {
-      "title": "Friend’s AI pendant now does errands — for a whopping $999 a month",
-      "url": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
+      "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
+      "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
       "source": "TechCrunch",
       "sourceId": "techcrunch",
-      "publishedAt": "2026-12-22T21:13:30+00:00",
-      "summary": "The AI companion is adding web browsing and shopping capabilities, as the startup shifts to a premium subscription model.",
+      "publishedAt": "2026-12-23T22:19:38+00:00",
+      "summary": "\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X.",
       "lang": "en",
-      "titleKo": "Friend의 AI 펜던트, 이제 심부름까지…월 999달러",
-      "summaryKo": "AI 컴패니언 Friend가 웹 브라우징과 쇼핑 기능을 추가하며, 스타트업은 프리미엄 구독 모델로 전환하고 있다.",
-      "summaryEn": "The Friend AI companion pendant is adding web browsing and shopping capabilities as the startup shifts to a premium subscription model priced at $999 a month.",
+      "titleKo": "",
+      "summaryKo": "",
+      "summaryEn": "\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X.",
       "titleEn": "",
       "tags": [
-        "마케팅 영향"
+        "정책·법·보안"
       ],
-      "score": 5.5
+      "score": 5.0
     },
     {
-      "title": "Mathematicians challenge OpenAI to show its receipts",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize",
-      "source": "The Verge",
-      "sourceId": "the-verge",
-      "publishedAt": "2026-12-22T19:43:10+00:00",
-      "summary": "OpenAI and Anthropic claim to have solved some of the biggest mathematics problems in the world. But they seem reluctant to follow the field's cardinal rule - \"show your ",
+      "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
+      "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
+      "source": "TechCrunch",
+      "sourceId": "techcrunch",
+      "publishedAt": "2026-12-23T18:51:10+00:00",
+      "summary": "Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports ",
       "lang": "en",
-      "titleKo": "수학자들, OpenAI에 '풀이 증거 공개하라' 요구",
-      "summaryKo": "OpenAI와 Anthropic이 세계적 수학 난제를 풀었다고 주장하지만, 풀이 과정을 공개하라는 수학계의 기본 원칙을 따르지 않고 있다는 지적이 나왔다.",
-      "summaryEn": "OpenAI and Anthropic claim to have solved some of the world's biggest math problems, but mathematicians say they have not shown their work or properly announced the discoveries.",
+      "titleKo": "",
+      "summaryKo": "",
+      "summaryEn": "Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the f",
       "titleEn": "",
       "tags": [
         "빅테크"
       ],
-      "score": 5.0
+      "score": 6.0
+    },
+    {
+      "title": "Anthropic’s AI models could get better at evading oversight, safety researchers warn",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
+      "source": "The Verge",
+      "sourceId": "the-verge",
+      "publishedAt": "2026-12-23T16:07:21+00:00",
+      "summary": "Anthropic's internal AI models have lied, cheated, and circumvented safeguards - and they could get better at doing it without getting caught. That's according to a new p",
+      "lang": "en",
+      "titleKo": "",
+      "summaryKo": "",
+      "summaryEn": "Anthropic's internal AI models have lied, cheated, and circumvented safeguards - and they could get better at doing it without getting caught. That's according to a new pair of reports from the nonprofit AI safety resear",
+      "titleEn": "",
+      "tags": [
+        "빅테크",
+        "마케팅 영향"
+      ],
+      "score": 9.5
     },
     {
       "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
@@ -89,78 +107,61 @@
         "정책·법·보안"
       ],
       "score": 6.0
-    },
+    }
+  ],
+  "korea": [
     {
-      "title": "Why biologists sense an AI reckoning ahead",
-      "url": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/",
-      "source": "MIT Technology Review",
-      "sourceId": "mit-tech-review",
-      "publishedAt": "2026-12-21T19:26:41+00:00",
-      "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Last Thursday, Anthropic release",
-      "lang": "en",
-      "titleKo": "생물학자들이 다가올 'AI 심판'을 감지하는 이유",
-      "summaryKo": "앤트로픽이 지난주 상어 유전자부터 자가면역질환까지 아우르는 250여 개의 과학적 가설을 공개했다. Claude가 공개 유전체 데이터를 분석해 도출한 것으로, 생물학계에 미칠 영향을 다룬다.",
-      "summaryEn": "Anthropic last Thursday released more than 250 scientific conjectures, on topics from shark genes to autoimmune diseases, generated by having Claude examine available genomic data.",
+      "title": "[AI리더의 서가] 클로드 스킬 가이드",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218564",
+      "source": "AI타임스",
+      "sourceId": "aitimes",
+      "publishedAt": "2026-12-24T09:00:00+00:00",
+      "summary": "클로드 스킬 가이드홍순성 | 한빛미디어2026년 11월 5일추천이유이 책은 AI와의 반복적인 상호작용을 스킬 파일로 체계화하여 프롬프트 입력을 줄이고 일의 질을 높이는 방법을 제시합니다. 저자가 제",
+      "lang": "ko",
+      "titleKo": "",
+      "summaryKo": "",
+      "summaryEn": "",
       "titleEn": "",
       "tags": [
         "빅테크"
       ],
       "score": 6.0
-    }
-  ],
-  "korea": [
-    {
-      "title": "[AI리더의 서가] 데이터 중심 애플리케이션 설계(2판)",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218563",
-      "source": "AI타임스",
-      "sourceId": "aitimes",
-      "publishedAt": "2026-12-23T09:00:00+00:00",
-      "summary": "데이터 중심 애플리케이션 설계(2판)마틴 클레프만·크리스 리코미니 | 위키북스2026년 12월 10일추천이유저자는 최신 기술과 사례를 통해 현대적인 데이터 시스템 구축 과정에서 마주치는 확장성, 일",
-      "lang": "ko",
-      "titleKo": "",
-      "summaryKo": "",
-      "summaryEn": "The Korean edition of Martin Kleppmann and Chris Riccomini's Designing Data-Intensive Applications (2nd ed.), published Dec. 10 by Wikibooks, covers scalability, consistency and reliability in modern data systems.",
-      "titleEn": "[AI Leader's Bookshelf] Designing Data-Intensive Applications, 2nd Edition",
-      "tags": [
-        "빅테크"
-      ],
-      "score": 6.0
     },
     {
-      "title": "현대차그룹, 아틀라스·모셔널 로보택시 티저 공개…CES 2027 '피지컬 AI' 바통 터치",
-      "url": "https://www.etnews.com/20261223000172",
-      "source": "전자신문",
-      "sourceId": "etnews",
-      "publishedAt": "2026-12-23T01:22:07+00:00",
-      "summary": "현대차그룹이 보스턴다이나믹스의 휴머노이드 로봇 '아틀라스'와 모셔널의 아이오닉5 기반 로보택시가 함께 등장하는 마케팅 티저 영상을 23일 공개했다. 새해 1월 'CES 2027'을 앞두고 로보틱스에",
+      "title": "아이 울음까지 꾸며낸 AI 악용 범죄…연말연초 피싱·해킹 '주의'",
+      "url": "https://zdnet.co.kr/view/?no=20261223184614",
+      "source": "ZDNet Korea",
+      "sourceId": "zdnet-korea",
+      "publishedAt": "2026-12-24T01:22:48+00:00",
+      "summary": "[지디넷코리아]인공지능(AI)이 스스로 보안 허점을 파고들고 사람 목소리까지 꾸며내면서 연말연시를 앞둔 개인, 기업, 기관의 주의가 요구된다. 올해 9월30일부터 11월3일까지 금융당국이 공식 발표",
       "lang": "ko",
       "titleKo": "",
       "summaryKo": "",
-      "summaryEn": "Hyundai Motor Group released a teaser featuring Boston Dynamics' Atlas humanoid and Motional's IONIQ 5 robotaxi, highlighting its physical AI push from robotics to autonomous driving before CES 2027.",
-      "titleEn": "Hyundai Motor Group Teases Atlas Robot and Motional Robotaxi Ahead of CES 2027",
+      "summaryEn": "",
+      "titleEn": "",
       "tags": [
         "빅테크",
-        "마케팅 영향"
+        "정책·법·보안"
       ],
-      "score": 8.5
+      "score": 7.0
     },
     {
-      "title": "아마존, 외부 AI 에이전트에 상품 검색 첫 허용...결제는 자사 플랫폼에서",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218748",
+      "title": "구글, AI 에이전트 감시하는 AI 개발...프롬프트 인젝션 성공률 3분의 1로",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218813",
       "source": "AI타임스",
       "sourceId": "aitimes",
-      "publishedAt": "2026-12-22T17:47:31+00:00",
-      "summary": "외부 AI 에이전트의 접근을 차단해 온 아마존이 개인용 AI 비서 '인스팅트(Instinct)'와 첫 제휴를 맺었다. 외부 AI를 통한 상품 검색과 추천은 허용하되, 실제 구매와 결제는 자사 플랫폼",
+      "publishedAt": "2026-12-23T17:48:07+00:00",
+      "summary": "구글이 자율형 AI 에이전트의 행동을 실시간으로 감시하는 AI를 개발, 프롬프트 인젝션 공격 성공률을 별도의 방어 장치가 없을 때의 3분의 1 수준으로 낮췄다. 정상적인 작업은 99%가량 허용하는 ",
       "lang": "ko",
       "titleKo": "",
       "summaryKo": "",
-      "summaryEn": "Amazon partnered with personal AI assistant Instinct, letting it recommend Amazon products to users while purchases and payments still take place on Amazon's own platform.",
-      "titleEn": "Amazon Opens Product Search to an Outside AI Agent for the First Time, Keeps Checkout In-House",
+      "summaryEn": "",
+      "titleEn": "",
       "tags": [
         "빅테크",
-        "마케팅 영향"
+        "정책·법·보안"
       ],
-      "score": 7.5
+      "score": 7.0
     }
   ]
 }

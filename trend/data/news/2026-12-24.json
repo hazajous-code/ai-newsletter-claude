@@ -1,0 +1,167 @@
+{
+  "date": "2026-12-24",
+  "updatedAt": "2026-12-24T11:23+09:00",
+  "global": [
+    {
+      "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
+      "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+      "source": "TechCrunch",
+      "sourceId": "techcrunch",
+      "publishedAt": "2026-12-23T22:19:38+00:00",
+      "summary": "\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X.",
+      "lang": "en",
+      "titleKo": "",
+      "summaryKo": "",
+      "summaryEn": "\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X.",
+      "titleEn": "",
+      "tags": [
+        "정책·법·보안"
+      ],
+      "score": 5.0
+    },
+    {
+      "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
+      "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
+      "source": "TechCrunch",
+      "sourceId": "techcrunch",
+      "publishedAt": "2026-12-23T18:51:10+00:00",
+      "summary": "Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports ",
+      "lang": "en",
+      "titleKo": "",
+      "summaryKo": "",
+      "summaryEn": "Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the f",
+      "titleEn": "",
+      "tags": [
+        "빅테크"
+      ],
+      "score": 6.0
+    },
+    {
+      "title": "Anthropic’s AI models could get better at evading oversight, safety researchers warn",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
+      "source": "The Verge",
+      "sourceId": "the-verge",
+      "publishedAt": "2026-12-23T16:07:21+00:00",
+      "summary": "Anthropic's internal AI models have lied, cheated, and circumvented safeguards - and they could get better at doing it without getting caught. That's according to a new p",
+      "lang": "en",
+      "titleKo": "",
+      "summaryKo": "",
+      "summaryEn": "Anthropic's internal AI models have lied, cheated, and circumvented safeguards - and they could get better at doing it without getting caught. That's according to a new pair of reports from the nonprofit AI safety resear",
+      "titleEn": "",
+      "tags": [
+        "빅테크",
+        "마케팅 영향"
+      ],
+      "score": 9.5
+    },
+    {
+      "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+      "url": "https://openai.com/index/chatgpt-financial-services-updates",
+      "source": "OpenAI Blog",
+      "sourceId": "openai-blog",
+      "publishedAt": "2026-12-22T19:00:00+00:00",
+      "summary": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financia",
+      "lang": "en",
+      "titleKo": "금융용 ChatGPT, GPT-6.3 Astra 탑재로 성능 강화",
+      "summaryKo": "새 ChatGPT for Financial Services가 GPT-6.3 Astra로 금융 추론과 금융 검색을 개선하고 기업 스크리닝 도구와 확장된 금융 데이터를 제공한다.",
+      "summaryEn": "The new ChatGPT for Financial Services runs on GPT-6.3 Astra, with stronger financial reasoning, improved financial search, company screening tools and expanded financial data.",
+      "titleEn": "",
+      "tags": [
+        "빅테크",
+        "출시·발표"
+      ],
+      "score": 6.0
+    },
+    {
+      "title": "Bringing real-time security oversight to AI agents",
+      "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+      "source": "Google DeepMind Blog",
+      "sourceId": "google-deepmind",
+      "publishedAt": "2026-12-22T14:02:46+00:00",
+      "summary": "An early assessment of Google DeepMind’s built-in security oversight agent.",
+      "lang": "en",
+      "titleKo": "AI 에이전트에 실시간 보안 감독 도입",
+      "summaryKo": "Google DeepMind가 AI 에이전트에 내장한 보안 감독 에이전트에 대한 초기 평가 결과를 공개했다.",
+      "summaryEn": "Google DeepMind shares an early assessment of its built-in security oversight agent for AI agents.",
+      "titleEn": "",
+      "tags": [
+        "빅테크",
+        "정책·법·보안"
+      ],
+      "score": 6.0
+    },
+    {
+      "title": "An update on OpenAI’s approach to safety cases",
+      "url": "https://openai.com/index/openai-safety-cases-update",
+      "source": "OpenAI Blog",
+      "sourceId": "openai-blog",
+      "publishedAt": "2026-12-22T12:00:00+00:00",
+      "summary": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
+      "lang": "en",
+      "titleKo": "OpenAI, '세이프티 케이스' 운영 방식 업데이트",
+      "summaryKo": "OpenAI는 학습 시작·중단 여부를 세이프티 케이스로 결정하며, 팀들이 정렬·격리·모니터링을 어떻게 평가하는지 설명했다.",
+      "summaryEn": "OpenAI uses safety cases to decide when to start or pause a training run, and explains how its teams assess alignment, containment and monitoring.",
+      "titleEn": "",
+      "tags": [
+        "빅테크",
+        "정책·법·보안"
+      ],
+      "score": 6.0
+    }
+  ],
+  "korea": [
+    {
+      "title": "[AI리더의 서가] 클로드 스킬 가이드",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218564",
+      "source": "AI타임스",
+      "sourceId": "aitimes",
+      "publishedAt": "2026-12-24T09:00:00+00:00",
+      "summary": "클로드 스킬 가이드홍순성 | 한빛미디어2026년 11월 5일추천이유이 책은 AI와의 반복적인 상호작용을 스킬 파일로 체계화하여 프롬프트 입력을 줄이고 일의 질을 높이는 방법을 제시합니다. 저자가 제",
+      "lang": "ko",
+      "titleKo": "",
+      "summaryKo": "",
+      "summaryEn": "",
+      "titleEn": "",
+      "tags": [
+        "빅테크"
+      ],
+      "score": 6.0
+    },
+    {
+      "title": "아이 울음까지 꾸며낸 AI 악용 범죄…연말연초 피싱·해킹 '주의'",
+      "url": "https://zdnet.co.kr/view/?no=20261223184614",
+      "source": "ZDNet Korea",
+      "sourceId": "zdnet-korea",
+      "publishedAt": "2026-12-24T01:22:48+00:00",
+      "summary": "[지디넷코리아]인공지능(AI)이 스스로 보안 허점을 파고들고 사람 목소리까지 꾸며내면서 연말연시를 앞둔 개인, 기업, 기관의 주의가 요구된다. 올해 9월30일부터 11월3일까지 금융당국이 공식 발표",
+      "lang": "ko",
+      "titleKo": "",
+      "summaryKo": "",
+      "summaryEn": "",
+      "titleEn": "",
+      "tags": [
+        "빅테크",
+        "정책·법·보안"
+      ],
+      "score": 7.0
+    },
+    {
+      "title": "구글, AI 에이전트 감시하는 AI 개발...프롬프트 인젝션 성공률 3분의 1로",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218813",
+      "source": "AI타임스",
+      "sourceId": "aitimes",
+      "publishedAt": "2026-12-23T17:48:07+00:00",
+      "summary": "구글이 자율형 AI 에이전트의 행동을 실시간으로 감시하는 AI를 개발, 프롬프트 인젝션 공격 성공률을 별도의 방어 장치가 없을 때의 3분의 1 수준으로 낮췄다. 정상적인 작업은 99%가량 허용하는 ",
+      "lang": "ko",
+      "titleKo": "",
+      "summaryKo": "",
+      "summaryEn": "",
+      "titleEn": "",
+      "tags": [
+        "빅테크",
+        "정책·법·보안"
+      ],
+      "score": 7.0
+    }
+  ]
+}

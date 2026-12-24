@@ -1,6 +1,6 @@
 {
   "date": "2026-12-23",
-  "updatedAt": "2026-12-23T11:04+09:00",
+  "updatedAt": "2026-12-24T10:57+09:00",
   "global": [
     {
       "title": "Friend’s AI pendant now does errands — for a whopping $999 a month",
@@ -10,14 +10,14 @@
       "publishedAt": "2026-12-22T21:13:30+00:00",
       "summary": "The AI companion is adding web browsing and shopping capabilities, as the startup shifts to a premium subscription model.",
       "lang": "en",
-      "titleKo": "",
-      "summaryKo": "",
-      "summaryEn": "The AI companion is adding web browsing and shopping capabilities, as the startup shifts to a premium subscription model.",
+      "titleKo": "Friend의 AI 펜던트, 이제 심부름까지…월 999달러",
+      "summaryKo": "AI 컴패니언 Friend가 웹 브라우징과 쇼핑 기능을 추가하며, 스타트업은 프리미엄 구독 모델로 전환하고 있다.",
+      "summaryEn": "The Friend AI companion pendant is adding web browsing and shopping capabilities as the startup shifts to a premium subscription model priced at $999 a month.",
       "titleEn": "",
       "tags": [
         "마케팅 영향"
       ],
-      "score": 6.5
+      "score": 5.5
     },
     {
       "title": "Mathematicians challenge OpenAI to show its receipts",
@@ -27,14 +27,14 @@
       "publishedAt": "2026-12-22T19:43:10+00:00",
       "summary": "OpenAI and Anthropic claim to have solved some of the biggest mathematics problems in the world. But they seem reluctant to follow the field's cardinal rule - \"show your ",
       "lang": "en",
-      "titleKo": "",
-      "summaryKo": "",
-      "summaryEn": "OpenAI and Anthropic claim to have solved some of the biggest mathematics problems in the world. But they seem reluctant to follow the field's cardinal rule - \"show your work,\" a basic step that any serious practitioner ",
+      "titleKo": "수학자들, OpenAI에 '풀이 증거 공개하라' 요구",
+      "summaryKo": "OpenAI와 Anthropic이 세계적 수학 난제를 풀었다고 주장하지만, 풀이 과정을 공개하라는 수학계의 기본 원칙을 따르지 않고 있다는 지적이 나왔다.",
+      "summaryEn": "OpenAI and Anthropic claim to have solved some of the world's biggest math problems, but mathematicians say they have not shown their work or properly announced the discoveries.",
       "titleEn": "",
       "tags": [
         "빅테크"
       ],
-      "score": 6.0
+      "score": 5.0
     },
     {
       "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
@@ -44,30 +44,13 @@
       "publishedAt": "2026-12-22T19:00:00+00:00",
       "summary": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financia",
       "lang": "en",
-      "titleKo": "",
-      "summaryKo": "",
-      "summaryEn": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
+      "titleKo": "금융용 ChatGPT, GPT-6.3 Astra 탑재로 성능 강화",
+      "summaryKo": "새 ChatGPT for Financial Services가 GPT-6.3 Astra로 금융 추론과 금융 검색을 개선하고 기업 스크리닝 도구와 확장된 금융 데이터를 제공한다.",
+      "summaryEn": "The new ChatGPT for Financial Services runs on GPT-6.3 Astra, with stronger financial reasoning, improved financial search, company screening tools and expanded financial data.",
       "titleEn": "",
       "tags": [
         "빅테크",
         "출시·발표"
-      ],
-      "score": 7.0
-    },
-    {
-      "title": "There’s Good News and Bad News in Anthropic’s New Open-Source Patch Report",
-      "url": "https://www.wired.com/story/theres-good-news-and-bad-news-in-anthropics-new-open-source-patch-report/",
-      "source": "WIRED",
-      "sourceId": "wired",
-      "publishedAt": "2026-12-22T18:00:43+00:00",
-      "summary": "Anthropic’s Claude is getting better at writing decent patches for software vulnerabilities, not just finding bugs. But the latest numbers show defenders are still overwh",
-      "lang": "en",
-      "titleKo": "",
-      "summaryKo": "",
-      "summaryEn": "Anthropic’s Claude is getting better at writing decent patches for software vulnerabilities, not just finding bugs. But the latest numbers show defenders are still overwhelmed by flaws.",
-      "titleEn": "",
-      "tags": [
-        "빅테크"
       ],
       "score": 6.0
     },
@@ -79,15 +62,15 @@
       "publishedAt": "2026-12-22T14:02:46+00:00",
       "summary": "An early assessment of Google DeepMind’s built-in security oversight agent.",
       "lang": "en",
-      "titleKo": "",
-      "summaryKo": "",
-      "summaryEn": "An early assessment of Google DeepMind’s built-in security oversight agent.",
+      "titleKo": "AI 에이전트에 실시간 보안 감독 도입",
+      "summaryKo": "Google DeepMind가 AI 에이전트에 내장한 보안 감독 에이전트에 대한 초기 평가 결과를 공개했다.",
+      "summaryEn": "Google DeepMind shares an early assessment of its built-in security oversight agent for AI agents.",
       "titleEn": "",
       "tags": [
         "빅테크",
         "정책·법·보안"
       ],
-      "score": 7.0
+      "score": 6.0
     },
     {
       "title": "An update on OpenAI’s approach to safety cases",
@@ -97,34 +80,51 @@
       "publishedAt": "2026-12-22T12:00:00+00:00",
       "summary": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
       "lang": "en",
-      "titleKo": "",
-      "summaryKo": "",
-      "summaryEn": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
+      "titleKo": "OpenAI, '세이프티 케이스' 운영 방식 업데이트",
+      "summaryKo": "OpenAI는 학습 시작·중단 여부를 세이프티 케이스로 결정하며, 팀들이 정렬·격리·모니터링을 어떻게 평가하는지 설명했다.",
+      "summaryEn": "OpenAI uses safety cases to decide when to start or pause a training run, and explains how its teams assess alignment, containment and monitoring.",
       "titleEn": "",
       "tags": [
         "빅테크",
         "정책·법·보안"
       ],
-      "score": 7.0
+      "score": 6.0
+    },
+    {
+      "title": "Why biologists sense an AI reckoning ahead",
+      "url": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/",
+      "source": "MIT Technology Review",
+      "sourceId": "mit-tech-review",
+      "publishedAt": "2026-12-21T19:26:41+00:00",
+      "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Last Thursday, Anthropic release",
+      "lang": "en",
+      "titleKo": "생물학자들이 다가올 'AI 심판'을 감지하는 이유",
+      "summaryKo": "앤트로픽이 지난주 상어 유전자부터 자가면역질환까지 아우르는 250여 개의 과학적 가설을 공개했다. Claude가 공개 유전체 데이터를 분석해 도출한 것으로, 생물학계에 미칠 영향을 다룬다.",
+      "summaryEn": "Anthropic last Thursday released more than 250 scientific conjectures, on topics from shark genes to autoimmune diseases, generated by having Claude examine available genomic data.",
+      "titleEn": "",
+      "tags": [
+        "빅테크"
+      ],
+      "score": 6.0
     }
   ],
   "korea": [
     {
-      "title": "포스코DX, 사장 직속 AI 조직 신설...내년 대외 사업화",
-      "url": "https://zdnet.co.kr/view/?no=20261223102847",
-      "source": "ZDNet Korea",
-      "sourceId": "zdnet-korea",
-      "publishedAt": "2026-12-23T01:29:36+00:00",
-      "summary": "[지디넷코리아]포스코DX가 사장 직속 인공지능(AI) 전담 조직을 신설하고 내년도 대외 사업화를 추진한다.포스코DX는 심민석 대표 직속으로 '인공지능전환(AX)사업센터'와 '피지컬AI사업추진센터'를",
+      "title": "[AI리더의 서가] 데이터 중심 애플리케이션 설계(2판)",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218563",
+      "source": "AI타임스",
+      "sourceId": "aitimes",
+      "publishedAt": "2026-12-23T09:00:00+00:00",
+      "summary": "데이터 중심 애플리케이션 설계(2판)마틴 클레프만·크리스 리코미니 | 위키북스2026년 12월 10일추천이유저자는 최신 기술과 사례를 통해 현대적인 데이터 시스템 구축 과정에서 마주치는 확장성, 일",
       "lang": "ko",
       "titleKo": "",
       "summaryKo": "",
-      "summaryEn": "",
-      "titleEn": "",
+      "summaryEn": "The Korean edition of Martin Kleppmann and Chris Riccomini's Designing Data-Intensive Applications (2nd ed.), published Dec. 10 by Wikibooks, covers scalability, consistency and reliability in modern data systems.",
+      "titleEn": "[AI Leader's Bookshelf] Designing Data-Intensive Applications, 2nd Edition",
       "tags": [
-        "정책·법·보안"
+        "빅테크"
       ],
-      "score": 5.0
+      "score": 6.0
     },
     {
       "title": "현대차그룹, 아틀라스·모셔널 로보택시 티저 공개…CES 2027 '피지컬 AI' 바통 터치",
@@ -136,31 +136,13 @@
       "lang": "ko",
       "titleKo": "",
       "summaryKo": "",
-      "summaryEn": "",
-      "titleEn": "",
+      "summaryEn": "Hyundai Motor Group released a teaser featuring Boston Dynamics' Atlas humanoid and Motional's IONIQ 5 robotaxi, highlighting its physical AI push from robotics to autonomous driving before CES 2027.",
+      "titleEn": "Hyundai Motor Group Teases Atlas Robot and Motional Robotaxi Ahead of CES 2027",
       "tags": [
         "빅테크",
         "마케팅 영향"
       ],
-      "score": 9.5
-    },
-    {
-      "title": "앤트로픽에 쏟아진 개발자 반발...코드 삭제 제안 역대 최다 반응",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218746",
-      "source": "AI타임스",
-      "sourceId": "aitimes",
-      "publishedAt": "2026-12-22T18:08:06+00:00",
-      "summary": "앤트로픽이 공개한 새로운 프로그래밍 언어의 코드 1327만줄을 모두 삭제하자는 제안이 깃허브에서 역대 최다 반응을 기록했다. 앤트로픽의 소프트웨어 사용 권한을 제한하는 라이선스까지 등장하는 등 최근",
-      "lang": "ko",
-      "titleKo": "",
-      "summaryKo": "",
-      "summaryEn": "",
-      "titleEn": "",
-      "tags": [
-        "빅테크",
-        "정책·법·보안"
-      ],
-      "score": 7.0
+      "score": 8.5
     },
     {
       "title": "아마존, 외부 AI 에이전트에 상품 검색 첫 허용...결제는 자사 플랫폼에서",
@@ -172,13 +154,13 @@
       "lang": "ko",
       "titleKo": "",
       "summaryKo": "",
-      "summaryEn": "",
-      "titleEn": "",
+      "summaryEn": "Amazon partnered with personal AI assistant Instinct, letting it recommend Amazon products to users while purchases and payments still take place on Amazon's own platform.",
+      "titleEn": "Amazon Opens Product Search to an Outside AI Agent for the First Time, Keeps Checkout In-House",
       "tags": [
         "빅테크",
         "마케팅 영향"
       ],
-      "score": 8.5
+      "score": 7.5
     }
   ]
 }

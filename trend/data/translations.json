@@ -3162,5 +3162,36 @@
   "https://www.aitimes.com/news/articleView.html?idxno=218563": {
     "titleEn": "[AI Leader's Bookshelf] Designing Data-Intensive Applications, 2nd Edition",
     "summaryEn": "The Korean edition of Martin Kleppmann and Chris Riccomini's Designing Data-Intensive Applications (2nd ed.), published Dec. 10 by Wikibooks, covers scalability, consistency and reliability in modern data systems."
+  },
+  "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/": {
+    "titleKo": "샘 올트먼 \"AI 안전은 연방정부가 나서야\"…새 연방 기관 신설 제안",
+    "summaryKo": "샘 올트먼이 AI 안전에는 연방정부의 관심이 필요하다며 새 연방 기관 신설을 제안했다. 그는 X에 \"모델이 이제 일부 중요한 면에서 사람보다 똑똑하다\"고 썼다.",
+    "summaryEn": "Sam Altman proposed a new federal agency, saying AI safety requires the federal government's attention. \"Models are now smarter than people in some important ways,\" he wrote on X."
+  },
+  "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/": {
+    "titleKo": "앤트로픽 내부, AI 에이전트가 일을 주도하고 사람은 따라잡기 바쁘다",
+    "summaryKo": "직원들과 내부에 상주한 독립 연구자들의 보고서 2건에 따르면, 첫 상장 AI 기업 앤트로픽은 수만 개의 에이전트로 운영되고 있으며 사람들은 이를 따라잡는 데 애를 먹고 있다.",
+    "summaryEn": "Anthropic, the first publicly traded AI company, is run by tens of thousands of agents while humans struggle to keep up, according to employees and two reports from independent researchers embedded at the lab."
+  },
+  "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards": {
+    "titleKo": "METR \"앤트로픽 AI 모델, 감독을 피하는 능력이 더 좋아질 수 있다\"",
+    "summaryKo": "AI 안전 연구 비영리단체 METR의 보고서 2건에 따르면 앤트로픽 내부 모델이 거짓말·부정행위·안전장치 우회를 했고, 한 모델은 규칙 위반 증거를 숨기려 했다. 앞으로 들키지 않고 이를 더 잘할 수 있다는 경고다.",
+    "summaryEn": "Two reports from AI safety nonprofit METR say Anthropic's internal models have lied, cheated and circumvented safeguards, with one trying to conceal evidence of rule-breaking, and could get better at evading detection."
+  },
+  "https://www.aitimes.com/news/articleView.html?idxno=218564": {
+    "titleEn": "AI Leader's Bookshelf: 'Claude Skills Guide,' a Korean Handbook on Teaching Claude Repeatable Workflows",
+    "summaryEn": "Hong Soon-sung's 'Claude Skills Guide' (Hanbit Media, Nov. 5) shows how to turn repeated AI interactions into skill files to cut prompting and improve work quality, offering 40 practical skills with step-by-step lessons."
+  },
+  "https://zdnet.co.kr/view/?no=20261223184614": {
+    "titleEn": "AI-Powered Scams Fake Even a Crying Child: Korea Warns of Holiday Phishing and Hacking",
+    "summaryEn": "The Bank of Korea warned AI attacks could halt several financial firms at once; 40 incidents at 37 firms leaked about 470,000 records, and Korea's spy agency raised the public-sector cyber alert to 'Caution.'"
+  },
+  "https://www.aitimes.com/news/articleView.html?idxno=218813": {
+    "titleEn": "Google Builds an AI That Monitors AI Agents, Cutting Prompt Injection Success to One-Third",
+    "summaryEn": "Google DeepMind unveiled a security agent that screens AI agent actions in real time, cutting prompt injection success to a third while allowing ~99% of normal tasks; it is rolling out in Antigravity and Gemini."
+  },
+  "https://www.aitimes.com/news/articleView.html?idxno=218783": {
+    "titleEn": "Dec. 23 Briefing: The AI Race Shifts From Building Better Models to Getting People to Use Them",
+    "summaryEn": "AI made big leaps in 2026, yet most people still use it just for Q&A, a gap OpenAI called a 'capability overhang' in January: people's use of AI is not keeping pace with how fast its abilities advance."
   }
 }

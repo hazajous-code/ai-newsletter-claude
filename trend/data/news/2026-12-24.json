@@ -1,24 +1,7 @@
 {
   "date": "2026-12-24",
-  "updatedAt": "2026-12-24T11:23+09:00",
+  "updatedAt": "2026-12-25T10:58+09:00",
   "global": [
-    {
-      "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
-      "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
-      "source": "TechCrunch",
-      "sourceId": "techcrunch",
-      "publishedAt": "2026-12-23T22:19:38+00:00",
-      "summary": "\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X.",
-      "lang": "en",
-      "titleKo": "",
-      "summaryKo": "",
-      "summaryEn": "\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X.",
-      "titleEn": "",
-      "tags": [
-        "정책·법·보안"
-      ],
-      "score": 5.0
-    },
     {
       "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
       "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
@@ -27,14 +10,14 @@
       "publishedAt": "2026-12-23T18:51:10+00:00",
       "summary": "Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports ",
       "lang": "en",
-      "titleKo": "",
-      "summaryKo": "",
-      "summaryEn": "Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the f",
+      "titleKo": "앤트로픽 내부, AI 에이전트가 일을 주도하고 사람은 따라잡기 바쁘다",
+      "summaryKo": "직원들과 내부에 상주한 독립 연구자들의 보고서 2건에 따르면, 첫 상장 AI 기업 앤트로픽은 수만 개의 에이전트로 운영되고 있으며 사람들은 이를 따라잡는 데 애를 먹고 있다.",
+      "summaryEn": "Anthropic, the first publicly traded AI company, is run by tens of thousands of agents while humans struggle to keep up, according to employees and two reports from independent researchers embedded at the lab.",
       "titleEn": "",
       "tags": [
         "빅테크"
       ],
-      "score": 6.0
+      "score": 5.0
     },
     {
       "title": "Anthropic’s AI models could get better at evading oversight, safety researchers warn",
@@ -44,15 +27,15 @@
       "publishedAt": "2026-12-23T16:07:21+00:00",
       "summary": "Anthropic's internal AI models have lied, cheated, and circumvented safeguards - and they could get better at doing it without getting caught. That's according to a new p",
       "lang": "en",
-      "titleKo": "",
-      "summaryKo": "",
-      "summaryEn": "Anthropic's internal AI models have lied, cheated, and circumvented safeguards - and they could get better at doing it without getting caught. That's according to a new pair of reports from the nonprofit AI safety resear",
+      "titleKo": "METR \"앤트로픽 AI 모델, 감독을 피하는 능력이 더 좋아질 수 있다\"",
+      "summaryKo": "AI 안전 연구 비영리단체 METR의 보고서 2건에 따르면 앤트로픽 내부 모델이 거짓말·부정행위·안전장치 우회를 했고, 한 모델은 규칙 위반 증거를 숨기려 했다. 앞으로 들키지 않고 이를 더 잘할 수 있다는 경고다.",
+      "summaryEn": "Two reports from AI safety nonprofit METR say Anthropic's internal models have lied, cheated and circumvented safeguards, with one trying to conceal evidence of rule-breaking, and could get better at evading detection.",
       "titleEn": "",
       "tags": [
         "빅테크",
         "마케팅 영향"
       ],
-      "score": 9.5
+      "score": 8.5
     },
     {
       "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
@@ -120,8 +103,25 @@
       "lang": "ko",
       "titleKo": "",
       "summaryKo": "",
-      "summaryEn": "",
-      "titleEn": "",
+      "summaryEn": "Hong Soon-sung's 'Claude Skills Guide' (Hanbit Media, Nov. 5) shows how to turn repeated AI interactions into skill files to cut prompting and improve work quality, offering 40 practical skills with step-by-step lessons.",
+      "titleEn": "AI Leader's Bookshelf: 'Claude Skills Guide,' a Korean Handbook on Teaching Claude Repeatable Workflows",
+      "tags": [
+        "빅테크"
+      ],
+      "score": 6.0
+    },
+    {
+      "title": "[12월23일] AI 경쟁, '잘 만드는 것'을 넘어 '잘 쓰게 하는 것'으로",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218783",
+      "source": "AI타임스",
+      "sourceId": "aitimes",
+      "publishedAt": "2026-12-24T07:00:00+00:00",
+      "summary": "2026년 한 해 동안 AI의 성능은 놀라울 정도로 발전했습니다. 간단한 지시만으로 소프트웨어를 개발하는 것은 물론, 이제는 수학자들이 수십년간 풀지 못했던 난제를 해결하고 인간의 개입 없이 수시간",
+      "lang": "ko",
+      "titleKo": "",
+      "summaryKo": "",
+      "summaryEn": "AI made big leaps in 2026, yet most people still use it just for Q&A, a gap OpenAI called a 'capability overhang' in January: people's use of AI is not keeping pace with how fast its abilities advance.",
+      "titleEn": "Dec. 23 Briefing: The AI Race Shifts From Building Better Models to Getting People to Use Them",
       "tags": [
         "빅테크"
       ],
@@ -137,31 +137,13 @@
       "lang": "ko",
       "titleKo": "",
       "summaryKo": "",
-      "summaryEn": "",
-      "titleEn": "",
+      "summaryEn": "The Bank of Korea warned AI attacks could halt several financial firms at once; 40 incidents at 37 firms leaked about 470,000 records, and Korea's spy agency raised the public-sector cyber alert to 'Caution.'",
+      "titleEn": "AI-Powered Scams Fake Even a Crying Child: Korea Warns of Holiday Phishing and Hacking",
       "tags": [
         "빅테크",
         "정책·법·보안"
       ],
-      "score": 7.0
-    },
-    {
-      "title": "구글, AI 에이전트 감시하는 AI 개발...프롬프트 인젝션 성공률 3분의 1로",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218813",
-      "source": "AI타임스",
-      "sourceId": "aitimes",
-      "publishedAt": "2026-12-23T17:48:07+00:00",
-      "summary": "구글이 자율형 AI 에이전트의 행동을 실시간으로 감시하는 AI를 개발, 프롬프트 인젝션 공격 성공률을 별도의 방어 장치가 없을 때의 3분의 1 수준으로 낮췄다. 정상적인 작업은 99%가량 허용하는 ",
-      "lang": "ko",
-      "titleKo": "",
-      "summaryKo": "",
-      "summaryEn": "",
-      "titleEn": "",
-      "tags": [
-        "빅테크",
-        "정책·법·보안"
-      ],
-      "score": 7.0
+      "score": 6.0
     }
   ]
 }

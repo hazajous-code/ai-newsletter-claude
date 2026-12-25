@@ -1,0 +1,202 @@
+{
+  "date": "2026-12-25",
+  "updatedAt": "2026-12-25T11:18+09:00",
+  "global": [
+    {
+      "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
+      "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
+      "source": "TechCrunch",
+      "sourceId": "techcrunch",
+      "publishedAt": "2026-12-24T22:32:42+00:00",
+      "summary": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companio",
+      "lang": "en",
+      "titleKo": "",
+      "summaryKo": "",
+      "summaryEn": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital.",
+      "titleEn": "",
+      "tags": [
+        "빅테크"
+      ],
+      "score": 6.0
+    },
+    {
+      "title": "Popular to-do app Things now works with ChatGPT and Claude",
+      "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
+      "source": "TechCrunch",
+      "sourceId": "techcrunch",
+      "publishedAt": "2026-12-24T15:00:00+00:00",
+      "summary": "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things.",
+      "lang": "en",
+      "titleKo": "",
+      "summaryKo": "",
+      "summaryEn": "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things.",
+      "titleEn": "",
+      "tags": [
+        "빅테크"
+      ],
+      "score": 6.0
+    },
+    {
+      "title": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
+      "source": "The Verge",
+      "sourceId": "the-verge",
+      "publishedAt": "2026-12-24T13:08:03+00:00",
+      "summary": "An unredacted filing in the copyright lawsuit between Entrepreneur magazine and Meta directly quotes Meta employees discussing the risk their AI models posed to the websi",
+      "lang": "en",
+      "titleKo": "",
+      "summaryKo": "",
+      "summaryEn": "An unredacted filing in the copyright lawsuit between Entrepreneur magazine and Meta directly quotes Meta employees discussing the risk their AI models posed to the websites they were being trained on. One admitted that ",
+      "titleEn": "",
+      "tags": [
+        "빅테크",
+        "정책·법·보안"
+      ],
+      "score": 7.0
+    },
+    {
+      "title": "AI is giving people an extreme case of future shock",
+      "url": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
+      "source": "MIT Technology Review",
+      "sourceId": "mit-tech-review",
+      "publishedAt": "2026-12-24T10:00:00+00:00",
+      "summary": "Last August, Louis Hyman, a professor of history at Johns Hopkins University, was at the beach in Ocean City, Maryland, playing with his son. While Hyman rested and enjoy",
+      "lang": "en",
+      "titleKo": "",
+      "summaryKo": "",
+      "summaryEn": "Last August, Louis Hyman, a professor of history at Johns Hopkins University, was at the beach in Ocean City, Maryland, playing with his son. While Hyman rested and enjoyed some quality time, Anthropic’s AI software Clau",
+      "titleEn": "",
+      "tags": [
+        "빅테크"
+      ],
+      "score": 7.0
+    },
+    {
+      "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+      "url": "https://openai.com/index/chatgpt-financial-services-updates",
+      "source": "OpenAI Blog",
+      "sourceId": "openai-blog",
+      "publishedAt": "2026-12-22T19:00:00+00:00",
+      "summary": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financia",
+      "lang": "en",
+      "titleKo": "금융용 ChatGPT, GPT-6.3 Astra 탑재로 성능 강화",
+      "summaryKo": "새 ChatGPT for Financial Services가 GPT-6.3 Astra로 금융 추론과 금융 검색을 개선하고 기업 스크리닝 도구와 확장된 금융 데이터를 제공한다.",
+      "summaryEn": "The new ChatGPT for Financial Services runs on GPT-6.3 Astra, with stronger financial reasoning, improved financial search, company screening tools and expanded financial data.",
+      "titleEn": "",
+      "tags": [
+        "빅테크",
+        "출시·발표"
+      ],
+      "score": 6.0
+    },
+    {
+      "title": "Bringing real-time security oversight to AI agents",
+      "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+      "source": "Google DeepMind Blog",
+      "sourceId": "google-deepmind",
+      "publishedAt": "2026-12-22T14:02:46+00:00",
+      "summary": "An early assessment of Google DeepMind’s built-in security oversight agent.",
+      "lang": "en",
+      "titleKo": "AI 에이전트에 실시간 보안 감독 도입",
+      "summaryKo": "Google DeepMind가 AI 에이전트에 내장한 보안 감독 에이전트에 대한 초기 평가 결과를 공개했다.",
+      "summaryEn": "Google DeepMind shares an early assessment of its built-in security oversight agent for AI agents.",
+      "titleEn": "",
+      "tags": [
+        "빅테크",
+        "정책·법·보안"
+      ],
+      "score": 6.0
+    }
+  ],
+  "korea": [
+    {
+      "title": "오픈AI, 챗GPT·코덱스에 사운드 생성 AI 도입...게임·영상에 음향까지",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218864",
+      "source": "AI타임스",
+      "sourceId": "aitimes",
+      "publishedAt": "2026-12-25T10:28:37+00:00",
+      "summary": "오픈AI가 '챗GPT'와 '코덱스'에 효과음과 배경음악, 음성 등을 생성하는 전용 AI 모델을 도입했다. 게임이나 애니메이션을 제작할 때 화면 속 움직임에 맞춰 여러 소리를 생성하고 배치할 수 있도",
+      "lang": "ko",
+      "titleKo": "",
+      "summaryKo": "",
+      "summaryEn": "",
+      "titleEn": "",
+      "tags": [
+        "빅테크",
+        "출시·발표"
+      ],
+      "score": 7.0
+    },
+    {
+      "title": "오픈AI, 미공개 모델 7종 성능 공개...수면 위로 드러나는 '내부 AI' 경쟁",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218861",
+      "source": "AI타임스",
+      "sourceId": "aitimes",
+      "publishedAt": "2026-12-25T09:45:35+00:00",
+      "summary": "오픈AI가 그동안 외부에 공개하지 않았던 내부 AI 모델 7종의 성능 평가 결과를 공개했다. 앤트로픽에 이어 오픈AI도 내부 모델의 존재와 성능을 잇달아 공개하면서, 일반에 출시된 모델만으로는 주요",
+      "lang": "ko",
+      "titleKo": "",
+      "summaryKo": "",
+      "summaryEn": "",
+      "titleEn": "",
+      "tags": [
+        "빅테크",
+        "출시·발표"
+      ],
+      "score": 7.0
+    },
+    {
+      "title": "오픈AI, 첫 AI 기기 출시 채비…서울서도 마케팅 인력 채용",
+      "url": "https://www.etnews.com/20261225000023",
+      "source": "전자신문",
+      "sourceId": "etnews",
+      "publishedAt": "2026-12-25T01:30:04+00:00",
+      "summary": "오픈AI가 첫 인공지능(AI) 기기 출시를 앞두고 오프라인 판매망 구축을 이끌 인력과 한국 시장을 맡을 하드웨어 마케팅 담당자 채용에 나섰다. 24일(현지시간) 미국 경제매체 비즈니스 인사이더(BI",
+      "lang": "ko",
+      "titleKo": "",
+      "summaryKo": "",
+      "summaryEn": "",
+      "titleEn": "",
+      "tags": [
+        "빅테크",
+        "마케팅 영향"
+      ],
+      "score": 9.5
+    },
+    {
+      "title": "네덜란드 법원, 메타 AI안경 판매 중단 명령…“사생활 침해 우려”",
+      "url": "https://www.etnews.com/20261225000022",
+      "source": "전자신문",
+      "sourceId": "etnews",
+      "publishedAt": "2026-12-25T01:25:35+00:00",
+      "summary": "네덜란드 법원이 사생활 침해를 이유로 자국 내 메타의 인공지능(AI) 안경 판매를 즉각 중단할 것을 명령했다. AI안경을 악용한 이용자뿐만 아니라 개인정보 보호 장치를 충분히 갖추지 않은 기업에도 ",
+      "lang": "ko",
+      "titleKo": "",
+      "summaryKo": "",
+      "summaryEn": "",
+      "titleEn": "",
+      "tags": [
+        "빅테크",
+        "정책·법·보안"
+      ],
+      "score": 7.0
+    },
+    {
+      "title": "월스트리트 출신 데이터 과학자의 도전…AI로 빅테크 뛰어넘었다",
+      "url": "https://zdnet.co.kr/view/?no=20261224183943",
+      "source": "ZDNet Korea",
+      "sourceId": "zdnet-korea",
+      "publishedAt": "2026-12-25T00:30:52+00:00",
+      "summary": "[지디넷코리아]글로벌 인공지능(AI) 미래 예측 벤치마크 ‘포캐스트벤치’ 종합 리더보드에서 구글 딥마인드, 앤트로픽 등 빅테크를 앞지른 국내 금융 AI 스타트업이 있다. 바로 뉴로퓨전으로, 이들이 ",
+      "lang": "ko",
+      "titleKo": "",
+      "summaryKo": "",
+      "summaryEn": "",
+      "titleEn": "",
+      "tags": [
+        "빅테크"
+      ],
+      "score": 6.0
+    }
+  ]
+}

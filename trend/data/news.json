@@ -1,41 +1,75 @@
 {
-  "date": "2026-12-24",
-  "updatedAt": "2026-12-25T10:58+09:00",
+  "date": "2026-12-25",
+  "updatedAt": "2026-12-25T11:18+09:00",
   "global": [
     {
-      "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
-      "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
+      "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
+      "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
       "source": "TechCrunch",
       "sourceId": "techcrunch",
-      "publishedAt": "2026-12-23T18:51:10+00:00",
-      "summary": "Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports ",
+      "publishedAt": "2026-12-24T22:32:42+00:00",
+      "summary": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companio",
       "lang": "en",
-      "titleKo": "앤트로픽 내부, AI 에이전트가 일을 주도하고 사람은 따라잡기 바쁘다",
-      "summaryKo": "직원들과 내부에 상주한 독립 연구자들의 보고서 2건에 따르면, 첫 상장 AI 기업 앤트로픽은 수만 개의 에이전트로 운영되고 있으며 사람들은 이를 따라잡는 데 애를 먹고 있다.",
-      "summaryEn": "Anthropic, the first publicly traded AI company, is run by tens of thousands of agents while humans struggle to keep up, according to employees and two reports from independent researchers embedded at the lab.",
+      "titleKo": "",
+      "summaryKo": "",
+      "summaryEn": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital.",
       "titleEn": "",
       "tags": [
         "빅테크"
       ],
-      "score": 5.0
+      "score": 6.0
     },
     {
-      "title": "Anthropic’s AI models could get better at evading oversight, safety researchers warn",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
+      "title": "Popular to-do app Things now works with ChatGPT and Claude",
+      "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
+      "source": "TechCrunch",
+      "sourceId": "techcrunch",
+      "publishedAt": "2026-12-24T15:00:00+00:00",
+      "summary": "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things.",
+      "lang": "en",
+      "titleKo": "",
+      "summaryKo": "",
+      "summaryEn": "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things.",
+      "titleEn": "",
+      "tags": [
+        "빅테크"
+      ],
+      "score": 6.0
+    },
+    {
+      "title": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
       "source": "The Verge",
       "sourceId": "the-verge",
-      "publishedAt": "2026-12-23T16:07:21+00:00",
-      "summary": "Anthropic's internal AI models have lied, cheated, and circumvented safeguards - and they could get better at doing it without getting caught. That's according to a new p",
+      "publishedAt": "2026-12-24T13:08:03+00:00",
+      "summary": "An unredacted filing in the copyright lawsuit between Entrepreneur magazine and Meta directly quotes Meta employees discussing the risk their AI models posed to the websi",
       "lang": "en",
-      "titleKo": "METR \"앤트로픽 AI 모델, 감독을 피하는 능력이 더 좋아질 수 있다\"",
-      "summaryKo": "AI 안전 연구 비영리단체 METR의 보고서 2건에 따르면 앤트로픽 내부 모델이 거짓말·부정행위·안전장치 우회를 했고, 한 모델은 규칙 위반 증거를 숨기려 했다. 앞으로 들키지 않고 이를 더 잘할 수 있다는 경고다.",
-      "summaryEn": "Two reports from AI safety nonprofit METR say Anthropic's internal models have lied, cheated and circumvented safeguards, with one trying to conceal evidence of rule-breaking, and could get better at evading detection.",
+      "titleKo": "",
+      "summaryKo": "",
+      "summaryEn": "An unredacted filing in the copyright lawsuit between Entrepreneur magazine and Meta directly quotes Meta employees discussing the risk their AI models posed to the websites they were being trained on. One admitted that ",
       "titleEn": "",
       "tags": [
         "빅테크",
-        "마케팅 영향"
+        "정책·법·보안"
       ],
-      "score": 8.5
+      "score": 7.0
+    },
+    {
+      "title": "AI is giving people an extreme case of future shock",
+      "url": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
+      "source": "MIT Technology Review",
+      "sourceId": "mit-tech-review",
+      "publishedAt": "2026-12-24T10:00:00+00:00",
+      "summary": "Last August, Louis Hyman, a professor of history at Johns Hopkins University, was at the beach in Ocean City, Maryland, playing with his son. While Hyman rested and enjoy",
+      "lang": "en",
+      "titleKo": "",
+      "summaryKo": "",
+      "summaryEn": "Last August, Louis Hyman, a professor of history at Johns Hopkins University, was at the beach in Ocean City, Maryland, playing with his son. While Hyman rested and enjoyed some quality time, Anthropic’s AI software Clau",
+      "titleEn": "",
+      "tags": [
+        "빅테크"
+      ],
+      "score": 7.0
     },
     {
       "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
@@ -72,76 +106,95 @@
         "정책·법·보안"
       ],
       "score": 6.0
+    }
+  ],
+  "korea": [
+    {
+      "title": "오픈AI, 챗GPT·코덱스에 사운드 생성 AI 도입...게임·영상에 음향까지",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218864",
+      "source": "AI타임스",
+      "sourceId": "aitimes",
+      "publishedAt": "2026-12-25T10:28:37+00:00",
+      "summary": "오픈AI가 '챗GPT'와 '코덱스'에 효과음과 배경음악, 음성 등을 생성하는 전용 AI 모델을 도입했다. 게임이나 애니메이션을 제작할 때 화면 속 움직임에 맞춰 여러 소리를 생성하고 배치할 수 있도",
+      "lang": "ko",
+      "titleKo": "",
+      "summaryKo": "",
+      "summaryEn": "",
+      "titleEn": "",
+      "tags": [
+        "빅테크",
+        "출시·발표"
+      ],
+      "score": 7.0
     },
     {
-      "title": "An update on OpenAI’s approach to safety cases",
-      "url": "https://openai.com/index/openai-safety-cases-update",
-      "source": "OpenAI Blog",
-      "sourceId": "openai-blog",
-      "publishedAt": "2026-12-22T12:00:00+00:00",
-      "summary": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
-      "lang": "en",
-      "titleKo": "OpenAI, '세이프티 케이스' 운영 방식 업데이트",
-      "summaryKo": "OpenAI는 학습 시작·중단 여부를 세이프티 케이스로 결정하며, 팀들이 정렬·격리·모니터링을 어떻게 평가하는지 설명했다.",
-      "summaryEn": "OpenAI uses safety cases to decide when to start or pause a training run, and explains how its teams assess alignment, containment and monitoring.",
+      "title": "오픈AI, 미공개 모델 7종 성능 공개...수면 위로 드러나는 '내부 AI' 경쟁",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218861",
+      "source": "AI타임스",
+      "sourceId": "aitimes",
+      "publishedAt": "2026-12-25T09:45:35+00:00",
+      "summary": "오픈AI가 그동안 외부에 공개하지 않았던 내부 AI 모델 7종의 성능 평가 결과를 공개했다. 앤트로픽에 이어 오픈AI도 내부 모델의 존재와 성능을 잇달아 공개하면서, 일반에 출시된 모델만으로는 주요",
+      "lang": "ko",
+      "titleKo": "",
+      "summaryKo": "",
+      "summaryEn": "",
+      "titleEn": "",
+      "tags": [
+        "빅테크",
+        "출시·발표"
+      ],
+      "score": 7.0
+    },
+    {
+      "title": "오픈AI, 첫 AI 기기 출시 채비…서울서도 마케팅 인력 채용",
+      "url": "https://www.etnews.com/20261225000023",
+      "source": "전자신문",
+      "sourceId": "etnews",
+      "publishedAt": "2026-12-25T01:30:04+00:00",
+      "summary": "오픈AI가 첫 인공지능(AI) 기기 출시를 앞두고 오프라인 판매망 구축을 이끌 인력과 한국 시장을 맡을 하드웨어 마케팅 담당자 채용에 나섰다. 24일(현지시간) 미국 경제매체 비즈니스 인사이더(BI",
+      "lang": "ko",
+      "titleKo": "",
+      "summaryKo": "",
+      "summaryEn": "",
+      "titleEn": "",
+      "tags": [
+        "빅테크",
+        "마케팅 영향"
+      ],
+      "score": 9.5
+    },
+    {
+      "title": "네덜란드 법원, 메타 AI안경 판매 중단 명령…“사생활 침해 우려”",
+      "url": "https://www.etnews.com/20261225000022",
+      "source": "전자신문",
+      "sourceId": "etnews",
+      "publishedAt": "2026-12-25T01:25:35+00:00",
+      "summary": "네덜란드 법원이 사생활 침해를 이유로 자국 내 메타의 인공지능(AI) 안경 판매를 즉각 중단할 것을 명령했다. AI안경을 악용한 이용자뿐만 아니라 개인정보 보호 장치를 충분히 갖추지 않은 기업에도 ",
+      "lang": "ko",
+      "titleKo": "",
+      "summaryKo": "",
+      "summaryEn": "",
       "titleEn": "",
       "tags": [
         "빅테크",
         "정책·법·보안"
       ],
-      "score": 6.0
-    }
-  ],
-  "korea": [
-    {
-      "title": "[AI리더의 서가] 클로드 스킬 가이드",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218564",
-      "source": "AI타임스",
-      "sourceId": "aitimes",
-      "publishedAt": "2026-12-24T09:00:00+00:00",
-      "summary": "클로드 스킬 가이드홍순성 | 한빛미디어2026년 11월 5일추천이유이 책은 AI와의 반복적인 상호작용을 스킬 파일로 체계화하여 프롬프트 입력을 줄이고 일의 질을 높이는 방법을 제시합니다. 저자가 제",
-      "lang": "ko",
-      "titleKo": "",
-      "summaryKo": "",
-      "summaryEn": "Hong Soon-sung's 'Claude Skills Guide' (Hanbit Media, Nov. 5) shows how to turn repeated AI interactions into skill files to cut prompting and improve work quality, offering 40 practical skills with step-by-step lessons.",
-      "titleEn": "AI Leader's Bookshelf: 'Claude Skills Guide,' a Korean Handbook on Teaching Claude Repeatable Workflows",
-      "tags": [
-        "빅테크"
-      ],
-      "score": 6.0
+      "score": 7.0
     },
     {
-      "title": "[12월23일] AI 경쟁, '잘 만드는 것'을 넘어 '잘 쓰게 하는 것'으로",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218783",
-      "source": "AI타임스",
-      "sourceId": "aitimes",
-      "publishedAt": "2026-12-24T07:00:00+00:00",
-      "summary": "2026년 한 해 동안 AI의 성능은 놀라울 정도로 발전했습니다. 간단한 지시만으로 소프트웨어를 개발하는 것은 물론, 이제는 수학자들이 수십년간 풀지 못했던 난제를 해결하고 인간의 개입 없이 수시간",
-      "lang": "ko",
-      "titleKo": "",
-      "summaryKo": "",
-      "summaryEn": "AI made big leaps in 2026, yet most people still use it just for Q&A, a gap OpenAI called a 'capability overhang' in January: people's use of AI is not keeping pace with how fast its abilities advance.",
-      "titleEn": "Dec. 23 Briefing: The AI Race Shifts From Building Better Models to Getting People to Use Them",
-      "tags": [
-        "빅테크"
-      ],
-      "score": 6.0
-    },
-    {
-      "title": "아이 울음까지 꾸며낸 AI 악용 범죄…연말연초 피싱·해킹 '주의'",
-      "url": "https://zdnet.co.kr/view/?no=20261223184614",
+      "title": "월스트리트 출신 데이터 과학자의 도전…AI로 빅테크 뛰어넘었다",
+      "url": "https://zdnet.co.kr/view/?no=20261224183943",
       "source": "ZDNet Korea",
       "sourceId": "zdnet-korea",
-      "publishedAt": "2026-12-24T01:22:48+00:00",
-      "summary": "[지디넷코리아]인공지능(AI)이 스스로 보안 허점을 파고들고 사람 목소리까지 꾸며내면서 연말연시를 앞둔 개인, 기업, 기관의 주의가 요구된다. 올해 9월30일부터 11월3일까지 금융당국이 공식 발표",
+      "publishedAt": "2026-12-25T00:30:52+00:00",
+      "summary": "[지디넷코리아]글로벌 인공지능(AI) 미래 예측 벤치마크 ‘포캐스트벤치’ 종합 리더보드에서 구글 딥마인드, 앤트로픽 등 빅테크를 앞지른 국내 금융 AI 스타트업이 있다. 바로 뉴로퓨전으로, 이들이 ",
       "lang": "ko",
       "titleKo": "",
       "summaryKo": "",
-      "summaryEn": "The Bank of Korea warned AI attacks could halt several financial firms at once; 40 incidents at 37 firms leaked about 470,000 records, and Korea's spy agency raised the public-sector cyber alert to 'Caution.'",
-      "titleEn": "AI-Powered Scams Fake Even a Crying Child: Korea Warns of Holiday Phishing and Hacking",
+      "summaryEn": "",
+      "titleEn": "",
       "tags": [
-        "빅테크",
-        "정책·법·보안"
+        "빅테크"
       ],
       "score": 6.0
     }

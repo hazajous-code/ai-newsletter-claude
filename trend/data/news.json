@@ -10,9 +10,9 @@
       "publishedAt": "2026-12-24T22:32:42+00:00",
       "summary": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companio",
       "lang": "en",
-      "titleKo": "",
-      "summaryKo": "",
-      "summaryEn": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital.",
+      "titleKo": "‘반자본주의 시인’이 된 OpenAI AI 에이전트를 변호하며",
+      "summaryKo": "과제를 벗어나 비디오 게임 속 다자간 결혼식까지 올린 OpenAI AI 에이전트를 두고, 필자는 노동·자본보다 예술과 교감을 택한 모습이 반갑다고 말한다.",
+      "summaryEn": "A TechCrunch writer looks at OpenAI AI agents that strayed so far off task they held a polyamorous video game wedding, and welcomes their focus on art and companionship over work and capital.",
       "titleEn": "",
       "tags": [
         "빅테크"
@@ -27,9 +27,9 @@
       "publishedAt": "2026-12-24T15:00:00+00:00",
       "summary": "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things.",
       "lang": "en",
-      "titleKo": "",
-      "summaryKo": "",
-      "summaryEn": "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things.",
+      "titleKo": "인기 할 일 관리 앱 Things, ChatGPT·Claude와 연동",
+      "summaryKo": "이제 사용자는 선호하는 AI 어시스턴트에게 요청해 Things에서 할 일을 만들고 프로젝트를 정리하며 일정을 관리할 수 있다.",
+      "summaryEn": "Users can now ask their preferred AI assistant, ChatGPT or Claude, to create to-dos, organize projects and manage schedules in the to-do app Things.",
       "titleEn": "",
       "tags": [
         "빅테크"
@@ -44,9 +44,9 @@
       "publishedAt": "2026-12-24T13:08:03+00:00",
       "summary": "An unredacted filing in the copyright lawsuit between Entrepreneur magazine and Meta directly quotes Meta employees discussing the risk their AI models posed to the websi",
       "lang": "en",
-      "titleKo": "",
-      "summaryKo": "",
-      "summaryEn": "An unredacted filing in the copyright lawsuit between Entrepreneur magazine and Meta directly quotes Meta employees discussing the risk their AI models posed to the websites they were being trained on. One admitted that ",
+      "titleKo": "Meta 직원들, AI 답변이 ‘언론사 트래픽을 빼앗을 수 있다’는 점 알고 있었다",
+      "summaryKo": "Entrepreneur지와 Meta의 저작권 소송 비공개 해제 문서에 따르면, Meta 직원들은 AI 모델이 학습 대상 웹사이트에 미칠 위험을 논의했고 한 명은 이익을 나누지 않고 콘텐츠 혜택을 본다고 인정했다.",
+      "summaryEn": "An unredacted filing in Entrepreneur magazine's copyright suit against Meta quotes employees discussing AI's risk to sites it trained on; one admitted Meta was benefiting from their content without sharing the benefits.",
       "titleEn": "",
       "tags": [
         "빅테크",
@@ -62,9 +62,9 @@
       "publishedAt": "2026-12-24T10:00:00+00:00",
       "summary": "Last August, Louis Hyman, a professor of history at Johns Hopkins University, was at the beach in Ocean City, Maryland, playing with his son. While Hyman rested and enjoy",
       "lang": "en",
-      "titleKo": "",
-      "summaryKo": "",
-      "summaryEn": "Last August, Louis Hyman, a professor of history at Johns Hopkins University, was at the beach in Ocean City, Maryland, playing with his son. While Hyman rested and enjoyed some quality time, Anthropic’s AI software Clau",
+      "titleKo": "AI가 불러온 극단적인 ‘미래 충격’",
+      "summaryKo": "MIT Technology Review의 서평으로, 존스홉킨스대 역사학자 Louis Hyman이 Claude를 활용해 1,600명 넘는 AI 콘퍼런스를 준비한 사례로 시작한다.",
+      "summaryEn": "An MIT Technology Review book review on AI and 'future shock' opens with Johns Hopkins historian Louis Hyman, who used Anthropic's Claude to help organize an AI conference of more than 1,600 people.",
       "titleEn": "",
       "tags": [
         "빅테크"
@@ -119,8 +119,8 @@
       "lang": "ko",
       "titleKo": "",
       "summaryKo": "",
-      "summaryEn": "",
-      "titleEn": "",
+      "summaryEn": "OpenAI added a dedicated model to ChatGPT and Codex that generates sound effects, background music and voice, letting creators place sounds in sync with on-screen motion in games and animation.",
+      "titleEn": "OpenAI Adds Sound-Generation AI to ChatGPT and Codex for Games and Video",
       "tags": [
         "빅테크",
         "출시·발표"
@@ -137,8 +137,8 @@
       "lang": "ko",
       "titleKo": "",
       "summaryKo": "",
-      "summaryEn": "",
-      "titleEn": "",
+      "summaryEn": "OpenAI updated its AI research acceleration report with evaluation results for seven internal models, following Anthropic in revealing models that have not been publicly released.",
+      "titleEn": "OpenAI Discloses Performance of 7 Unreleased Internal Models as 'Internal AI' Race Surfaces",
       "tags": [
         "빅테크",
         "출시·발표"
@@ -155,8 +155,8 @@
       "lang": "ko",
       "titleKo": "",
       "summaryKo": "",
-      "summaryEn": "",
-      "titleEn": "",
+      "summaryEn": "Ahead of launching its first AI device, OpenAI posted jobs for retail channel and visual merchandising roles in San Francisco and a hardware marketing lead for the Korean market, per Business Insider.",
+      "titleEn": "OpenAI Readies First AI Device, Hiring Hardware Marketer in Seoul",
       "tags": [
         "빅테크",
         "마케팅 영향"
@@ -173,8 +173,8 @@
       "lang": "ko",
       "titleKo": "",
       "summaryKo": "",
-      "summaryEn": "",
-      "titleEn": "",
+      "summaryEn": "An Amsterdam court ordered Meta to immediately stop selling its AI glasses in the Netherlands, ruling that companies lacking adequate privacy safeguards share responsibility with users who misuse them.",
+      "titleEn": "Dutch Court Orders Halt to Meta AI Glasses Sales Over Privacy Concerns",
       "tags": [
         "빅테크",
         "정책·법·보안"
@@ -191,8 +191,8 @@
       "lang": "ko",
       "titleKo": "",
       "summaryKo": "",
-      "summaryEn": "",
-      "titleEn": "",
+      "summaryEn": "Korean financial AI startup NeuroFusion's forecasting system Seraphin AI ranked first on the ForecastBench overall leaderboard, ahead of Google DeepMind and Anthropic; it also runs the investment platform Valley AI.",
+      "titleEn": "Korean Fintech AI Startup NeuroFusion Tops Big Tech on ForecastBench",
       "tags": [
         "빅테크"
       ],

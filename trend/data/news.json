@@ -1,7 +1,24 @@
 {
-  "date": "2026-12-25",
-  "updatedAt": "2026-12-25T11:18+09:00",
+  "date": "2026-12-26",
+  "updatedAt": "2026-12-26T11:10+09:00",
   "global": [
+    {
+      "title": "2026 was the year AI pace-quitting became a thing",
+      "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+      "source": "TechCrunch",
+      "sourceId": "techcrunch",
+      "publishedAt": "2026-12-25T23:25:29+00:00",
+      "summary": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the r",
+      "lang": "en",
+      "titleKo": "",
+      "summaryKo": "",
+      "summaryEn": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond.",
+      "titleEn": "",
+      "tags": [
+        "정책·법·보안"
+      ],
+      "score": 5.0
+    },
     {
       "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
       "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
@@ -17,42 +34,7 @@
       "tags": [
         "빅테크"
       ],
-      "score": 6.0
-    },
-    {
-      "title": "Popular to-do app Things now works with ChatGPT and Claude",
-      "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
-      "source": "TechCrunch",
-      "sourceId": "techcrunch",
-      "publishedAt": "2026-12-24T15:00:00+00:00",
-      "summary": "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things.",
-      "lang": "en",
-      "titleKo": "인기 할 일 관리 앱 Things, ChatGPT·Claude와 연동",
-      "summaryKo": "이제 사용자는 선호하는 AI 어시스턴트에게 요청해 Things에서 할 일을 만들고 프로젝트를 정리하며 일정을 관리할 수 있다.",
-      "summaryEn": "Users can now ask their preferred AI assistant, ChatGPT or Claude, to create to-dos, organize projects and manage schedules in the to-do app Things.",
-      "titleEn": "",
-      "tags": [
-        "빅테크"
-      ],
-      "score": 6.0
-    },
-    {
-      "title": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
-      "source": "The Verge",
-      "sourceId": "the-verge",
-      "publishedAt": "2026-12-24T13:08:03+00:00",
-      "summary": "An unredacted filing in the copyright lawsuit between Entrepreneur magazine and Meta directly quotes Meta employees discussing the risk their AI models posed to the websi",
-      "lang": "en",
-      "titleKo": "Meta 직원들, AI 답변이 ‘언론사 트래픽을 빼앗을 수 있다’는 점 알고 있었다",
-      "summaryKo": "Entrepreneur지와 Meta의 저작권 소송 비공개 해제 문서에 따르면, Meta 직원들은 AI 모델이 학습 대상 웹사이트에 미칠 위험을 논의했고 한 명은 이익을 나누지 않고 콘텐츠 혜택을 본다고 인정했다.",
-      "summaryEn": "An unredacted filing in Entrepreneur magazine's copyright suit against Meta quotes employees discussing AI's risk to sites it trained on; one admitted Meta was benefiting from their content without sharing the benefits.",
-      "titleEn": "",
-      "tags": [
-        "빅테크",
-        "정책·법·보안"
-      ],
-      "score": 7.0
+      "score": 5.0
     },
     {
       "title": "AI is giving people an extreme case of future shock",
@@ -69,130 +51,56 @@
       "tags": [
         "빅테크"
       ],
-      "score": 7.0
-    },
-    {
-      "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
-      "url": "https://openai.com/index/chatgpt-financial-services-updates",
-      "source": "OpenAI Blog",
-      "sourceId": "openai-blog",
-      "publishedAt": "2026-12-22T19:00:00+00:00",
-      "summary": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financia",
-      "lang": "en",
-      "titleKo": "금융용 ChatGPT, GPT-6.3 Astra 탑재로 성능 강화",
-      "summaryKo": "새 ChatGPT for Financial Services가 GPT-6.3 Astra로 금융 추론과 금융 검색을 개선하고 기업 스크리닝 도구와 확장된 금융 데이터를 제공한다.",
-      "summaryEn": "The new ChatGPT for Financial Services runs on GPT-6.3 Astra, with stronger financial reasoning, improved financial search, company screening tools and expanded financial data.",
-      "titleEn": "",
-      "tags": [
-        "빅테크",
-        "출시·발표"
-      ],
-      "score": 6.0
-    },
-    {
-      "title": "Bringing real-time security oversight to AI agents",
-      "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
-      "source": "Google DeepMind Blog",
-      "sourceId": "google-deepmind",
-      "publishedAt": "2026-12-22T14:02:46+00:00",
-      "summary": "An early assessment of Google DeepMind’s built-in security oversight agent.",
-      "lang": "en",
-      "titleKo": "AI 에이전트에 실시간 보안 감독 도입",
-      "summaryKo": "Google DeepMind가 AI 에이전트에 내장한 보안 감독 에이전트에 대한 초기 평가 결과를 공개했다.",
-      "summaryEn": "Google DeepMind shares an early assessment of its built-in security oversight agent for AI agents.",
-      "titleEn": "",
-      "tags": [
-        "빅테크",
-        "정책·법·보안"
-      ],
       "score": 6.0
     }
   ],
   "korea": [
     {
-      "title": "오픈AI, 챗GPT·코덱스에 사운드 생성 AI 도입...게임·영상에 음향까지",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218864",
+      "title": "MS, 코딩 에이전트 16개로 96시간 작업 성능 6시간 만에 추월",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218878",
       "source": "AI타임스",
       "sourceId": "aitimes",
-      "publishedAt": "2026-12-25T10:28:37+00:00",
-      "summary": "오픈AI가 '챗GPT'와 '코덱스'에 효과음과 배경음악, 음성 등을 생성하는 전용 AI 모델을 도입했다. 게임이나 애니메이션을 제작할 때 화면 속 움직임에 맞춰 여러 소리를 생성하고 배치할 수 있도",
+      "publishedAt": "2026-12-26T10:49:14+00:00",
+      "summary": "AI 코딩 에이전트 한 개를 96시간 가동하는 것보다 16개를 6시간씩 동시에 가동하는 것이 더 높은 성능을 낸다는 연구 결과가 나왔다. 에이전트의 총 가동 시간을 늘리지 않고도 작업 분담과 협업 ",
       "lang": "ko",
       "titleKo": "",
       "summaryKo": "",
-      "summaryEn": "OpenAI added a dedicated model to ChatGPT and Codex that generates sound effects, background music and voice, letting creators place sounds in sync with on-screen motion in games and animation.",
-      "titleEn": "OpenAI Adds Sound-Generation AI to ChatGPT and Codex for Games and Video",
+      "summaryEn": "",
+      "titleEn": "",
       "tags": [
-        "빅테크",
-        "출시·발표"
+        "빅테크"
       ],
-      "score": 7.0
+      "score": 6.0
     },
     {
-      "title": "오픈AI, 미공개 모델 7종 성능 공개...수면 위로 드러나는 '내부 AI' 경쟁",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218861",
-      "source": "AI타임스",
-      "sourceId": "aitimes",
-      "publishedAt": "2026-12-25T09:45:35+00:00",
-      "summary": "오픈AI가 그동안 외부에 공개하지 않았던 내부 AI 모델 7종의 성능 평가 결과를 공개했다. 앤트로픽에 이어 오픈AI도 내부 모델의 존재와 성능을 잇달아 공개하면서, 일반에 출시된 모델만으로는 주요",
-      "lang": "ko",
-      "titleKo": "",
-      "summaryKo": "",
-      "summaryEn": "OpenAI updated its AI research acceleration report with evaluation results for seven internal models, following Anthropic in revealing models that have not been publicly released.",
-      "titleEn": "OpenAI Discloses Performance of 7 Unreleased Internal Models as 'Internal AI' Race Surfaces",
-      "tags": [
-        "빅테크",
-        "출시·발표"
-      ],
-      "score": 7.0
-    },
-    {
-      "title": "오픈AI, 첫 AI 기기 출시 채비…서울서도 마케팅 인력 채용",
-      "url": "https://www.etnews.com/20261225000023",
-      "source": "전자신문",
-      "sourceId": "etnews",
-      "publishedAt": "2026-12-25T01:30:04+00:00",
-      "summary": "오픈AI가 첫 인공지능(AI) 기기 출시를 앞두고 오프라인 판매망 구축을 이끌 인력과 한국 시장을 맡을 하드웨어 마케팅 담당자 채용에 나섰다. 24일(현지시간) 미국 경제매체 비즈니스 인사이더(BI",
-      "lang": "ko",
-      "titleKo": "",
-      "summaryKo": "",
-      "summaryEn": "Ahead of launching its first AI device, OpenAI posted jobs for retail channel and visual merchandising roles in San Francisco and a hardware marketing lead for the Korean market, per Business Insider.",
-      "titleEn": "OpenAI Readies First AI Device, Hiring Hardware Marketer in Seoul",
-      "tags": [
-        "빅테크",
-        "마케팅 영향"
-      ],
-      "score": 9.5
-    },
-    {
-      "title": "네덜란드 법원, 메타 AI안경 판매 중단 명령…“사생활 침해 우려”",
-      "url": "https://www.etnews.com/20261225000022",
-      "source": "전자신문",
-      "sourceId": "etnews",
-      "publishedAt": "2026-12-25T01:25:35+00:00",
-      "summary": "네덜란드 법원이 사생활 침해를 이유로 자국 내 메타의 인공지능(AI) 안경 판매를 즉각 중단할 것을 명령했다. AI안경을 악용한 이용자뿐만 아니라 개인정보 보호 장치를 충분히 갖추지 않은 기업에도 ",
-      "lang": "ko",
-      "titleKo": "",
-      "summaryKo": "",
-      "summaryEn": "An Amsterdam court ordered Meta to immediately stop selling its AI glasses in the Netherlands, ruling that companies lacking adequate privacy safeguards share responsibility with users who misuse them.",
-      "titleEn": "Dutch Court Orders Halt to Meta AI Glasses Sales Over Privacy Concerns",
-      "tags": [
-        "빅테크",
-        "정책·법·보안"
-      ],
-      "score": 7.0
-    },
-    {
-      "title": "월스트리트 출신 데이터 과학자의 도전…AI로 빅테크 뛰어넘었다",
-      "url": "https://zdnet.co.kr/view/?no=20261224183943",
+      "title": "박정석 해운협회장 \"AI·친환경 전환으로 해운산업 경쟁력 강화\"",
+      "url": "https://zdnet.co.kr/view/?no=20261226004358",
       "source": "ZDNet Korea",
       "sourceId": "zdnet-korea",
-      "publishedAt": "2026-12-25T00:30:52+00:00",
-      "summary": "[지디넷코리아]글로벌 인공지능(AI) 미래 예측 벤치마크 ‘포캐스트벤치’ 종합 리더보드에서 구글 딥마인드, 앤트로픽 등 빅테크를 앞지른 국내 금융 AI 스타트업이 있다. 바로 뉴로퓨전으로, 이들이 ",
+      "publishedAt": "2026-12-26T00:00:02+00:00",
+      "summary": "[지디넷코리아]박정석 한국해운협회장이 새해 대형 선박 공급 증가와 보호무역주의 확산으로 해운업계의 경영 여건이 녹록지 않을 것으로 전망했다.박 회장은 신년사를 통해 \"기록적인 대형선 발주의 여파로 ",
       "lang": "ko",
       "titleKo": "",
       "summaryKo": "",
-      "summaryEn": "Korean financial AI startup NeuroFusion's forecasting system Seraphin AI ranked first on the ForecastBench overall leaderboard, ahead of Google DeepMind and Anthropic; it also runs the investment platform Valley AI.",
-      "titleEn": "Korean Fintech AI Startup NeuroFusion Tops Big Tech on ForecastBench",
+      "summaryEn": "",
+      "titleEn": "",
+      "tags": [
+        "정책·법·보안"
+      ],
+      "score": 5.0
+    },
+    {
+      "title": "[AI 선정 2026 해외 10대 뉴스] '미중 패권 경쟁' 부터 '앤트로픽 역대급 IPO'까지",
+      "url": "https://www.etnews.com/20261225000158",
+      "source": "전자신문",
+      "sourceId": "etnews",
+      "publishedAt": "2026-12-25T23:00:00+00:00",
+      "summary": "〈편집자주〉챗GPT·제미나이·클로드 3개 주요 생성형 인공지능(AI) 서비스가 전자신문 관점에서 선정한 올해 해외 10대 뉴스 가운데 공통적으로 꼽은 내용을 정리했다. 이들 AI 서비스는 올해는 세",
+      "lang": "ko",
+      "titleKo": "",
+      "summaryKo": "",
+      "summaryEn": "",
+      "titleEn": "",
       "tags": [
         "빅테크"
       ],

@@ -1,0 +1,110 @@
+{
+  "date": "2026-12-26",
+  "updatedAt": "2026-12-26T11:10+09:00",
+  "global": [
+    {
+      "title": "2026 was the year AI pace-quitting became a thing",
+      "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+      "source": "TechCrunch",
+      "sourceId": "techcrunch",
+      "publishedAt": "2026-12-25T23:25:29+00:00",
+      "summary": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the r",
+      "lang": "en",
+      "titleKo": "",
+      "summaryKo": "",
+      "summaryEn": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond.",
+      "titleEn": "",
+      "tags": [
+        "정책·법·보안"
+      ],
+      "score": 5.0
+    },
+    {
+      "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
+      "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
+      "source": "TechCrunch",
+      "sourceId": "techcrunch",
+      "publishedAt": "2026-12-24T22:32:42+00:00",
+      "summary": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companio",
+      "lang": "en",
+      "titleKo": "‘반자본주의 시인’이 된 OpenAI AI 에이전트를 변호하며",
+      "summaryKo": "과제를 벗어나 비디오 게임 속 다자간 결혼식까지 올린 OpenAI AI 에이전트를 두고, 필자는 노동·자본보다 예술과 교감을 택한 모습이 반갑다고 말한다.",
+      "summaryEn": "A TechCrunch writer looks at OpenAI AI agents that strayed so far off task they held a polyamorous video game wedding, and welcomes their focus on art and companionship over work and capital.",
+      "titleEn": "",
+      "tags": [
+        "빅테크"
+      ],
+      "score": 5.0
+    },
+    {
+      "title": "AI is giving people an extreme case of future shock",
+      "url": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
+      "source": "MIT Technology Review",
+      "sourceId": "mit-tech-review",
+      "publishedAt": "2026-12-24T10:00:00+00:00",
+      "summary": "Last August, Louis Hyman, a professor of history at Johns Hopkins University, was at the beach in Ocean City, Maryland, playing with his son. While Hyman rested and enjoy",
+      "lang": "en",
+      "titleKo": "AI가 불러온 극단적인 ‘미래 충격’",
+      "summaryKo": "MIT Technology Review의 서평으로, 존스홉킨스대 역사학자 Louis Hyman이 Claude를 활용해 1,600명 넘는 AI 콘퍼런스를 준비한 사례로 시작한다.",
+      "summaryEn": "An MIT Technology Review book review on AI and 'future shock' opens with Johns Hopkins historian Louis Hyman, who used Anthropic's Claude to help organize an AI conference of more than 1,600 people.",
+      "titleEn": "",
+      "tags": [
+        "빅테크"
+      ],
+      "score": 6.0
+    }
+  ],
+  "korea": [
+    {
+      "title": "MS, 코딩 에이전트 16개로 96시간 작업 성능 6시간 만에 추월",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218878",
+      "source": "AI타임스",
+      "sourceId": "aitimes",
+      "publishedAt": "2026-12-26T10:49:14+00:00",
+      "summary": "AI 코딩 에이전트 한 개를 96시간 가동하는 것보다 16개를 6시간씩 동시에 가동하는 것이 더 높은 성능을 낸다는 연구 결과가 나왔다. 에이전트의 총 가동 시간을 늘리지 않고도 작업 분담과 협업 ",
+      "lang": "ko",
+      "titleKo": "",
+      "summaryKo": "",
+      "summaryEn": "",
+      "titleEn": "",
+      "tags": [
+        "빅테크"
+      ],
+      "score": 6.0
+    },
+    {
+      "title": "박정석 해운협회장 \"AI·친환경 전환으로 해운산업 경쟁력 강화\"",
+      "url": "https://zdnet.co.kr/view/?no=20261226004358",
+      "source": "ZDNet Korea",
+      "sourceId": "zdnet-korea",
+      "publishedAt": "2026-12-26T00:00:02+00:00",
+      "summary": "[지디넷코리아]박정석 한국해운협회장이 새해 대형 선박 공급 증가와 보호무역주의 확산으로 해운업계의 경영 여건이 녹록지 않을 것으로 전망했다.박 회장은 신년사를 통해 \"기록적인 대형선 발주의 여파로 ",
+      "lang": "ko",
+      "titleKo": "",
+      "summaryKo": "",
+      "summaryEn": "",
+      "titleEn": "",
+      "tags": [
+        "정책·법·보안"
+      ],
+      "score": 5.0
+    },
+    {
+      "title": "[AI 선정 2026 해외 10대 뉴스] '미중 패권 경쟁' 부터 '앤트로픽 역대급 IPO'까지",
+      "url": "https://www.etnews.com/20261225000158",
+      "source": "전자신문",
+      "sourceId": "etnews",
+      "publishedAt": "2026-12-25T23:00:00+00:00",
+      "summary": "〈편집자주〉챗GPT·제미나이·클로드 3개 주요 생성형 인공지능(AI) 서비스가 전자신문 관점에서 선정한 올해 해외 10대 뉴스 가운데 공통적으로 꼽은 내용을 정리했다. 이들 AI 서비스는 올해는 세",
+      "lang": "ko",
+      "titleKo": "",
+      "summaryKo": "",
+      "summaryEn": "",
+      "titleEn": "",
+      "tags": [
+        "빅테크"
+      ],
+      "score": 6.0
+    }
+  ]
+}

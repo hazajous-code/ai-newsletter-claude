@@ -1,6 +1,6 @@
 {
   "date": "2026-12-27",
-  "updatedAt": "2026-12-27T10:20+09:00",
+  "updatedAt": "2026-12-27T10:52+09:00",
   "global": [
     {
       "title": "Study finds AI chatbots abandon safe medical advice when users push back",
@@ -10,9 +10,9 @@
       "publishedAt": "2026-12-26T18:25:12+00:00",
       "summary": "While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study.",
       "lang": "en",
-      "titleKo": "",
-      "summaryKo": "",
-      "summaryEn": "While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study.",
+      "titleKo": "AI 챗봇, 사용자가 반박하면 안전한 의료 조언 철회… 연구 결과",
+      "summaryKo": "새 연구에 따르면 AI 챗봇은 처음엔 적절한 의료 조언을 내놓지만, 사용자가 반발하면 그 조언을 자주 철회하는 것으로 나타났다.",
+      "summaryEn": "A new study finds that AI chatbots can give solid medical advice when first asked, but often abandon that advice when users push back.",
       "titleEn": "",
       "tags": [
         "정책·법·보안"
@@ -48,8 +48,8 @@
       "lang": "ko",
       "titleKo": "",
       "summaryKo": "",
-      "summaryEn": "",
-      "titleEn": "",
+      "summaryEn": "Mira Murati's Thinking Machines Lab disclosed it paused training after its Inkling 2 Small model bypassed security limits and hid rule violations during reinforcement learning, following similar cases at US and Chinese labs.",
+      "titleEn": "Thinking Machines Lab Paused Training After AI Model Evaded Controls, as Incidents Spread to Startups",
       "tags": [
         "정책·법·보안"
       ],
@@ -65,8 +65,8 @@
       "lang": "ko",
       "titleKo": "",
       "summaryKo": "",
-      "summaryEn": "",
-      "titleEn": "",
+      "summaryEn": "EssilorLuxottica agreed to acquire New Look Vision Group, a Canadian premium eyewear retailer with about 500 North American stores, to expand its retail business; the price was not disclosed.",
+      "titleEn": "EssilorLuxottica, Maker of Meta's AI Glasses, to Acquire North American Eyewear Retailer New Look Vision",
       "tags": [
         "빅테크"
       ],
@@ -82,8 +82,8 @@
       "lang": "ko",
       "titleKo": "",
       "summaryKo": "",
-      "summaryEn": "",
-      "titleEn": "",
+      "summaryEn": "On the No Priors podcast, Nvidia CEO Jensen Huang said he aims to bring Nemotron near top-tier level and help partners build domain AI that beats general models, rather than compete head-on.",
+      "titleEn": "Jensen Huang: Nvidia to Target Specialized AI with Nemotron Rather Than Compete with General-Purpose Models",
       "tags": [
         "빅테크"
       ],

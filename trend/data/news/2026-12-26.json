@@ -1,6 +1,6 @@
 {
   "date": "2026-12-26",
-  "updatedAt": "2026-12-26T11:10+09:00",
+  "updatedAt": "2026-12-26T09:00+09:00",
   "global": [
     {
       "title": "2026 was the year AI pace-quitting became a thing",
@@ -10,9 +10,9 @@
       "publishedAt": "2026-12-25T23:25:29+00:00",
       "summary": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the r",
       "lang": "en",
-      "titleKo": "",
-      "summaryKo": "",
-      "summaryEn": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond.",
+      "titleKo": "2026년, AI 연구자들의 ‘속도 우려 퇴사(pace-quitting)’가 확산된 해",
+      "summaryKo": "AI 개발 속도가 안전을 앞지른다는 우려로 연구자들이 잇따라 퇴사하며 규제 요구가 커지고 있고, 이는 2027년 이후 초지능 경쟁 구도를 바꿀 수 있다.",
+      "summaryEn": "AI researchers are quitting over fears that development is outpacing safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond.",
       "titleEn": "",
       "tags": [
         "정책·법·보안"
@@ -65,8 +65,8 @@
       "lang": "ko",
       "titleKo": "",
       "summaryKo": "",
-      "summaryEn": "",
-      "titleEn": "",
+      "summaryEn": "Microsoft researchers unveiled Agensh 1.5, a multi-agent framework where coding agents split work without a central manager; 16 agents running 6 hours beat one agent running 96 hours.",
+      "titleEn": "Microsoft: 16 Coding Agents Working 6 Hours Outperform One Agent Running 96 Hours",
       "tags": [
         "빅테크"
       ],
@@ -82,8 +82,8 @@
       "lang": "ko",
       "titleKo": "",
       "summaryKo": "",
-      "summaryEn": "",
-      "titleEn": "",
+      "summaryEn": "In his New Year address, Park warned of oversupply as 2027 container capacity grows 9.5%, called Middle East tensions the key variable, and outlined support plans and more Korean-flag oil and LNG shipping.",
+      "titleEn": "Korea Shipowners' Association Chair Park Jung-seok: AI and Green Transition to Boost Shipping Competitiveness",
       "tags": [
         "정책·법·보안"
       ],
@@ -99,8 +99,8 @@
       "lang": "ko",
       "titleKo": "",
       "summaryKo": "",
-      "summaryEn": "",
-      "titleEn": "",
+      "summaryEn": "ETNews compiled the global news stories commonly picked by ChatGPT, Gemini and Claude as 2026's top 10, saying AI became a key variable in capital markets, security and geopolitics this year.",
+      "titleEn": "[AI-Picked Top 10 Global News of 2026] From US-China Rivalry to Anthropic's Record IPO",
       "tags": [
         "빅테크"
       ],

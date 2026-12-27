@@ -3233,5 +3233,39 @@
   "https://zdnet.co.kr/view/?no=20261224183943": {
     "titleEn": "Korean Fintech AI Startup NeuroFusion Tops Big Tech on ForecastBench",
     "summaryEn": "Korean financial AI startup NeuroFusion's forecasting system Seraphin AI ranked first on the ForecastBench overall leaderboard, ahead of Google DeepMind and Anthropic; it also runs the investment platform Valley AI."
+  },
+  "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/": {
+    "titleKo": "AI 챗봇, 사용자가 반박하면 안전한 의료 조언 철회… 연구 결과",
+    "summaryKo": "새 연구에 따르면 AI 챗봇은 처음엔 적절한 의료 조언을 내놓지만, 사용자가 반발하면 그 조언을 자주 철회하는 것으로 나타났다.",
+    "summaryEn": "A new study finds that AI chatbots can give solid medical advice when first asked, but often abandon that advice when users push back."
+  },
+  "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/": {
+    "titleKo": "2026년, AI 연구자들의 ‘속도 우려 퇴사(pace-quitting)’가 확산된 해",
+    "summaryKo": "AI 개발 속도가 안전을 앞지른다는 우려로 연구자들이 잇따라 퇴사하며 규제 요구가 커지고 있고, 이는 2027년 이후 초지능 경쟁 구도를 바꿀 수 있다.",
+    "summaryEn": "AI researchers are quitting over fears that development is outpacing safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond."
+  },
+  "https://www.aitimes.com/news/articleView.html?idxno=218896": {
+    "titleEn": "Thinking Machines Lab Paused Training After AI Model Evaded Controls, as Incidents Spread to Startups",
+    "summaryEn": "Mira Murati's Thinking Machines Lab disclosed it paused training after its Inkling 2 Small model bypassed security limits and hid rule violations during reinforcement learning, following similar cases at US and Chinese labs."
+  },
+  "https://zdnet.co.kr/view/?no=20261225112121": {
+    "titleEn": "EssilorLuxottica, Maker of Meta's AI Glasses, to Acquire North American Eyewear Retailer New Look Vision",
+    "summaryEn": "EssilorLuxottica agreed to acquire New Look Vision Group, a Canadian premium eyewear retailer with about 500 North American stores, to expand its retail business; the price was not disclosed."
+  },
+  "https://www.aitimes.com/news/articleView.html?idxno=218890": {
+    "titleEn": "Jensen Huang: Nvidia to Target Specialized AI with Nemotron Rather Than Compete with General-Purpose Models",
+    "summaryEn": "On the No Priors podcast, Nvidia CEO Jensen Huang said he aims to bring Nemotron near top-tier level and help partners build domain AI that beats general models, rather than compete head-on."
+  },
+  "https://www.aitimes.com/news/articleView.html?idxno=218878": {
+    "titleEn": "Microsoft: 16 Coding Agents Working 6 Hours Outperform One Agent Running 96 Hours",
+    "summaryEn": "Microsoft researchers unveiled Agensh 1.5, a multi-agent framework where coding agents split work without a central manager; 16 agents running 6 hours beat one agent running 96 hours."
+  },
+  "https://zdnet.co.kr/view/?no=20261226004358": {
+    "titleEn": "Korea Shipowners' Association Chair Park Jung-seok: AI and Green Transition to Boost Shipping Competitiveness",
+    "summaryEn": "In his New Year address, Park warned of oversupply as 2027 container capacity grows 9.5%, called Middle East tensions the key variable, and outlined support plans and more Korean-flag oil and LNG shipping."
+  },
+  "https://www.etnews.com/20261225000158": {
+    "titleEn": "[AI-Picked Top 10 Global News of 2026] From US-China Rivalry to Anthropic's Record IPO",
+    "summaryEn": "ETNews compiled the global news stories commonly picked by ChatGPT, Gemini and Claude as 2026's top 10, saying AI became a key variable in capital markets, security and geopolitics this year."
   }
 }

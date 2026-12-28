@@ -1,0 +1,111 @@
+{
+  "date": "2026-12-28",
+  "updatedAt": "2026-12-28T11:02+09:00",
+  "global": [
+    {
+      "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+      "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+      "source": "TechCrunch",
+      "sourceId": "techcrunch",
+      "publishedAt": "2026-12-27T19:32:22+00:00",
+      "summary": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.",
+      "lang": "en",
+      "titleKo": "",
+      "summaryKo": "",
+      "summaryEn": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.",
+      "titleEn": "",
+      "tags": [
+        "빅테크",
+        "정책·법·보안"
+      ],
+      "score": 7.0
+    },
+    {
+      "title": "Dedicated cryptanalysis safeguards for Gemini",
+      "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+      "source": "Google DeepMind Blog",
+      "sourceId": "google-deepmind",
+      "publishedAt": "2026-12-27T14:50:31+00:00",
+      "summary": "",
+      "lang": "en",
+      "titleKo": "",
+      "summaryKo": "",
+      "summaryEn": "",
+      "titleEn": "",
+      "tags": [
+        "빅테크"
+      ],
+      "score": 6.0
+    }
+  ],
+  "korea": [
+    {
+      "title": "[AI리더의 서가] 백엔드 개발자를 위한 시스템 설계 with 클로드 코드",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218775",
+      "source": "AI타임스",
+      "sourceId": "aitimes",
+      "publishedAt": "2026-12-28T09:00:00+00:00",
+      "summary": "백엔드 개발자를 위한 시스템 설계 with 클로드 코드손경덕 | 영진닷컴2026년 12월 18일추천이유저자는 온라인 경매 서비스를 처음부터 끝까지 구축하면서 이벤트 스토밍, 유스케이스 분석, 도메인",
+      "lang": "ko",
+      "titleKo": "",
+      "summaryKo": "",
+      "summaryEn": "",
+      "titleEn": "",
+      "tags": [
+        "빅테크"
+      ],
+      "score": 6.0
+    },
+    {
+      "title": "코람코 컨소시엄, 춘천에 4조원 규모 AI 데이터센터 짓는다",
+      "url": "https://zdnet.co.kr/view/?no=20261228102735",
+      "source": "ZDNet Korea",
+      "sourceId": "zdnet-korea",
+      "publishedAt": "2026-12-28T01:27:49+00:00",
+      "summary": "[지디넷코리아]코람코자산운용이 LG전자·LS일렉트릭 등 국내 주요 기업들과 손잡고 강원도 춘천에 약 4조원 규모 인공지능(AI) 데이터센터 집적단지 조성을 추진한다.코람코자산운용은 춘천시가 실시한 ",
+      "lang": "ko",
+      "titleKo": "",
+      "summaryKo": "",
+      "summaryEn": "",
+      "titleEn": "",
+      "tags": [
+        "빅테크"
+      ],
+      "score": 6.0
+    },
+    {
+      "title": "경콘진, 게임 개발 AI 활용 가이드북 4종 무료 공개",
+      "url": "https://zdnet.co.kr/view/?no=20261228101541",
+      "source": "ZDNet Korea",
+      "sourceId": "zdnet-korea",
+      "publishedAt": "2026-12-28T01:20:01+00:00",
+      "summary": "[지디넷코리아]경기콘텐츠진흥원이 중소 게임 개발사 4곳의 인공지능(AI) 활용 사례를 가이드북으로 펴냈다. 3D 모델과 음성을 제작하는 방법부터 이용자 음성에 반응하는 게임 캐릭터 구현 과정까지 담",
+      "lang": "ko",
+      "titleKo": "",
+      "summaryKo": "",
+      "summaryEn": "",
+      "titleEn": "",
+      "tags": [
+        "출시·발표"
+      ],
+      "score": 5.0
+    },
+    {
+      "title": "클로드, 하네스 스스로 고쳐 성능 향상...AI 7종 모두 자기개선 성공",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218905",
+      "source": "AI타임스",
+      "sourceId": "aitimes",
+      "publishedAt": "2026-12-27T19:47:27+00:00",
+      "summary": "AI가 자신의 실행 환경인 '하네스(Harness)'를 스스로 수정하고, 개선된 환경에서 다시 자기개선을 진행해 성능을 높일 수 있다는 연구 결과가 나왔다. 실험에 참여한 주요 AI 모델 7종 모두",
+      "lang": "ko",
+      "titleKo": "",
+      "summaryKo": "",
+      "summaryEn": "",
+      "titleEn": "",
+      "tags": [
+        "빅테크"
+      ],
+      "score": 6.0
+    }
+  ]
+}

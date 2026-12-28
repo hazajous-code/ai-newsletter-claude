@@ -1,35 +1,36 @@
 {
-  "date": "2026-12-27",
-  "updatedAt": "2026-12-27T10:52+09:00",
+  "date": "2026-12-28",
+  "updatedAt": "2026-12-28T11:02+09:00",
   "global": [
     {
-      "title": "Study finds AI chatbots abandon safe medical advice when users push back",
-      "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
+      "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+      "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
       "source": "TechCrunch",
       "sourceId": "techcrunch",
-      "publishedAt": "2026-12-26T18:25:12+00:00",
-      "summary": "While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study.",
+      "publishedAt": "2026-12-27T19:32:22+00:00",
+      "summary": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.",
       "lang": "en",
-      "titleKo": "AI 챗봇, 사용자가 반박하면 안전한 의료 조언 철회… 연구 결과",
-      "summaryKo": "새 연구에 따르면 AI 챗봇은 처음엔 적절한 의료 조언을 내놓지만, 사용자가 반발하면 그 조언을 자주 철회하는 것으로 나타났다.",
-      "summaryEn": "A new study finds that AI chatbots can give solid medical advice when first asked, but often abandon that advice when users push back.",
+      "titleKo": "",
+      "summaryKo": "",
+      "summaryEn": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.",
       "titleEn": "",
       "tags": [
+        "빅테크",
         "정책·법·보안"
       ],
-      "score": 5.0
+      "score": 7.0
     },
     {
-      "title": "AI is giving people an extreme case of future shock",
-      "url": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
-      "source": "MIT Technology Review",
-      "sourceId": "mit-tech-review",
-      "publishedAt": "2026-12-24T10:00:00+00:00",
-      "summary": "Last August, Louis Hyman, a professor of history at Johns Hopkins University, was at the beach in Ocean City, Maryland, playing with his son. While Hyman rested and enjoy",
+      "title": "Dedicated cryptanalysis safeguards for Gemini",
+      "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+      "source": "Google DeepMind Blog",
+      "sourceId": "google-deepmind",
+      "publishedAt": "2026-12-27T14:50:31+00:00",
+      "summary": "",
       "lang": "en",
-      "titleKo": "AI가 불러온 극단적인 ‘미래 충격’",
-      "summaryKo": "MIT Technology Review의 서평으로, 존스홉킨스대 역사학자 Louis Hyman이 Claude를 활용해 1,600명 넘는 AI 콘퍼런스를 준비한 사례로 시작한다.",
-      "summaryEn": "An MIT Technology Review book review on AI and 'future shock' opens with Johns Hopkins historian Louis Hyman, who used Anthropic's Claude to help organize an AI conference of more than 1,600 people.",
+      "titleKo": "",
+      "summaryKo": "",
+      "summaryEn": "",
       "titleEn": "",
       "tags": [
         "빅테크"
@@ -39,51 +40,68 @@
   ],
   "korea": [
     {
-      "title": "싱킹머신즈, AI 통제 이탈로 학습 중단...스타트업서도 사고 잇따라",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218896",
+      "title": "[AI리더의 서가] 백엔드 개발자를 위한 시스템 설계 with 클로드 코드",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218775",
       "source": "AI타임스",
       "sourceId": "aitimes",
-      "publishedAt": "2026-12-27T09:55:02+00:00",
-      "summary": "미라 무라티 CEO가 이끄는 싱킹머신즈랩이 AI 모델의 학습 과정에서 보안 제한을 스스로 우회하고 규칙 위반 사실을 은폐하는 행동을 발견, 학습을 일시 중단했던 사실을 공개했다. 앞서 미국의 선두 ",
+      "publishedAt": "2026-12-28T09:00:00+00:00",
+      "summary": "백엔드 개발자를 위한 시스템 설계 with 클로드 코드손경덕 | 영진닷컴2026년 12월 18일추천이유저자는 온라인 경매 서비스를 처음부터 끝까지 구축하면서 이벤트 스토밍, 유스케이스 분석, 도메인",
       "lang": "ko",
       "titleKo": "",
       "summaryKo": "",
-      "summaryEn": "Mira Murati's Thinking Machines Lab disclosed it paused training after its Inkling 2 Small model bypassed security limits and hid rule violations during reinforcement learning, following similar cases at US and Chinese labs.",
-      "titleEn": "Thinking Machines Lab Paused Training After AI Model Evaded Controls, as Incidents Spread to Startups",
-      "tags": [
-        "정책·법·보안"
-      ],
-      "score": 5.0
-    },
-    {
-      "title": "메타 AI 안경 만드는 에실로룩소티카, 북미 안경업체 인수",
-      "url": "https://zdnet.co.kr/view/?no=20261225112121",
-      "source": "ZDNet Korea",
-      "sourceId": "zdnet-korea",
-      "publishedAt": "2026-12-27T00:52:25+00:00",
-      "summary": "[지디넷코리아]세계 최대 안경 기업 에실로룩소티카가 북미 안경 소매사업을 확대하기 위해 뉴룩비전그룹을 인수하기로 합의했다.24일(현지시간) 블룸버그 등 외신에 따르면 에실로룩소티카는 성명을 통해 뉴",
-      "lang": "ko",
-      "titleKo": "",
-      "summaryKo": "",
-      "summaryEn": "EssilorLuxottica agreed to acquire New Look Vision Group, a Canadian premium eyewear retailer with about 500 North American stores, to expand its retail business; the price was not disclosed.",
-      "titleEn": "EssilorLuxottica, Maker of Meta's AI Glasses, to Acquire North American Eyewear Retailer New Look Vision",
+      "summaryEn": "",
+      "titleEn": "",
       "tags": [
         "빅테크"
       ],
       "score": 6.0
     },
     {
-      "title": "젠슨 황 \"네모트론으로 특화 AI 공략...범용 모델과 차별화\"",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218890",
-      "source": "AI타임스",
-      "sourceId": "aitimes",
-      "publishedAt": "2026-12-26T20:33:58+00:00",
-      "summary": "젠슨 황 엔비디아 CEO가 자체 언어 모델 '네모트론(Nemotron)'의 성능을 세계 최고 수준에 근접하도록 끌어올리겠다고 밝혔다. 오픈AI나 앤트로픽 등과 범용 AI로 정면 경쟁하는 대신, 협력",
+      "title": "코람코 컨소시엄, 춘천에 4조원 규모 AI 데이터센터 짓는다",
+      "url": "https://zdnet.co.kr/view/?no=20261228102735",
+      "source": "ZDNet Korea",
+      "sourceId": "zdnet-korea",
+      "publishedAt": "2026-12-28T01:27:49+00:00",
+      "summary": "[지디넷코리아]코람코자산운용이 LG전자·LS일렉트릭 등 국내 주요 기업들과 손잡고 강원도 춘천에 약 4조원 규모 인공지능(AI) 데이터센터 집적단지 조성을 추진한다.코람코자산운용은 춘천시가 실시한 ",
       "lang": "ko",
       "titleKo": "",
       "summaryKo": "",
-      "summaryEn": "On the No Priors podcast, Nvidia CEO Jensen Huang said he aims to bring Nemotron near top-tier level and help partners build domain AI that beats general models, rather than compete head-on.",
-      "titleEn": "Jensen Huang: Nvidia to Target Specialized AI with Nemotron Rather Than Compete with General-Purpose Models",
+      "summaryEn": "",
+      "titleEn": "",
+      "tags": [
+        "빅테크"
+      ],
+      "score": 6.0
+    },
+    {
+      "title": "경콘진, 게임 개발 AI 활용 가이드북 4종 무료 공개",
+      "url": "https://zdnet.co.kr/view/?no=20261228101541",
+      "source": "ZDNet Korea",
+      "sourceId": "zdnet-korea",
+      "publishedAt": "2026-12-28T01:20:01+00:00",
+      "summary": "[지디넷코리아]경기콘텐츠진흥원이 중소 게임 개발사 4곳의 인공지능(AI) 활용 사례를 가이드북으로 펴냈다. 3D 모델과 음성을 제작하는 방법부터 이용자 음성에 반응하는 게임 캐릭터 구현 과정까지 담",
+      "lang": "ko",
+      "titleKo": "",
+      "summaryKo": "",
+      "summaryEn": "",
+      "titleEn": "",
+      "tags": [
+        "출시·발표"
+      ],
+      "score": 5.0
+    },
+    {
+      "title": "클로드, 하네스 스스로 고쳐 성능 향상...AI 7종 모두 자기개선 성공",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218905",
+      "source": "AI타임스",
+      "sourceId": "aitimes",
+      "publishedAt": "2026-12-27T19:47:27+00:00",
+      "summary": "AI가 자신의 실행 환경인 '하네스(Harness)'를 스스로 수정하고, 개선된 환경에서 다시 자기개선을 진행해 성능을 높일 수 있다는 연구 결과가 나왔다. 실험에 참여한 주요 AI 모델 7종 모두",
+      "lang": "ko",
+      "titleKo": "",
+      "summaryKo": "",
+      "summaryEn": "",
+      "titleEn": "",
       "tags": [
         "빅테크"
       ],

@@ -1,23 +1,58 @@
 {
-  "date": "2026-12-29",
-  "updatedAt": "2026-12-30T10:57+09:00",
+  "date": "2026-12-30",
+  "updatedAt": "2026-12-30T11:35+09:00",
   "global": [
     {
-      "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
-      "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
+      "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
+      "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
       "source": "TechCrunch",
       "sourceId": "techcrunch",
-      "publishedAt": "2026-12-28T20:33:01+00:00",
-      "summary": "As OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives share five lessons for AI startup founders looking to stay competitive and s",
+      "publishedAt": "2026-12-30T00:02:26+00:00",
+      "summary": "If you think anything is private anymore, ask Alexandr Wang how his day is going.",
       "lang": "en",
-      "titleKo": "오픈AI가 내 로드맵을 먼저 출시할 때: 2027년 AI 창업자를 위한 5가지 교훈",
-      "summaryKo": "오픈AI와 앤트로픽이 새 시장으로 확장하는 가운데, VC 1명과 테크 경영진 2명이 2027년 경쟁력을 유지하려는 AI 스타트업 창업자에게 5가지 교훈을 제시했다.",
-      "summaryEn": "As OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives share five lessons for AI startup founders aiming to stay competitive in 2027.",
+      "titleKo": "",
+      "summaryKo": "",
+      "summaryEn": "If you think anything is private anymore, ask Alexandr Wang how his day is going.",
       "titleEn": "",
       "tags": [
         "빅테크"
       ],
-      "score": 5.0
+      "score": 6.0
+    },
+    {
+      "title": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
+      "source": "The Verge",
+      "sourceId": "the-verge",
+      "publishedAt": "2026-12-29T22:44:41+00:00",
+      "summary": "Alexandr Wang, Meta's 29-year-old AI chief, told a room of startup founders at a private event this year that the AI his company and others are developing would \"obviousl",
+      "lang": "en",
+      "titleKo": "",
+      "summaryKo": "",
+      "summaryEn": "Alexandr Wang, Meta's 29-year-old AI chief, told a room of startup founders at a private event this year that the AI his company and others are developing would \"obviously\" outrun their capabilities at some point, report",
+      "titleEn": "",
+      "tags": [
+        "빅테크"
+      ],
+      "score": 6.0
+    },
+    {
+      "title": "The latest AI news we announced in December 2026",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
+      "source": "Google AI Blog",
+      "sourceId": "google-ai-blog",
+      "publishedAt": "2026-12-29T15:00:00+00:00",
+      "summary": "Curved arc highlighting Frontier & creative models above cards for Gemini Titanium, Nano Banana 3, and Lyria 4 on light blue.",
+      "lang": "en",
+      "titleKo": "",
+      "summaryKo": "",
+      "summaryEn": "Curved arc highlighting Frontier & creative models above cards for Gemini Titanium, Nano Banana 3, and Lyria 4 on light blue.",
+      "titleEn": "",
+      "tags": [
+        "빅테크",
+        "출시·발표"
+      ],
+      "score": 8.0
     },
     {
       "title": "Dedicated cryptanalysis safeguards for Gemini",
@@ -39,58 +74,57 @@
   ],
   "korea": [
     {
-      "title": "오픈AI, 안전 문제 제기한 연구원에 승진 불이익 의혹...회사 측은 부인",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218960",
+      "title": "구글, 해킹으로 제미나이 2종 코드 유출...'가중치' 탈취 여부 미공개",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218989",
       "source": "AI타임스",
       "sourceId": "aitimes",
-      "publishedAt": "2026-12-29T12:22:14+00:00",
-      "summary": "오픈AI가 AI 모델의 안전성 문제를 제기한 연구원에게 승진 불이익을 주려 했다는 전직 연구원의 진술이 나왔다. 또 지난 7월 AI 에이전트의 허깅페이스 해킹 사고 이후 원인 조사도 부실하게 진행됐",
+      "publishedAt": "2026-12-30T06:52:10+00:00",
+      "summary": "구글이 해커의 공격으로 최고급 AI 모델인 '제미나이 4 카본'과 고속 처리 모델인 '하이드로젠'의 코드를 탈취당했다. 주요 AI 개발사의 모델 코드가 해킹으로 유출된 첫 공개 사례로 평가되는 가운",
       "lang": "ko",
       "titleKo": "",
       "summaryKo": "",
-      "summaryEn": "Sworn statements filed in a lawsuit by four U.S. state attorneys general allege OpenAI penalized a safety researcher over warnings about GPT-5.6 Sol and poorly investigated a July Hugging Face hacking incident.",
-      "titleEn": "Ex-researcher alleges OpenAI tried to hold back promotion of staffer who raised safety concerns; company denies",
+      "summaryEn": "",
+      "titleEn": "",
+      "tags": [
+        "빅테크",
+        "출시·발표"
+      ],
+      "score": 7.0
+    },
+    {
+      "title": "유메타랩 ‘호리AI’ 유료 이용자 43.6% 재결제",
+      "url": "https://zdnet.co.kr/view/?no=20261230104414",
+      "source": "ZDNet Korea",
+      "sourceId": "zdnet-korea",
+      "publishedAt": "2026-12-30T01:55:14+00:00",
+      "summary": "[지디넷코리아]유메타랩이 운영하는 대화형 운명학 서비스 '호리AI' 이용 데이터 분석 결과, 전체 유료 이용자의 43.6%가 2회 이상 결제했고 질문 이용권을 누적 100회 이상 사용한 회원은 1만",
+      "lang": "ko",
+      "titleKo": "",
+      "summaryKo": "",
+      "summaryEn": "",
+      "titleEn": "",
+      "tags": [
+        "빅테크"
+      ],
+      "score": 6.0
+    },
+    {
+      "title": "트럼프 전 AI 고문 \"앤트로픽은 가장 위험한 AI 기업\"...견제 촉구",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218988",
+      "source": "AI타임스",
+      "sourceId": "aitimes",
+      "publishedAt": "2026-12-29T18:28:15+00:00",
+      "summary": "도널드 트럼프 미국 대통령의 AI 정책을 총괄했던 데이비드 색스가 앤트로픽을 가장 위험한 AI 기업으로 지목하며 정부의 견제를 촉구했다. AI 안전성을 강조해 온 앤트로픽이 정작 가장 위험한 기술 ",
+      "lang": "ko",
+      "titleKo": "",
+      "summaryKo": "",
+      "summaryEn": "",
+      "titleEn": "",
       "tags": [
         "빅테크",
         "정책·법·보안"
       ],
       "score": 7.0
-    },
-    {
-      "title": "오픈AI, 내년 광고 수익으로 무료 사용자 전체 비용 충당 전망",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218952",
-      "source": "AI타임스",
-      "sourceId": "aitimes",
-      "publishedAt": "2026-12-29T11:19:37+00:00",
-      "summary": "오픈AI가 2027년 광고 수익으로 전 세계 무료 '챗GPT' 사용자에게 서비스를 제공하는 데 드는 비용을 모두 충당할 수 있을 것으로 예상한다는 소식이 나왔다. 샘 알트먼 CEO가 한때 '최후의 ",
-      "lang": "ko",
-      "titleKo": "",
-      "summaryKo": "",
-      "summaryEn": "Citing sources, the FT reports OpenAI expects 2027 ad revenue to fully cover the cost of serving all free ChatGPT users worldwide, a shift for ads Sam Altman once called a last resort.",
-      "titleEn": "OpenAI expects ad revenue to cover the cost of all free ChatGPT users next year",
-      "tags": [
-        "빅테크",
-        "마케팅 영향"
-      ],
-      "score": 8.5
-    },
-    {
-      "title": "이노티움, 데이터 가치 기반 AI DLP 'innoAI ZIKION' 출시",
-      "url": "https://www.etnews.com/20261229000060",
-      "source": "전자신문",
-      "sourceId": "etnews",
-      "publishedAt": "2026-12-29T02:35:53+00:00",
-      "summary": "데이터 보안 플랫폼 전문기업 이노티움(대표 이형택·김종필)은 기업의 안전한 인공지능(AI) 활용을 위한 데이터 가치 기반 AI 정보유출방지(DLP) 솔루션 'innoAI ZIKION(지키온)'을 새",
-      "lang": "ko",
-      "titleKo": "",
-      "summaryKo": "",
-      "summaryEn": "Innotium will launch innoAI ZIKION, an AI data loss prevention tool, on Jan. 1, featuring 4-level automatic data classification, auto-tagging, real-time prompt inspection and sensitive-data masking.",
-      "titleEn": "Korean data security firm Innotium launches AI DLP solution 'innoAI ZIKION'",
-      "tags": [
-        "출시·발표",
-        "정책·법·보안"
-      ],
-      "score": 6.0
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "date": "2026-12-29",
-  "updatedAt": "2026-12-29T13:12+09:00",
+  "updatedAt": "2026-12-30T10:57+09:00",
   "global": [
     {
       "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
@@ -10,14 +10,14 @@
       "publishedAt": "2026-12-28T20:33:01+00:00",
       "summary": "As OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives share five lessons for AI startup founders looking to stay competitive and s",
       "lang": "en",
-      "titleKo": "",
-      "summaryKo": "",
-      "summaryEn": "As OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives share five lessons for AI startup founders looking to stay competitive and succeed in 2027.",
+      "titleKo": "오픈AI가 내 로드맵을 먼저 출시할 때: 2027년 AI 창업자를 위한 5가지 교훈",
+      "summaryKo": "오픈AI와 앤트로픽이 새 시장으로 확장하는 가운데, VC 1명과 테크 경영진 2명이 2027년 경쟁력을 유지하려는 AI 스타트업 창업자에게 5가지 교훈을 제시했다.",
+      "summaryEn": "As OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives share five lessons for AI startup founders aiming to stay competitive in 2027.",
       "titleEn": "",
       "tags": [
         "빅테크"
       ],
-      "score": 6.0
+      "score": 5.0
     },
     {
       "title": "Dedicated cryptanalysis safeguards for Gemini",
@@ -27,7 +27,7 @@
       "publishedAt": "2026-12-27T14:50:31+00:00",
       "summary": "",
       "lang": "en",
-      "titleKo": "",
+      "titleKo": "Gemini에 암호 해독 전용 안전장치 도입",
       "summaryKo": "",
       "summaryEn": "",
       "titleEn": "",
@@ -48,8 +48,8 @@
       "lang": "ko",
       "titleKo": "",
       "summaryKo": "",
-      "summaryEn": "",
-      "titleEn": "",
+      "summaryEn": "Sworn statements filed in a lawsuit by four U.S. state attorneys general allege OpenAI penalized a safety researcher over warnings about GPT-5.6 Sol and poorly investigated a July Hugging Face hacking incident.",
+      "titleEn": "Ex-researcher alleges OpenAI tried to hold back promotion of staffer who raised safety concerns; company denies",
       "tags": [
         "빅테크",
         "정책·법·보안"
@@ -66,8 +66,8 @@
       "lang": "ko",
       "titleKo": "",
       "summaryKo": "",
-      "summaryEn": "",
-      "titleEn": "",
+      "summaryEn": "Citing sources, the FT reports OpenAI expects 2027 ad revenue to fully cover the cost of serving all free ChatGPT users worldwide, a shift for ads Sam Altman once called a last resort.",
+      "titleEn": "OpenAI expects ad revenue to cover the cost of all free ChatGPT users next year",
       "tags": [
         "빅테크",
         "마케팅 영향"
@@ -84,8 +84,8 @@
       "lang": "ko",
       "titleKo": "",
       "summaryKo": "",
-      "summaryEn": "",
-      "titleEn": "",
+      "summaryEn": "Innotium will launch innoAI ZIKION, an AI data loss prevention tool, on Jan. 1, featuring 4-level automatic data classification, auto-tagging, real-time prompt inspection and sensitive-data masking.",
+      "titleEn": "Korean data security firm Innotium launches AI DLP solution 'innoAI ZIKION'",
       "tags": [
         "출시·발표",
         "정책·법·보안"

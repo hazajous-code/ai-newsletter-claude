@@ -3267,5 +3267,48 @@
   "https://www.etnews.com/20261225000158": {
     "titleEn": "[AI-Picked Top 10 Global News of 2026] From US-China Rivalry to Anthropic's Record IPO",
     "summaryEn": "ETNews compiled the global news stories commonly picked by ChatGPT, Gemini and Claude as 2026's top 10, saying AI became a key variable in capital markets, security and geopolitics this year."
+  },
+  "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/": {
+    "titleKo": "오픈AI가 내 로드맵을 먼저 출시할 때: 2027년 AI 창업자를 위한 5가지 교훈",
+    "summaryKo": "오픈AI와 앤트로픽이 새 시장으로 확장하는 가운데, VC 1명과 테크 경영진 2명이 2027년 경쟁력을 유지하려는 AI 스타트업 창업자에게 5가지 교훈을 제시했다.",
+    "summaryEn": "As OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives share five lessons for AI startup founders aiming to stay competitive in 2027."
+  },
+  "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/": {
+    "titleKo": "Gemini에 암호 해독 전용 안전장치 도입",
+    "summaryKo": "",
+    "summaryEn": ""
+  },
+  "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/": {
+    "titleKo": "구글, Gemini가 암호 체계를 약화시키지 못하도록 안전장치 추가",
+    "summaryKo": "구글이 Gemini가 암호 체계를 약화시키는 데 쓰이지 않도록 안전장치를 추가한다고 밝혔다. 안전을 이유로 AI 모델 기능을 제한하는 것은 테크 기업에 까다로운 결정이다.",
+    "summaryEn": "Google says it is adding guardrails to keep Gemini from being used to weaken cryptography, a move that reflects how fraught it is for tech firms to restrict AI capabilities for safety."
+  },
+  "https://www.aitimes.com/news/articleView.html?idxno=218960": {
+    "titleEn": "Ex-researcher alleges OpenAI tried to hold back promotion of staffer who raised safety concerns; company denies",
+    "summaryEn": "Sworn statements filed in a lawsuit by four U.S. state attorneys general allege OpenAI penalized a safety researcher over warnings about GPT-5.6 Sol and poorly investigated a July Hugging Face hacking incident."
+  },
+  "https://www.aitimes.com/news/articleView.html?idxno=218952": {
+    "titleEn": "OpenAI expects ad revenue to cover the cost of all free ChatGPT users next year",
+    "summaryEn": "Citing sources, the FT reports OpenAI expects 2027 ad revenue to fully cover the cost of serving all free ChatGPT users worldwide, a shift for ads Sam Altman once called a last resort."
+  },
+  "https://www.etnews.com/20261229000060": {
+    "titleEn": "Korean data security firm Innotium launches AI DLP solution 'innoAI ZIKION'",
+    "summaryEn": "Innotium will launch innoAI ZIKION, an AI data loss prevention tool, on Jan. 1, featuring 4-level automatic data classification, auto-tagging, real-time prompt inspection and sensitive-data masking."
+  },
+  "https://www.aitimes.com/news/articleView.html?idxno=218775": {
+    "titleEn": "[AI Leader's Bookshelf] System Design for Backend Developers with Claude Code",
+    "summaryEn": "A recommended book by Son Kyung-deok (Youngjin.com) that builds an online auction service end to end, showing event storming, use-case analysis and domain-driven design in practice."
+  },
+  "https://zdnet.co.kr/view/?no=20261228102735": {
+    "titleEn": "Koramco-led consortium to build ₩4 trillion AI data center complex in Chuncheon, Korea",
+    "summaryEn": "Koramco Asset Management, with LG Electronics, LS Electric and 6 others, plans a 240MW AI data center complex in Chuncheon, breaking ground in H2 next year and starting operations from 2029."
+  },
+  "https://zdnet.co.kr/view/?no=20261228101541": {
+    "titleEn": "Gyeonggi Content Agency releases four free guidebooks on using AI in game development",
+    "summaryEn": "Gyeonggi Content Agency published four free guidebooks on AI use by small game studios, including NC AI's VARCO; one studio applied it to 364 of 439 3D models, cutting work time by about 64%."
+  },
+  "https://www.aitimes.com/news/articleView.html?idxno=218905": {
+    "titleEn": "Claude improves by fixing its own harness; all 7 AI models succeed at self-improvement",
+    "summaryEn": "Researchers from Waterloo, UBC and Carnegie Mellon released RSIBench; all 7 major AI models improved by modifying their own execution harness, with Anthropic's Claude Opus 5 gaining the most."
   }
 }

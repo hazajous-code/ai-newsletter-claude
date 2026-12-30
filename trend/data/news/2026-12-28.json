@@ -1,6 +1,6 @@
 {
   "date": "2026-12-28",
-  "updatedAt": "2026-12-28T11:02+09:00",
+  "updatedAt": "2026-12-28T09:00+09:00",
   "global": [
     {
       "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
@@ -10,9 +10,9 @@
       "publishedAt": "2026-12-27T19:32:22+00:00",
       "summary": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.",
       "lang": "en",
-      "titleKo": "",
-      "summaryKo": "",
-      "summaryEn": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.",
+      "titleKo": "구글, Gemini가 암호 체계를 약화시키지 못하도록 안전장치 추가",
+      "summaryKo": "구글이 Gemini가 암호 체계를 약화시키는 데 쓰이지 않도록 안전장치를 추가한다고 밝혔다. 안전을 이유로 AI 모델 기능을 제한하는 것은 테크 기업에 까다로운 결정이다.",
+      "summaryEn": "Google says it is adding guardrails to keep Gemini from being used to weaken cryptography, a move that reflects how fraught it is for tech firms to restrict AI capabilities for safety.",
       "titleEn": "",
       "tags": [
         "빅테크",
@@ -28,7 +28,7 @@
       "publishedAt": "2026-12-27T14:50:31+00:00",
       "summary": "",
       "lang": "en",
-      "titleKo": "",
+      "titleKo": "Gemini에 암호 해독 전용 안전장치 도입",
       "summaryKo": "",
       "summaryEn": "",
       "titleEn": "",
@@ -49,8 +49,8 @@
       "lang": "ko",
       "titleKo": "",
       "summaryKo": "",
-      "summaryEn": "",
-      "titleEn": "",
+      "summaryEn": "A recommended book by Son Kyung-deok (Youngjin.com) that builds an online auction service end to end, showing event storming, use-case analysis and domain-driven design in practice.",
+      "titleEn": "[AI Leader's Bookshelf] System Design for Backend Developers with Claude Code",
       "tags": [
         "빅테크"
       ],
@@ -66,8 +66,8 @@
       "lang": "ko",
       "titleKo": "",
       "summaryKo": "",
-      "summaryEn": "",
-      "titleEn": "",
+      "summaryEn": "Koramco Asset Management, with LG Electronics, LS Electric and 6 others, plans a 240MW AI data center complex in Chuncheon, breaking ground in H2 next year and starting operations from 2029.",
+      "titleEn": "Koramco-led consortium to build ₩4 trillion AI data center complex in Chuncheon, Korea",
       "tags": [
         "빅테크"
       ],
@@ -83,8 +83,8 @@
       "lang": "ko",
       "titleKo": "",
       "summaryKo": "",
-      "summaryEn": "",
-      "titleEn": "",
+      "summaryEn": "Gyeonggi Content Agency published four free guidebooks on AI use by small game studios, including NC AI's VARCO; one studio applied it to 364 of 439 3D models, cutting work time by about 64%.",
+      "titleEn": "Gyeonggi Content Agency releases four free guidebooks on using AI in game development",
       "tags": [
         "출시·발표"
       ],
@@ -100,8 +100,8 @@
       "lang": "ko",
       "titleKo": "",
       "summaryKo": "",
-      "summaryEn": "",
-      "titleEn": "",
+      "summaryEn": "Researchers from Waterloo, UBC and Carnegie Mellon released RSIBench; all 7 major AI models improved by modifying their own execution harness, with Anthropic's Claude Opus 5 gaining the most.",
+      "titleEn": "Claude improves by fixing its own harness; all 7 AI models succeed at self-improvement",
       "tags": [
         "빅테크"
       ],

@@ -1,6 +1,6 @@
 {
   "date": "2026-12-30",
-  "updatedAt": "2026-12-30T11:35+09:00",
+  "updatedAt": "2026-12-31T10:57+09:00",
   "global": [
     {
       "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
@@ -10,14 +10,14 @@
       "publishedAt": "2026-12-30T00:02:26+00:00",
       "summary": "If you think anything is private anymore, ask Alexandr Wang how his day is going.",
       "lang": "en",
-      "titleKo": "",
-      "summaryKo": "",
-      "summaryEn": "If you think anything is private anymore, ask Alexandr Wang how his day is going.",
+      "titleKo": "AI 장밋빛 전망 내세운 메타, 비공개 자리에선 최고AI책임자가 다른 그림 제시",
+      "summaryKo": "메타는 AI에 대해 낙관적인 메시지를 내왔지만, 최고AI책임자 알렉산더 왕은 비공개 자리에서 이와 다른 전망을 내놓은 것으로 드러났다.",
+      "summaryEn": "Meta has publicly promoted an upbeat story about AI, but its chief AI officer, Alexandr Wang, painted a different picture in private remarks that have now surfaced.",
       "titleEn": "",
       "tags": [
         "빅테크"
       ],
-      "score": 6.0
+      "score": 5.0
     },
     {
       "title": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
@@ -27,14 +27,14 @@
       "publishedAt": "2026-12-29T22:44:41+00:00",
       "summary": "Alexandr Wang, Meta's 29-year-old AI chief, told a room of startup founders at a private event this year that the AI his company and others are developing would \"obviousl",
       "lang": "en",
-      "titleKo": "",
-      "summaryKo": "",
-      "summaryEn": "Alexandr Wang, Meta's 29-year-old AI chief, told a room of startup founders at a private event this year that the AI his company and others are developing would \"obviously\" outrun their capabilities at some point, report",
+      "titleKo": "메타 AI 수장 알렉산더 왕, 비공개 자리서 \"인간은 어리석다\"…일하지 않는 포스트 AI 사회 예측",
+      "summaryKo": "NYT가 입수한 녹음에 따르면 메타의 AI 수장 알렉산더 왕(29)은 올해 스타트업 창업자 대상 비공개 행사에서 AI가 결국 인간 능력을 \"당연히\" 앞지를 것이라고 말했다.",
+      "summaryEn": "In a recording obtained by The New York Times, Meta AI chief Alexandr Wang, 29, told founders at a private event this year that AI would \"obviously\" outrun human capabilities at some point.",
       "titleEn": "",
       "tags": [
         "빅테크"
       ],
-      "score": 6.0
+      "score": 5.0
     },
     {
       "title": "The latest AI news we announced in December 2026",
@@ -44,32 +44,15 @@
       "publishedAt": "2026-12-29T15:00:00+00:00",
       "summary": "Curved arc highlighting Frontier & creative models above cards for Gemini Titanium, Nano Banana 3, and Lyria 4 on light blue.",
       "lang": "en",
-      "titleKo": "",
-      "summaryKo": "",
-      "summaryEn": "Curved arc highlighting Frontier & creative models above cards for Gemini Titanium, Nano Banana 3, and Lyria 4 on light blue.",
+      "titleKo": "구글, 2026년 12월 AI 발표 총정리",
+      "summaryKo": "구글이 12월 한 달간 발표한 AI 소식을 정리했다. 프런티어·크리에이티브 모델로 Gemini Titanium, Nano Banana 3, Lyria 4 등이 포함됐다.",
+      "summaryEn": "Google rounds up its AI announcements from December 2026, highlighting frontier and creative models including Gemini Titanium, Nano Banana 3 and Lyria 4.",
       "titleEn": "",
       "tags": [
         "빅테크",
         "출시·발표"
       ],
-      "score": 8.0
-    },
-    {
-      "title": "Dedicated cryptanalysis safeguards for Gemini",
-      "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
-      "source": "Google DeepMind Blog",
-      "sourceId": "google-deepmind",
-      "publishedAt": "2026-12-27T14:50:31+00:00",
-      "summary": "",
-      "lang": "en",
-      "titleKo": "Gemini에 암호 해독 전용 안전장치 도입",
-      "summaryKo": "",
-      "summaryEn": "",
-      "titleEn": "",
-      "tags": [
-        "빅테크"
-      ],
-      "score": 5.0
+      "score": 7.0
     }
   ],
   "korea": [
@@ -83,8 +66,8 @@
       "lang": "ko",
       "titleKo": "",
       "summaryKo": "",
-      "summaryEn": "",
-      "titleEn": "",
+      "summaryEn": "Google said attackers breached an isolated cloud test environment on Dec. 24-25 via an employee-credential flaw and copied code for Gemini 4 Carbon and Gemini 4 Hydrogen; it has not said whether model weights leaked.",
+      "titleEn": "Google Hacked: Code for Two Gemini Models Stolen, Unclear Whether Model Weights Were Taken",
       "tags": [
         "빅테크",
         "출시·발표"
@@ -92,12 +75,12 @@
       "score": 7.0
     },
     {
-      "title": "유메타랩 ‘호리AI’ 유료 이용자 43.6% 재결제",
-      "url": "https://zdnet.co.kr/view/?no=20261230104414",
-      "source": "ZDNet Korea",
-      "sourceId": "zdnet-korea",
-      "publishedAt": "2026-12-30T01:55:14+00:00",
-      "summary": "[지디넷코리아]유메타랩이 운영하는 대화형 운명학 서비스 '호리AI' 이용 데이터 분석 결과, 전체 유료 이용자의 43.6%가 2회 이상 결제했고 질문 이용권을 누적 100회 이상 사용한 회원은 1만",
+      "title": "[12월29일] 2026년 AI 결산 : 예상을 앞지른 기술, 시험대에 오른 산업",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218957",
+      "source": "AI타임스",
+      "sourceId": "aitimes",
+      "publishedAt": "2026-12-30T06:50:00+00:00",
+      "summary": "지금으로부터 1년 전, 우리는 AI가 어디까지 발전할 수 있을지를 놓고 다양한 전망을 내놓았습니다. 2026년을 마무리하는 지금, AI는 당시의 예상을 훌쩍 뛰어넘었고 오히려 인간과 사회가 그 속도",
       "lang": "ko",
       "titleKo": "",
       "summaryKo": "",
@@ -109,22 +92,21 @@
       "score": 6.0
     },
     {
-      "title": "트럼프 전 AI 고문 \"앤트로픽은 가장 위험한 AI 기업\"...견제 촉구",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218988",
-      "source": "AI타임스",
-      "sourceId": "aitimes",
-      "publishedAt": "2026-12-29T18:28:15+00:00",
-      "summary": "도널드 트럼프 미국 대통령의 AI 정책을 총괄했던 데이비드 색스가 앤트로픽을 가장 위험한 AI 기업으로 지목하며 정부의 견제를 촉구했다. AI 안전성을 강조해 온 앤트로픽이 정작 가장 위험한 기술 ",
+      "title": "유메타랩 ‘호리AI’ 유료 이용자 43.6% 재결제",
+      "url": "https://zdnet.co.kr/view/?no=20261230104414",
+      "source": "ZDNet Korea",
+      "sourceId": "zdnet-korea",
+      "publishedAt": "2026-12-30T01:55:14+00:00",
+      "summary": "[지디넷코리아]유메타랩이 운영하는 대화형 운명학 서비스 '호리AI' 이용 데이터 분석 결과, 전체 유료 이용자의 43.6%가 2회 이상 결제했고 질문 이용권을 누적 100회 이상 사용한 회원은 1만",
       "lang": "ko",
       "titleKo": "",
       "summaryKo": "",
-      "summaryEn": "",
-      "titleEn": "",
+      "summaryEn": "Umetalab's conversational fortune-telling service Hori AI says 43.6% of paying users purchased twice or more; it has 366,479 sign-ups and about KRW 3 billion in cumulative revenue since its February beta.",
+      "titleEn": "Korean AI Fortune-Telling App 'Hori AI' Sees 43.6% of Paying Users Buy Again",
       "tags": [
-        "빅테크",
-        "정책·법·보안"
+        "빅테크"
       ],
-      "score": 7.0
+      "score": 5.0
     }
   ]
 }

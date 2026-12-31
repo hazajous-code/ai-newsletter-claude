@@ -1,39 +1,71 @@
 {
-  "date": "2026-12-30",
-  "updatedAt": "2026-12-31T10:58+09:00",
+  "date": "2026-12-31",
+  "updatedAt": "2026-12-31T11:21+09:00",
   "global": [
     {
-      "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
-      "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
+      "title": "How to get the AI pop-ups in your Google Docs to go away",
+      "url": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
       "source": "TechCrunch",
       "sourceId": "techcrunch",
-      "publishedAt": "2026-12-30T00:02:26+00:00",
-      "summary": "If you think anything is private anymore, ask Alexandr Wang how his day is going.",
+      "publishedAt": "2026-12-30T15:27:00+00:00",
+      "summary": "Here's what you need to do to get those pesky \"write with Gemini\" pop-ups to go away.",
       "lang": "en",
-      "titleKo": "AI 장밋빛 전망 내세운 메타, 비공개 자리에선 최고AI책임자가 다른 그림 제시",
-      "summaryKo": "메타는 AI에 대해 낙관적인 메시지를 내왔지만, 최고AI책임자 알렉산더 왕은 비공개 자리에서 이와 다른 전망을 내놓은 것으로 드러났다.",
-      "summaryEn": "Meta has publicly promoted an upbeat story about AI, but its chief AI officer, Alexandr Wang, painted a different picture in private remarks that have now surfaced.",
+      "titleKo": "",
+      "summaryKo": "",
+      "summaryEn": "Here's what you need to do to get those pesky \"write with Gemini\" pop-ups to go away.",
       "titleEn": "",
       "tags": [
         "빅테크"
       ],
-      "score": 5.0
+      "score": 6.0
     },
     {
-      "title": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
+      "title": "Google’s Gemini AI code breach is being investigated by the FBI",
+      "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
       "source": "The Verge",
       "sourceId": "the-verge",
-      "publishedAt": "2026-12-29T22:44:41+00:00",
-      "summary": "Alexandr Wang, Meta's 29-year-old AI chief, told a room of startup founders at a private event this year that the AI his company and others are developing would \"obviousl",
+      "publishedAt": "2026-12-30T14:28:47+00:00",
+      "summary": "The FBI is reportedly investigating the cyberattack against Google that enabled hackers to steal code from two recently released Gemini AI models. Citing \"a person famili",
       "lang": "en",
-      "titleKo": "메타 AI 수장 알렉산더 왕, 비공개 자리서 \"인간은 어리석다\"…일하지 않는 포스트 AI 사회 예측",
-      "summaryKo": "NYT가 입수한 녹음에 따르면 메타의 AI 수장 알렉산더 왕(29)은 올해 스타트업 창업자 대상 비공개 행사에서 AI가 결국 인간 능력을 \"당연히\" 앞지를 것이라고 말했다.",
-      "summaryEn": "In a recording obtained by The New York Times, Meta AI chief Alexandr Wang, 29, told founders at a private event this year that AI would \"obviously\" outrun human capabilities at some point.",
+      "titleKo": "",
+      "summaryKo": "",
+      "summaryEn": "The FBI is reportedly investigating the cyberattack against Google that enabled hackers to steal code from two recently released Gemini AI models. Citing \"a person familiar with the matter,\" the Financial Times reports t",
       "titleEn": "",
       "tags": [
         "빅테크"
       ],
+      "score": 6.0
+    },
+    {
+      "title": "AI Agents Are Destroying Online Privacy in Entirely New Ways",
+      "url": "https://www.wired.com/story/expired-tired-wired-ai-agents-privacy/",
+      "source": "WIRED",
+      "sourceId": "wired",
+      "publishedAt": "2026-12-30T11:00:00+00:00",
+      "summary": "If you think targeted advertising is bad—wait until you see what happens when you ask AI agents to fix your life.",
+      "lang": "en",
+      "titleKo": "",
+      "summaryKo": "",
+      "summaryEn": "If you think targeted advertising is bad—wait until you see what happens when you ask AI agents to fix your life.",
+      "titleEn": "",
+      "tags": [
+        "마케팅 영향"
+      ],
+      "score": 6.5
+    },
+    {
+      "title": "Job titles of the future: Neural implant trainer",
+      "url": "https://www.technologyreview.com/2026/12/30/1151811/job-titles-nicholas-card-neural-implant-trainer/",
+      "source": "MIT Technology Review",
+      "sourceId": "mit-tech-review",
+      "publishedAt": "2026-12-30T10:00:00+00:00",
+      "summary": "One morning in the summer of 2023, Nicholas Card sat down for the first of 84 training sessions with Casey Harrell, a climate activist whose speech was greatly impaired b",
+      "lang": "en",
+      "titleKo": "",
+      "summaryKo": "",
+      "summaryEn": "One morning in the summer of 2023, Nicholas Card sat down for the first of 84 training sessions with Casey Harrell, a climate activist whose speech was greatly impaired by amyotrophic lateral sclerosis (ALS). Days earlie",
+      "titleEn": "",
+      "tags": [],
       "score": 5.0
     },
     {
@@ -57,17 +89,51 @@
   ],
   "korea": [
     {
-      "title": "구글, 해킹으로 제미나이 2종 코드 유출...'가중치' 탈취 여부 미공개",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218989",
+      "title": "\"묻는 AI에서 일 맡기는 AI로\" - 12월 영풍문고 AI 베스트셀러 10선",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=219028",
       "source": "AI타임스",
       "sourceId": "aitimes",
-      "publishedAt": "2026-12-30T06:52:10+00:00",
-      "summary": "구글이 해커의 공격으로 최고급 AI 모델인 '제미나이 4 카본'과 고속 처리 모델인 '하이드로젠'의 코드를 탈취당했다. 주요 AI 개발사의 모델 코드가 해킹으로 유출된 첫 공개 사례로 평가되는 가운",
+      "publishedAt": "2026-12-31T09:00:00+00:00",
+      "summary": "\"묻는 AI에서 일 맡기는 AI로\"2026년 12월 영풍문고 AI 베스트셀러 10선 상세보기 2026년을 마무리하는 12월의 마지막 날, 영풍문고 AI 분야 도서를 결산한다. 12월 순위에는 한 해",
       "lang": "ko",
       "titleKo": "",
       "summaryKo": "",
-      "summaryEn": "Google said attackers breached an isolated cloud test environment on Dec. 24-25 via an employee-credential flaw and copied code for Gemini 4 Carbon and Gemini 4 Hydrogen; it has not said whether model weights leaked.",
-      "titleEn": "Google Hacked: Code for Two Gemini Models Stolen, Unclear Whether Model Weights Were Taken",
+      "summaryEn": "",
+      "titleEn": "",
+      "tags": [
+        "빅테크"
+      ],
+      "score": 6.0
+    },
+    {
+      "title": "앤트로픽도 해킹 표적...구글과 비슷한 시기 침입 차단",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=219037",
+      "source": "AI타임스",
+      "sourceId": "aitimes",
+      "publishedAt": "2026-12-31T07:06:18+00:00",
+      "summary": "구글이 해킹으로 '제미나이' 모델의 코드를 탈취당한 가운데 앤트로픽도 비슷한 시기에 해킹 표적이 됐던 것으로 알려졌다. 앤트로픽은 시스템 침입 시도를 차단했으며, AI 모델 가중치를 비롯한 주요 기",
+      "lang": "ko",
+      "titleKo": "",
+      "summaryKo": "",
+      "summaryEn": "",
+      "titleEn": "",
+      "tags": [
+        "빅테크"
+      ],
+      "score": 6.0
+    },
+    {
+      "title": "LG전자, CES서 AI 전장 솔루션 'LG 온스파이어' 공개",
+      "url": "https://zdnet.co.kr/view/?no=20261231082520",
+      "source": "ZDNet Korea",
+      "sourceId": "zdnet-korea",
+      "publishedAt": "2026-12-31T01:00:04+00:00",
+      "summary": "[지디넷코리아]LG전자가 새해 1월 첫째주 미국에서 열리는 CES 2027에서 통합 전장 솔루션 'LG 온스파이어'(LG Onspire)를 공개한다고 31일 밝혔다. 인공지능(AI) 중심 자동차(A",
+      "lang": "ko",
+      "titleKo": "",
+      "summaryKo": "",
+      "summaryEn": "",
+      "titleEn": "",
       "tags": [
         "빅테크",
         "출시·발표"
@@ -75,38 +141,22 @@
       "score": 7.0
     },
     {
-      "title": "[12월29일] 2026년 AI 결산 : 예상을 앞지른 기술, 시험대에 오른 산업",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218957",
-      "source": "AI타임스",
-      "sourceId": "aitimes",
-      "publishedAt": "2026-12-30T06:50:00+00:00",
-      "summary": "지금으로부터 1년 전, 우리는 AI가 어디까지 발전할 수 있을지를 놓고 다양한 전망을 내놓았습니다. 2026년을 마무리하는 지금, AI는 당시의 예상을 훌쩍 뛰어넘었고 오히려 인간과 사회가 그 속도",
-      "lang": "ko",
-      "titleKo": "",
-      "summaryKo": "",
-      "summaryEn": "AI Times' year-end review says AI in 2026 outran last year's forecasts, from open-source agent OpenClaw to Claude Code and Codex, and late-year personal agents like Meta's Muse and OpenAI's Skydive.",
-      "titleEn": "[Dec. 29] 2026 AI Year in Review: Tech Outpaced Forecasts, Industry Put to the Test",
-      "tags": [
-        "빅테크"
-      ],
-      "score": 6.0
-    },
-    {
-      "title": "유메타랩 ‘호리AI’ 유료 이용자 43.6% 재결제",
-      "url": "https://zdnet.co.kr/view/?no=20261230104414",
+      "title": "SK하이닉스, 지역 청소년 8785명 AI 교육 지원",
+      "url": "https://zdnet.co.kr/view/?no=20261231090934",
       "source": "ZDNet Korea",
       "sourceId": "zdnet-korea",
-      "publishedAt": "2026-12-30T01:55:14+00:00",
-      "summary": "[지디넷코리아]유메타랩이 운영하는 대화형 운명학 서비스 '호리AI' 이용 데이터 분석 결과, 전체 유료 이용자의 43.6%가 2회 이상 결제했고 질문 이용권을 누적 100회 이상 사용한 회원은 1만",
+      "publishedAt": "2026-12-31T00:58:29+00:00",
+      "summary": "[지디넷코리아]SK하이닉스는 지역 청소년을 위한 인공지능(AI)·디지털 교육사업 '행복AI스터디랩'에 지난해 1월부터 올해 9월까지 연인원 8785명이 참여했다고 31일 밝혔다. 연인원은 같은 사람",
       "lang": "ko",
       "titleKo": "",
       "summaryKo": "",
-      "summaryEn": "Umetalab's conversational fortune-telling service Hori AI says 43.6% of paying users purchased twice or more; it has 366,479 sign-ups and about KRW 3 billion in cumulative revenue since its February beta.",
-      "titleEn": "Korean AI Fortune-Telling App 'Hori AI' Sees 43.6% of Paying Users Buy Again",
+      "summaryEn": "",
+      "titleEn": "",
       "tags": [
-        "빅테크"
+        "빅테크",
+        "정책·법·보안"
       ],
-      "score": 5.0
+      "score": 7.0
     }
   ]
 }

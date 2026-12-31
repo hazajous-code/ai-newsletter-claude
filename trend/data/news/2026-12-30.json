@@ -1,6 +1,6 @@
 {
   "date": "2026-12-30",
-  "updatedAt": "2026-12-31T10:57+09:00",
+  "updatedAt": "2026-12-31T10:58+09:00",
   "global": [
     {
       "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
@@ -84,8 +84,8 @@
       "lang": "ko",
       "titleKo": "",
       "summaryKo": "",
-      "summaryEn": "",
-      "titleEn": "",
+      "summaryEn": "AI Times' year-end review says AI in 2026 outran last year's forecasts, from open-source agent OpenClaw to Claude Code and Codex, and late-year personal agents like Meta's Muse and OpenAI's Skydive.",
+      "titleEn": "[Dec. 29] 2026 AI Year in Review: Tech Outpaced Forecasts, Industry Put to the Test",
       "tags": [
         "빅테크"
       ],

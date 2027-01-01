@@ -1,0 +1,128 @@
+{
+  "date": "2027-01-01",
+  "updatedAt": "2027-01-01T11:35+09:00",
+  "global": [
+    {
+      "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
+      "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
+      "source": "TechCrunch",
+      "sourceId": "techcrunch",
+      "publishedAt": "2026-12-31T18:30:00+00:00",
+      "summary": "From Apple's repeatedly delayed Siri AI to OpenAI's messy \"super app\" launch, here's a look at the AI projects that shut down or missed expectations.",
+      "lang": "en",
+      "titleKo": "",
+      "summaryKo": "",
+      "summaryEn": "From Apple's repeatedly delayed Siri AI to OpenAI's messy \"super app\" launch, here's a look at the AI projects that shut down or missed expectations.",
+      "titleEn": "",
+      "tags": [
+        "빅테크"
+      ],
+      "score": 6.0
+    },
+    {
+      "title": "The latest AI news we announced in December 2026",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
+      "source": "Google AI Blog",
+      "sourceId": "google-ai-blog",
+      "publishedAt": "2026-12-29T15:00:00+00:00",
+      "summary": "Curved arc highlighting Frontier & creative models above cards for Gemini Titanium, Nano Banana 3, and Lyria 4 on light blue.",
+      "lang": "en",
+      "titleKo": "구글, 2026년 12월 AI 발표 총정리",
+      "summaryKo": "구글이 12월 한 달간 발표한 AI 소식을 정리했다. 프런티어·크리에이티브 모델로 Gemini Titanium, Nano Banana 3, Lyria 4 등이 포함됐다.",
+      "summaryEn": "Google rounds up its AI announcements from December 2026, highlighting frontier and creative models including Gemini Titanium, Nano Banana 3 and Lyria 4.",
+      "titleEn": "",
+      "tags": [
+        "빅테크",
+        "출시·발표"
+      ],
+      "score": 7.0
+    }
+  ],
+  "korea": [
+    {
+      "title": "엔비디아, AI 칩 연산량 점유율 63%...구글 TPU 25%로 추격",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=219090",
+      "source": "AI타임스",
+      "sourceId": "aitimes",
+      "publishedAt": "2027-01-01T11:24:49+00:00",
+      "summary": "엔비디아가 전 세계 신규 AI 칩의 연산 능력 공급량에서 63%의 점유율을 기록한 것으로 나타났다. 자체 개발한 텐서처리장치(TPU)를 앞세운 구글도 25%를 차지, 엔비디아 중심의 AI 반도체 시",
+      "lang": "ko",
+      "titleKo": "",
+      "summaryKo": "",
+      "summaryEn": "",
+      "titleEn": "",
+      "tags": [
+        "빅테크"
+      ],
+      "score": 6.0
+    },
+    {
+      "title": "앤트로픽 이어 오픈AI도 소스코드 무단 전송...6개월 만에 차단",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=219084",
+      "source": "AI타임스",
+      "sourceId": "aitimes",
+      "publishedAt": "2027-01-01T09:53:50+00:00",
+      "summary": "앤트로픽에 이어 오픈AI도 사용자 동의 없이 PC에 저장된 데이터를 수집한 것으로 드러났다. AI 모델 학습과 데이터 수집 기능을 모두 꺼도 사용자 PC의 소스코드가 서버로 전송되는 버그가 6개월 ",
+      "lang": "ko",
+      "titleKo": "",
+      "summaryKo": "",
+      "summaryEn": "",
+      "titleEn": "",
+      "tags": [
+        "빅테크"
+      ],
+      "score": 6.0
+    },
+    {
+      "title": "[써보고서] 덕담부터 모닝콜까지…'모두의AI'와 맞은 새해 첫날",
+      "url": "https://zdnet.co.kr/view/?no=20270101101404",
+      "source": "ZDNet Korea",
+      "sourceId": "zdnet-korea",
+      "publishedAt": "2027-01-01T01:24:13+00:00",
+      "summary": "[지디넷코리아]해마다 새해 첫날이면 휴대전화를 들고 한참을 고민하게 된다. 지난해와 똑같은 인사말을 보내기는 멋쩍고 그렇다고 재치 있는 덕담이 쉽게 떠오르는 것도 아니다.인공지능(AI)이라면 어떤 ",
+      "lang": "ko",
+      "titleKo": "",
+      "summaryKo": "",
+      "summaryEn": "",
+      "titleEn": "",
+      "tags": [
+        "빅테크"
+      ],
+      "score": 6.0
+    },
+    {
+      "title": "노태문 삼성전자 사장, 한국전자정보통신산업진흥회장 취임…AI 전환 주도",
+      "url": "https://www.etnews.com/20270101000046",
+      "source": "전자신문",
+      "sourceId": "etnews",
+      "publishedAt": "2027-01-01T01:02:36+00:00",
+      "summary": "노태문 삼성전자 대표이사 사장이 1일 한국전자정보통신산업진흥회(KEA) 신임 회장에 취임했다. 인공지능(AI) 가전과 로봇 등 신산업 육성부터 제조 현장의 AI 전환(AX)까지 국내 전자·IT 산업",
+      "lang": "ko",
+      "titleKo": "",
+      "summaryKo": "",
+      "summaryEn": "",
+      "titleEn": "",
+      "tags": [
+        "빅테크"
+      ],
+      "score": 6.0
+    },
+    {
+      "title": "[AI 선정 2027 핫이슈] 'AI 반도체 2차 패권전쟁'·'피지컬 AI 현장 진입' 등",
+      "url": "https://www.etnews.com/20270101000045",
+      "source": "전자신문",
+      "sourceId": "etnews",
+      "publishedAt": "2027-01-01T00:54:18+00:00",
+      "summary": "〈편집자주〉챗GPT·제미나이·클로드 3개 주요 생성형 인공지능(AI) 서비스가 전자신문 관점에서 선정한 올해 핫이슈 가운데 공통으로 꼽은 내용을 정리했다. 이들 AI 서비스는 올해는 AI 기술 경쟁",
+      "lang": "ko",
+      "titleKo": "",
+      "summaryKo": "",
+      "summaryEn": "",
+      "titleEn": "",
+      "tags": [
+        "빅테크"
+      ],
+      "score": 6.0
+    }
+  ]
+}

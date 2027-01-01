@@ -1,6 +1,11 @@
 {
   "dates": [
     {
+      "date": "2027-01-01",
+      "global": 2,
+      "korea": 5
+    },
+    {
       "date": "2026-12-31",
       "global": 4,
       "korea": 4

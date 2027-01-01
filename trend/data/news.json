@@ -1,6 +1,6 @@
 {
   "date": "2026-12-31",
-  "updatedAt": "2026-12-31T11:21+09:00",
+  "updatedAt": "2027-01-01T10:57+09:00",
   "global": [
     {
       "title": "How to get the AI pop-ups in your Google Docs to go away",
@@ -10,14 +10,14 @@
       "publishedAt": "2026-12-30T15:27:00+00:00",
       "summary": "Here's what you need to do to get those pesky \"write with Gemini\" pop-ups to go away.",
       "lang": "en",
-      "titleKo": "",
-      "summaryKo": "",
-      "summaryEn": "Here's what you need to do to get those pesky \"write with Gemini\" pop-ups to go away.",
+      "titleKo": "구글 문서의 AI 팝업 끄는 방법",
+      "summaryKo": "구글 문서에 뜨는 'Gemini로 작성(write with Gemini)' 팝업을 없애는 방법을 안내한다.",
+      "summaryEn": "A guide to making the \"write with Gemini\" pop-ups in Google Docs go away.",
       "titleEn": "",
       "tags": [
         "빅테크"
       ],
-      "score": 6.0
+      "score": 5.0
     },
     {
       "title": "Google’s Gemini AI code breach is being investigated by the FBI",
@@ -27,14 +27,14 @@
       "publishedAt": "2026-12-30T14:28:47+00:00",
       "summary": "The FBI is reportedly investigating the cyberattack against Google that enabled hackers to steal code from two recently released Gemini AI models. Citing \"a person famili",
       "lang": "en",
-      "titleKo": "",
-      "summaryKo": "",
-      "summaryEn": "The FBI is reportedly investigating the cyberattack against Google that enabled hackers to steal code from two recently released Gemini AI models. Citing \"a person familiar with the matter,\" the Financial Times reports t",
+      "titleKo": "FBI, 구글 Gemini AI 코드 유출 사건 수사",
+      "summaryKo": "FT에 따르면 FBI가 최근 공개된 Gemini AI 모델 두 종의 코드가 해커에게 탈취된 구글 사이버 공격을 수사 중이며, 구글은 FBI와 협력하고 있다.",
+      "summaryEn": "The FBI is reportedly investigating a cyberattack on Google in which hackers stole code from two recently released Gemini AI models, the Financial Times reports; Google is working with the agency.",
       "titleEn": "",
       "tags": [
         "빅테크"
       ],
-      "score": 6.0
+      "score": 5.0
     },
     {
       "title": "AI Agents Are Destroying Online Privacy in Entirely New Ways",
@@ -44,29 +44,14 @@
       "publishedAt": "2026-12-30T11:00:00+00:00",
       "summary": "If you think targeted advertising is bad—wait until you see what happens when you ask AI agents to fix your life.",
       "lang": "en",
-      "titleKo": "",
-      "summaryKo": "",
-      "summaryEn": "If you think targeted advertising is bad—wait until you see what happens when you ask AI agents to fix your life.",
+      "titleKo": "AI 에이전트, 전혀 새로운 방식으로 온라인 프라이버시를 무너뜨린다",
+      "summaryKo": "타깃 광고가 문제라고 생각한다면, AI 에이전트에게 삶의 문제 해결을 맡겼을 때 벌어지는 일은 그보다 더하다는 내용이다.",
+      "summaryEn": "If targeted advertising seems bad, the piece argues, asking AI agents to fix your life creates new and greater privacy problems.",
       "titleEn": "",
       "tags": [
         "마케팅 영향"
       ],
-      "score": 6.5
-    },
-    {
-      "title": "Job titles of the future: Neural implant trainer",
-      "url": "https://www.technologyreview.com/2026/12/30/1151811/job-titles-nicholas-card-neural-implant-trainer/",
-      "source": "MIT Technology Review",
-      "sourceId": "mit-tech-review",
-      "publishedAt": "2026-12-30T10:00:00+00:00",
-      "summary": "One morning in the summer of 2023, Nicholas Card sat down for the first of 84 training sessions with Casey Harrell, a climate activist whose speech was greatly impaired b",
-      "lang": "en",
-      "titleKo": "",
-      "summaryKo": "",
-      "summaryEn": "One morning in the summer of 2023, Nicholas Card sat down for the first of 84 training sessions with Casey Harrell, a climate activist whose speech was greatly impaired by amyotrophic lateral sclerosis (ALS). Days earlie",
-      "titleEn": "",
-      "tags": [],
-      "score": 5.0
+      "score": 5.5
     },
     {
       "title": "The latest AI news we announced in December 2026",
@@ -98,8 +83,8 @@
       "lang": "ko",
       "titleKo": "",
       "summaryKo": "",
-      "summaryEn": "",
-      "titleEn": "",
+      "summaryEn": "Korean bookstore chain Youngpoong's December AI bestseller list was led by books on delegating work to AI, topped by Gilbut's guide to getting started with Claude Code, followed by a revised Gemini how-to.",
+      "titleEn": "From Asking AI to Delegating to It: Youngpoong Bookstore's Top 10 AI Bestsellers for December",
       "tags": [
         "빅테크"
       ],
@@ -115,8 +100,8 @@
       "lang": "ko",
       "titleKo": "",
       "summaryKo": "",
-      "summaryEn": "",
-      "titleEn": "",
+      "summaryEn": "Reuters reports Anthropic detected and blocked a system intrusion attempt similar to the attack on Google; no damage to its source code, models, weights, or customer and employee data was found.",
+      "titleEn": "Anthropic Also Targeted by Hackers, Blocked Intrusion Around the Same Time as Google Breach",
       "tags": [
         "빅테크"
       ],
@@ -132,13 +117,13 @@
       "lang": "ko",
       "titleKo": "",
       "summaryKo": "",
-      "summaryEn": "",
-      "titleEn": "",
+      "summaryEn": "LG Electronics will unveil LG Onspire, an integrated vehicle solution for AI-defined vehicles, at CES 2027, applying AI across sensing, high-performance computing, connectivity, displays and AI agents.",
+      "titleEn": "LG Electronics to Unveil 'LG Onspire' AI Automotive Solution at CES 2027",
       "tags": [
         "빅테크",
         "출시·발표"
       ],
-      "score": 7.0
+      "score": 6.0
     },
     {
       "title": "SK하이닉스, 지역 청소년 8785명 AI 교육 지원",
@@ -150,13 +135,13 @@
       "lang": "ko",
       "titleKo": "",
       "summaryKo": "",
-      "summaryEn": "",
-      "titleEn": "",
+      "summaryEn": "SK hynix said 8,785 participants (cumulative) joined its 'Happy AI Study Lab' youth AI and digital education program from January 2025 to September 2026, across 188 programs at five sites including Icheon.",
+      "titleEn": "SK hynix's Youth AI Education Program Reaches 8,785 Participants",
       "tags": [
         "빅테크",
         "정책·법·보안"
       ],
-      "score": 7.0
+      "score": 6.0
     }
   ]
 }

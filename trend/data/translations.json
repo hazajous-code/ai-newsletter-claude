@@ -3341,5 +3341,41 @@
   "https://www.aitimes.com/news/articleView.html?idxno=218957": {
     "titleEn": "[Dec. 29] 2026 AI Year in Review: Tech Outpaced Forecasts, Industry Put to the Test",
     "summaryEn": "AI Times' year-end review says AI in 2026 outran last year's forecasts, from open-source agent OpenClaw to Claude Code and Codex, and late-year personal agents like Meta's Muse and OpenAI's Skydive."
+  },
+  "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/": {
+    "titleKo": "구글 문서의 AI 팝업 끄는 방법",
+    "summaryKo": "구글 문서에 뜨는 'Gemini로 작성(write with Gemini)' 팝업을 없애는 방법을 안내한다.",
+    "summaryEn": "A guide to making the \"write with Gemini\" pop-ups in Google Docs go away."
+  },
+  "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi": {
+    "titleKo": "FBI, 구글 Gemini AI 코드 유출 사건 수사",
+    "summaryKo": "FT에 따르면 FBI가 최근 공개된 Gemini AI 모델 두 종의 코드가 해커에게 탈취된 구글 사이버 공격을 수사 중이며, 구글은 FBI와 협력하고 있다.",
+    "summaryEn": "The FBI is reportedly investigating a cyberattack on Google in which hackers stole code from two recently released Gemini AI models, the Financial Times reports; Google is working with the agency."
+  },
+  "https://www.wired.com/story/expired-tired-wired-ai-agents-privacy/": {
+    "titleKo": "AI 에이전트, 전혀 새로운 방식으로 온라인 프라이버시를 무너뜨린다",
+    "summaryKo": "타깃 광고가 문제라고 생각한다면, AI 에이전트에게 삶의 문제 해결을 맡겼을 때 벌어지는 일은 그보다 더하다는 내용이다.",
+    "summaryEn": "If targeted advertising seems bad, the piece argues, asking AI agents to fix your life creates new and greater privacy problems."
+  },
+  "https://www.technologyreview.com/2026/12/30/1151811/job-titles-nicholas-card-neural-implant-trainer/": {
+    "titleKo": "미래의 직업: 뇌 임플란트 트레이너",
+    "summaryKo": "니컬러스 카드는 2023년 여름, 언어 운동피질에 미세전극 배열 4개를 이식받은 ALS 환자 케이시 해럴과 84회에 걸친 훈련 세션을 시작했다.",
+    "summaryEn": "In summer 2023, Nicholas Card began the first of 84 training sessions with Casey Harrell, an ALS patient who had four microelectrode arrays implanted in his speech motor cortex."
+  },
+  "https://www.aitimes.com/news/articleView.html?idxno=219028": {
+    "titleEn": "From Asking AI to Delegating to It: Youngpoong Bookstore's Top 10 AI Bestsellers for December",
+    "summaryEn": "Korean bookstore chain Youngpoong's December AI bestseller list was led by books on delegating work to AI, topped by Gilbut's guide to getting started with Claude Code, followed by a revised Gemini how-to."
+  },
+  "https://www.aitimes.com/news/articleView.html?idxno=219037": {
+    "titleEn": "Anthropic Also Targeted by Hackers, Blocked Intrusion Around the Same Time as Google Breach",
+    "summaryEn": "Reuters reports Anthropic detected and blocked a system intrusion attempt similar to the attack on Google; no damage to its source code, models, weights, or customer and employee data was found."
+  },
+  "https://zdnet.co.kr/view/?no=20261231082520": {
+    "titleEn": "LG Electronics to Unveil 'LG Onspire' AI Automotive Solution at CES 2027",
+    "summaryEn": "LG Electronics will unveil LG Onspire, an integrated vehicle solution for AI-defined vehicles, at CES 2027, applying AI across sensing, high-performance computing, connectivity, displays and AI agents."
+  },
+  "https://zdnet.co.kr/view/?no=20261231090934": {
+    "titleEn": "SK hynix's Youth AI Education Program Reaches 8,785 Participants",
+    "summaryEn": "SK hynix said 8,785 participants (cumulative) joined its 'Happy AI Study Lab' youth AI and digital education program from January 2025 to September 2026, across 188 programs at five sites including Icheon."
   }
 }

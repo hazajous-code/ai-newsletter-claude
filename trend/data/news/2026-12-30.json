@@ -1,6 +1,6 @@
 {
   "date": "2026-12-30",
-  "updatedAt": "2026-12-31T10:58+09:00",
+  "updatedAt": "2026-12-30T09:00+09:00",
   "global": [
     {
       "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
@@ -17,7 +17,7 @@
       "tags": [
         "빅테크"
       ],
-      "score": 5.0
+      "score": 6.0
     },
     {
       "title": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
@@ -34,7 +34,7 @@
       "tags": [
         "빅테크"
       ],
-      "score": 5.0
+      "score": 6.0
     },
     {
       "title": "The latest AI news we announced in December 2026",
@@ -52,7 +52,24 @@
         "빅테크",
         "출시·발표"
       ],
-      "score": 7.0
+      "score": 8.0
+    },
+    {
+      "title": "Dedicated cryptanalysis safeguards for Gemini",
+      "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+      "source": "Google DeepMind Blog",
+      "sourceId": "google-deepmind",
+      "publishedAt": "2026-12-27T14:50:31+00:00",
+      "summary": "",
+      "lang": "en",
+      "titleKo": "Gemini에 암호 해독 전용 안전장치 도입",
+      "summaryKo": "",
+      "summaryEn": "",
+      "titleEn": "",
+      "tags": [
+        "빅테크"
+      ],
+      "score": 5.0
     }
   ],
   "korea": [
@@ -75,23 +92,6 @@
       "score": 7.0
     },
     {
-      "title": "[12월29일] 2026년 AI 결산 : 예상을 앞지른 기술, 시험대에 오른 산업",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218957",
-      "source": "AI타임스",
-      "sourceId": "aitimes",
-      "publishedAt": "2026-12-30T06:50:00+00:00",
-      "summary": "지금으로부터 1년 전, 우리는 AI가 어디까지 발전할 수 있을지를 놓고 다양한 전망을 내놓았습니다. 2026년을 마무리하는 지금, AI는 당시의 예상을 훌쩍 뛰어넘었고 오히려 인간과 사회가 그 속도",
-      "lang": "ko",
-      "titleKo": "",
-      "summaryKo": "",
-      "summaryEn": "AI Times' year-end review says AI in 2026 outran last year's forecasts, from open-source agent OpenClaw to Claude Code and Codex, and late-year personal agents like Meta's Muse and OpenAI's Skydive.",
-      "titleEn": "[Dec. 29] 2026 AI Year in Review: Tech Outpaced Forecasts, Industry Put to the Test",
-      "tags": [
-        "빅테크"
-      ],
-      "score": 6.0
-    },
-    {
       "title": "유메타랩 ‘호리AI’ 유료 이용자 43.6% 재결제",
       "url": "https://zdnet.co.kr/view/?no=20261230104414",
       "source": "ZDNet Korea",
@@ -106,7 +106,25 @@
       "tags": [
         "빅테크"
       ],
-      "score": 5.0
+      "score": 6.0
+    },
+    {
+      "title": "트럼프 전 AI 고문 \"앤트로픽은 가장 위험한 AI 기업\"...견제 촉구",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218988",
+      "source": "AI타임스",
+      "sourceId": "aitimes",
+      "publishedAt": "2026-12-29T18:28:15+00:00",
+      "summary": "도널드 트럼프 미국 대통령의 AI 정책을 총괄했던 데이비드 색스가 앤트로픽을 가장 위험한 AI 기업으로 지목하며 정부의 견제를 촉구했다. AI 안전성을 강조해 온 앤트로픽이 정작 가장 위험한 기술 ",
+      "lang": "ko",
+      "titleKo": "",
+      "summaryKo": "",
+      "summaryEn": "David Sacks, who led AI policy for President Trump, said on X that Anthropic is the most dangerous superintelligence company and accused it of using regulation to hold back rivals, urging government checks.",
+      "titleEn": "Trump's Former AI Adviser David Sacks Calls Anthropic 'the Most Dangerous AI Company,' Urges Checks",
+      "tags": [
+        "빅테크",
+        "정책·법·보안"
+      ],
+      "score": 7.0
     }
   ]
 }

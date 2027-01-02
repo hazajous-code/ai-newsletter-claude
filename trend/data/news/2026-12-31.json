@@ -1,6 +1,6 @@
 {
   "date": "2026-12-31",
-  "updatedAt": "2027-01-01T10:57+09:00",
+  "updatedAt": "2026-12-31T09:00+09:00",
   "global": [
     {
       "title": "How to get the AI pop-ups in your Google Docs to go away",
@@ -17,7 +17,7 @@
       "tags": [
         "빅테크"
       ],
-      "score": 5.0
+      "score": 6.0
     },
     {
       "title": "Google’s Gemini AI code breach is being investigated by the FBI",
@@ -34,7 +34,7 @@
       "tags": [
         "빅테크"
       ],
-      "score": 5.0
+      "score": 6.0
     },
     {
       "title": "AI Agents Are Destroying Online Privacy in Entirely New Ways",
@@ -51,7 +51,22 @@
       "tags": [
         "마케팅 영향"
       ],
-      "score": 5.5
+      "score": 6.5
+    },
+    {
+      "title": "Job titles of the future: Neural implant trainer",
+      "url": "https://www.technologyreview.com/2026/12/30/1151811/job-titles-nicholas-card-neural-implant-trainer/",
+      "source": "MIT Technology Review",
+      "sourceId": "mit-tech-review",
+      "publishedAt": "2026-12-30T10:00:00+00:00",
+      "summary": "One morning in the summer of 2023, Nicholas Card sat down for the first of 84 training sessions with Casey Harrell, a climate activist whose speech was greatly impaired b",
+      "lang": "en",
+      "titleKo": "미래의 직업: 뇌 임플란트 트레이너",
+      "summaryKo": "니컬러스 카드는 2023년 여름, 언어 운동피질에 미세전극 배열 4개를 이식받은 ALS 환자 케이시 해럴과 84회에 걸친 훈련 세션을 시작했다.",
+      "summaryEn": "In summer 2023, Nicholas Card began the first of 84 training sessions with Casey Harrell, an ALS patient who had four microelectrode arrays implanted in his speech motor cortex.",
+      "titleEn": "",
+      "tags": [],
+      "score": 5.0
     },
     {
       "title": "The latest AI news we announced in December 2026",
@@ -123,7 +138,7 @@
         "빅테크",
         "출시·발표"
       ],
-      "score": 6.0
+      "score": 7.0
     },
     {
       "title": "SK하이닉스, 지역 청소년 8785명 AI 교육 지원",
@@ -141,7 +156,7 @@
         "빅테크",
         "정책·법·보안"
       ],
-      "score": 6.0
+      "score": 7.0
     }
   ]
 }

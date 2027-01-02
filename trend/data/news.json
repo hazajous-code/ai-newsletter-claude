@@ -1,6 +1,6 @@
 {
   "date": "2027-01-01",
-  "updatedAt": "2027-01-01T11:35+09:00",
+  "updatedAt": "2027-01-01T09:00+09:00",
   "global": [
     {
       "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
@@ -10,9 +10,9 @@
       "publishedAt": "2026-12-31T18:30:00+00:00",
       "summary": "From Apple's repeatedly delayed Siri AI to OpenAI's messy \"super app\" launch, here's a look at the AI projects that shut down or missed expectations.",
       "lang": "en",
-      "titleKo": "",
-      "summaryKo": "",
-      "summaryEn": "From Apple's repeatedly delayed Siri AI to OpenAI's messy \"super app\" launch, here's a look at the AI projects that shut down or missed expectations.",
+      "titleKo": "AI 무덤: 문을 닫거나 기대에 못 미친 AI 프로젝트·스타트업 총정리",
+      "summaryKo": "계속 늦어진 애플 Siri AI부터 혼란스러웠던 OpenAI '슈퍼앱' 출시까지, 중단됐거나 기대에 못 미친 AI 프로젝트를 정리했다.",
+      "summaryEn": "From Apple's repeatedly delayed Siri AI to OpenAI's messy \"super app\" launch, TechCrunch rounds up AI projects that shut down or missed expectations.",
       "titleEn": "",
       "tags": [
         "빅테크"
@@ -49,8 +49,8 @@
       "lang": "ko",
       "titleKo": "",
       "summaryKo": "",
-      "summaryEn": "",
-      "titleEn": "",
+      "summaryEn": "Per Epoch AI data, Nvidia supplied 63% of new AI chip compute in Q2, followed by Google at 25%, Amazon 5%, AMD 4%, Huawei 3% and Cambricon under 1%.",
+      "titleEn": "Nvidia Holds 63% of AI Chip Compute Supply as Google TPU Climbs to 25%",
       "tags": [
         "빅테크"
       ],
@@ -66,8 +66,8 @@
       "lang": "ko",
       "titleKo": "",
       "summaryKo": "",
-      "summaryEn": "",
-      "titleEn": "",
+      "summaryEn": "A bug in OpenAI's Codex desktop app sent local code changes to its servers for over six months even with data collection off; OpenAI halted the feature and will delete the data.",
+      "titleEn": "After Anthropic, OpenAI Also Found Sending Users' Source Code Without Consent; Fixed After 6 Months",
       "tags": [
         "빅테크"
       ],
@@ -83,8 +83,8 @@
       "lang": "ko",
       "titleKo": "",
       "summaryKo": "",
-      "summaryEn": "",
-      "titleEn": "",
+      "summaryEn": "ZDNet Korea tested SK Telecom's A.Dot All via text at 1532-1000; it suggested 14 New Year greetings using memes and offers a 'call on your behalf' feature to deliver messages.",
+      "titleEn": "Hands-On: Ringing in the New Year with SK Telecom's 'Modu-ui AI', from Greetings to Wake-Up Calls",
       "tags": [
         "빅테크"
       ],
@@ -100,8 +100,8 @@
       "lang": "ko",
       "titleKo": "",
       "summaryKo": "",
-      "summaryEn": "",
-      "titleEn": "",
+      "summaryEn": "Roh became chairman of the Korea Electronics Association (KEA) on Jan. 1, pledging to combine AI with appliances, mobile and chips and to push AI transformation in manufacturing.",
+      "titleEn": "Samsung Electronics President Roh Tae-moon Takes Helm of Korea Electronics Association to Drive AI Transformation",
       "tags": [
         "빅테크"
       ],
@@ -117,8 +117,8 @@
       "lang": "ko",
       "titleKo": "",
       "summaryKo": "",
-      "summaryEn": "",
-      "titleEn": "",
+      "summaryEn": "ChatGPT, Gemini and Claude selected common 2027 hot issues for etnews, including a second global AI chip supremacy battle, forecasting AI will drive productivity and national competitiveness.",
+      "titleEn": "AI Picks Korea's 2027 Hot Issues: 'Second AI Chip Supremacy War' and 'Physical AI Enters the Field'",
       "tags": [
         "빅테크"
       ],
